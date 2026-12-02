@@ -758,7 +758,12 @@ export function mentionsTerm(term, text) {
     .split("/")
     .map((t) => t.trim().toLowerCase())
     .filter((t) => t.length > 1)
-    .some((t) => new RegExp(`(?<![\\p{L}\\p{N}])${escapeRegExp(t)}(?:s|es|d|ed|ing)?(?![\\p{L}\\p{N}])`, "iu").test(text));
+    .some((t) => {
+      const forms = [`${escapeRegExp(t)}(?:s|es|d|ed|ing)?`];
+      if (t.endsWith("y")) forms.push(`${escapeRegExp(t.slice(0, -1))}(?:ies|ied)`);
+      if (t.endsWith("e")) forms.push(`${escapeRegExp(t.slice(0, -1))}ing`);
+      return new RegExp(`(?<![\\p{L}\\p{N}])(?:${forms.join("|")})(?![\\p{L}\\p{N}])`, "iu").test(text);
+    });
 }
 
 /**
@@ -769,6 +774,7 @@ export function mentionsTerm(term, text) {
  * shipped values for the nearest UI strings under the same top-level key.
  */
 export async function bundle(paths, codes, { maxUnits = BUNDLE_MAX_UNITS } = {}) {
+  for (const old of ["bundle.json", "out.json"]) if (existsSync(bundleDir(paths, old))) unlinkSync(bundleDir(paths, old));
   const en = await readEn(paths);
   const order = enUnits(paths.app, en).map((u) => u.id);
   const units = new Map();
@@ -834,30 +840,44 @@ export async function bundle(paths, codes, { maxUnits = BUNDLE_MAX_UNITS } = {})
 /**
  * Splits a bundle output into one output file per language
  * (`.logs/l10n/<app>/<code>/out/bundle.json`) and applies each, or only
- * validates them with `dryRun`. A language the bundle lists but the output
- * lacks, or one whose units differ from the bundle's, is rejected.
+ * validates them with `dryRun`. Nothing is written unless every language the
+ * bundle lists is in the output with exactly its units, no other language is,
+ * and every language passes the dry run. An applied bundle and its output are
+ * renamed `*.applied.json`, so a later run cannot write them over a fix round.
  */
 export async function applyBundle(paths, { file = bundleDir(paths, "out.json"), dryRun = false } = {}) {
+  const packetFile = bundleDir(paths, "bundle.json");
+  if (!existsSync(packetFile)) throw new UsageError(`no bundle at ${rel(paths, packetFile)} — run \`${command(paths, "bundle", "<code> …")}\` first`);
   if (!existsSync(file)) throw new UsageError(`no bundle output at ${rel(paths, file)} — translate the bundle first`);
-  const expected = existsSync(bundleDir(paths, "bundle.json")) ? readJson(bundleDir(paths, "bundle.json")).languages : {};
+  const expected = readJson(packetFile).languages;
   const output = readJson(file).languages ?? {};
   const results = {};
-  for (const code of Object.keys(expected)) {
-    if (!output[code]) results[code] = { written: 0, valid: 0, rejected: [`${code}: missing from the bundle output`], enIssues: [] };
-  }
-  const scratch = dryRun ? mkdtempSync(join(tmpdir(), "l10n-bundle-")) : null;
+  const reject = (code, problem) => (results[code] = { written: 0, valid: 0, rejected: [`${code}: ${problem}`], enIssues: [] });
+  for (const code of Object.keys(expected)) if (!output[code]) reject(code, "missing from the bundle output");
   for (const [code, block] of Object.entries(output)) {
-    const got = (block.units ?? []).map((u) => u.id).sort();
-    const want = (expected[code]?.units ?? []).map((u) => u.id).sort();
-    if (expected[code] && stableJson(got) !== stableJson(want)) {
-      results[code] = { written: 0, valid: 0, rejected: [`${code}: output units ${got.join(", ")} differ from the bundle's ${want.join(", ")}`], enIssues: [] };
+    if (!expected[code]) {
+      reject(code, "not a language of the bundle");
       continue;
     }
-    const target = dryRun ? join(scratch, `${code}.json`) : paths.logs(code, "out", "bundle.json");
+    const got = (block.units ?? []).map((u) => u.id).sort();
+    const want = expected[code].units.map((u) => u.id).sort();
+    if (stableJson(got) !== stableJson(want)) reject(code, `output units ${got.join(", ")} differ from the bundle's ${want.join(", ")}, each once`);
+  }
+  const blocks = Object.entries(output).filter(([code]) => !results[code]);
+  const scratch = mkdtempSync(join(tmpdir(), "l10n-bundle-"));
+  for (const [code, block] of blocks) {
+    const target = join(scratch, "bundle.json");
+    writeFileSync(target, `${JSON.stringify({ lang: code, segment: "bundle", ...block }, null, 2)}\n`);
+    results[code] = await apply(paths, code, { files: [target], dryRun: true });
+  }
+  if (dryRun || Object.values(results).some((r) => r.rejected.length)) return results;
+  for (const [code, block] of blocks) {
+    const target = paths.logs(code, "out", "bundle.json");
     mkdirSync(dirname(target), { recursive: true });
     writeFileSync(target, `${JSON.stringify({ lang: code, segment: "bundle", ...block }, null, 2)}\n`);
-    results[code] = await apply(paths, code, { files: [target], dryRun });
+    results[code] = await apply(paths, code, { files: [target] });
   }
+  for (const done of [packetFile, file]) renameSync(done, done.replace(/\.json$/, ".applied.json"));
   return results;
 }
 

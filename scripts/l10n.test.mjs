@@ -1,7 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
-import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync, utimesSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync, utimesSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -230,6 +230,8 @@ test("bundle: refuses article units and deltas over the limit; matches glossary 
   assert.equal(mentionsTerm("Plan (Lite / Standard / Pro; the names stay in English)", "Compare plans"), true);
   assert.equal(mentionsTerm("Billed monthly / billed annually", "or /yr billed annually"), true);
   assert.equal(mentionsTerm("Cart", "Cartography"), false);
+  assert.equal(mentionsTerm("Category", "Manage Categories"), true);
+  assert.equal(mentionsTerm("Save", "Saving…"), true);
   assert.deepEqual(glossaryTableRows("| Term | Meaning | Term in language | Note |\n|---|---|---|---|\n| Activity | idea | あそび | 避ける |\n"), [
     { term: "Activity", "Term in language": "あそび", Note: "避ける" },
   ]);
@@ -267,12 +269,20 @@ test("bundle: one packet of a few UI strings with each language's glossary rows 
   assert.match((await applyBundle(paths, { dryRun: true })).ja.rejected[0], /output units ui:nav.legal differ from the bundle's ui:nav.legal, ui:pricing.doc_title/);
   write(join(paths.root, packet.output), JSON.stringify({ languages: {} }));
   assert.deepEqual((await applyBundle(paths, { dryRun: true })).ja.rejected, ["ja: missing from the bundle output"]);
+  write(join(paths.root, packet.output), JSON.stringify({ languages: { ja: { units }, "../x": { units } } }));
+  const extra = await applyBundle(paths);
+  assert.deepEqual(extra["../x"].rejected, ["../x: not a language of the bundle"]);
+  assert.equal(JSON.parse(readFileSync(paths.ui("ja"), "utf8")).pricing.doc_title, "料金", "a rejected language keeps every language unwritten");
+  write(join(paths.root, packet.output), JSON.stringify({ languages: { ja: { units: [...units, units[0]] } } }));
+  assert.match((await applyBundle(paths, { dryRun: true })).ja.rejected[0], /differ from the bundle's .*, each once/);
 
   write(join(paths.root, packet.output), JSON.stringify({ languages: { ja: { units } } }));
   const dry = await applyBundle(paths, { dryRun: true });
   assert.deepEqual([dry.ja.valid, dry.ja.written, dry.ja.rejected], [2, 0, []]);
   const applied = await applyBundle(paths);
   assert.deepEqual([applied.ja.written, applied.ja.rejected], [2, []]);
+  assert.equal(existsSync(join(paths.root, ".logs/l10n/dingpos/bundle/out.applied.json")), true);
+  await assert.rejects(applyBundle(paths), /no bundle at .*bundle\.json/, "an applied bundle cannot be replayed over a fix round");
   assert.equal(JSON.parse(readFileSync(paths.ui("ja"), "utf8")).pricing.doc_title, "料金プラン");
   assert.equal((await sync(paths, "ja", { appRepo })).total, 0);
 });
