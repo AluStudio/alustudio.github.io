@@ -34,6 +34,8 @@
  *   npm run l10n -- <app> sync <code> [--mode review] [--since <ref>] [--ids <id,…>] [--app-repo <path>]
  *   npm run l10n -- <app> apply <code> [--dry-run] [<out file> …]
  *   npm run -s l10n -- <app> jobs <code> … [--max-chars <n>]   translator jobs as workflow args (.pi/workflows/l10n-translate.js)
+ *   npm run l10n -- <app> bundle <code> …   one translate packet for every listed language, at most BUNDLE_MAX_UNITS UI strings
+ *   npm run l10n -- <app> apply-bundle [--dry-run]   split the bundle output per language and apply each
  *   npm run l10n -- <app> progress show|path|next|report <code>|get <code>|set <code> key=value …
  *   <app> is dingpos, sotto or babbby
  *
@@ -131,6 +133,8 @@ const USAGE = `usage:
   npm run l10n -- <app> sync <code> [--mode review] [--since <ref>] [--ids <id,…>] [--app-repo <path>]
   npm run l10n -- <app> apply <code> [--dry-run] [<out file> …]
   npm run -s l10n -- <app> jobs <code> … [--max-chars <n>]
+  npm run l10n -- <app> bundle <code> …
+  npm run l10n -- <app> apply-bundle [--dry-run]
   npm run l10n -- <app> progress show|path|next|report <code>|get <code>|set <code> key=value …
 <app>: ${Object.keys(APPS).join(" | ")}`;
 
@@ -712,6 +716,151 @@ export function jobs(paths, codes, { maxChars = JOB_MAX_CHARS } = {}) {
   return out.map(({ code, segments }) => [code, segments]);
 }
 
+// ── bundle ───────────────────────────────────────────────────
+
+/**
+ * A delta of this many UI strings or fewer goes to one translator child for
+ * every language. A child per language re-paid its fixed reading (contract,
+ * guidelines, glossaries) for one or two strings: one DingPOS app key into 29
+ * languages cost $2.80 that way and $0.14 as one bundle (2026-12-02).
+ */
+export const BUNDLE_MAX_UNITS = 5;
+const SIBLINGS_PER_UNIT = 10;
+
+const bundleDir = (paths, ...rest) => join(paths.root, ".logs/l10n", paths.appName, "bundle", ...rest);
+
+/** Rows of every Markdown table in a glossary, keyed by header: the first cell is the term, "Meaning" is left out. */
+export function glossaryTableRows(text) {
+  const rows = [];
+  let header = null;
+  for (const line of text.split("\n")) {
+    if (!line.startsWith("|")) {
+      header = null;
+      continue;
+    }
+    const cells = line.trim().replace(/^\||\|$/g, "").split("|").map((c) => c.trim());
+    if (!header) header = cells;
+    else if (!cells.every((c) => /^:?-*:?$/.test(c)) && cells[0]) {
+      const row = { term: cells[0] };
+      header.forEach((name, i) => {
+        if (i > 0 && name !== "Meaning" && cells[i]) row[name] = cells[i];
+      });
+      rows.push(row);
+    }
+  }
+  return rows;
+}
+
+/** Whether `text` uses a glossary term ("Plan (Lite / Standard / Pro)" matches "Plan", "A / B" either) as whole words. */
+export function mentionsTerm(term, text) {
+  return term
+    .replace(/\s*\(.*?\)/g, "")
+    .split("/")
+    .map((t) => t.trim().toLowerCase())
+    .filter((t) => t.length > 1)
+    .some((t) => new RegExp(`(?<![\\p{L}\\p{N}])${escapeRegExp(t)}(?:s|es|d|ed|ing)?(?![\\p{L}\\p{N}])`, "iu").test(text));
+}
+
+/**
+ * One translate packet for the synced packets of every language in `codes`,
+ * when together they hold at most `maxUnits` UI strings: each language's
+ * units (with `appMatch`, `current`, `previousEn` as its packets had them),
+ * its app and site glossary rows whose term the strings mention, and its
+ * shipped values for the nearest UI strings under the same top-level key.
+ */
+export async function bundle(paths, codes, { maxUnits = BUNDLE_MAX_UNITS } = {}) {
+  const en = await readEn(paths);
+  const order = enUnits(paths.app, en).map((u) => u.id);
+  const units = new Map();
+  const perLanguage = {};
+  for (const code of codes) {
+    translatedLanguage(paths, code);
+    const index = paths.logs(code, "packets", "index.json");
+    if (!existsSync(index)) throw new UsageError(`${code} has no packets — run \`${command(paths, "sync", code)}\` first`);
+    const { mode, segments } = readJson(index);
+    if (mode !== "translate") throw new UsageError(`${code}'s packets are for ${mode} — run \`${command(paths, "sync", code)}\` without --mode`);
+    const packets = segments.map(({ segment }) => readJson(paths.logs(code, "packets", `${segment}.json`)));
+    const list = packets.flatMap((p) => p.units);
+    if (!list.length) continue;
+    for (const unit of list) {
+      if (!unit.id.startsWith("ui:")) throw new UsageError(`${code} needs ${unit.id}: a bundle carries UI strings only — translate per language (\`jobs\`)`);
+      units.set(unit.id, { id: unit.id, en: unit.en, enHash: unit.enHash });
+    }
+    perLanguage[code] = { list, glossary: packets[0].glossary };
+  }
+  if (units.size > maxUnits) throw new UsageError(`${units.size} units to translate, over the bundle limit of ${maxUnits} — translate per language (\`jobs\`)`);
+  if (!units.size) return { units: 0, languages: 0, file: null };
+
+  const text = [...units.values()].map((u) => u.en).join("\n");
+  const languages = {};
+  for (const [code, { list, glossary }] of Object.entries(perLanguage)) {
+    const rows = (file, source) =>
+      file && existsSync(file) ? glossaryTableRows(readFileSync(file, "utf8")).filter((row) => mentionsTerm(row.term, text)).map((row) => ({ source, ...row })) : [];
+    const shipped = translatedUnits(paths.app, await readLanguage(paths, code), en.structure);
+    const siblings = {};
+    for (const { id } of list) {
+      const top = `${id.split(".")[0]}.`;
+      const at = order.indexOf(id);
+      order
+        .filter((other) => other.startsWith(top) && !units.has(other) && typeof shipped.get(other) === "string")
+        .sort((a, b) => Math.abs(order.indexOf(a) - at) - Math.abs(order.indexOf(b) - at))
+        .slice(0, SIBLINGS_PER_UNIT)
+        .forEach((other) => (siblings[other] = shipped.get(other)));
+    }
+    languages[code] = {
+      units: list.map(({ id, en: _en, enHash: _hash, ...rest }) => ({ id, ...rest })),
+      glossary: [...rows(glossary.app, "app"), ...rows(glossary.site && join(paths.root, glossary.site), "site")],
+      siblings,
+    };
+  }
+  const siblingIds = new Set(Object.values(languages).flatMap((l) => Object.keys(l.siblings)));
+  const enValues = new Map(enUnits(paths.app, en).map((u) => [u.id, u.en]));
+  const file = bundleDir(paths, "bundle.json");
+  mkdirSync(dirname(file), { recursive: true });
+  const packet = {
+    app: paths.appName,
+    contract: paths.app.contract,
+    mode: "translate",
+    output: rel(paths, bundleDir(paths, "out.json")),
+    count: units.size,
+    units: [...units.values()],
+    siblingEn: Object.fromEntries(order.filter((id) => siblingIds.has(id)).map((id) => [id, enValues.get(id)])),
+    languages,
+  };
+  writeFileSync(file, `${JSON.stringify(packet, null, 2)}\n`);
+  return { units: units.size, languages: Object.keys(languages).length, file: rel(paths, file) };
+}
+
+/**
+ * Splits a bundle output into one output file per language
+ * (`.logs/l10n/<app>/<code>/out/bundle.json`) and applies each, or only
+ * validates them with `dryRun`. A language the bundle lists but the output
+ * lacks, or one whose units differ from the bundle's, is rejected.
+ */
+export async function applyBundle(paths, { file = bundleDir(paths, "out.json"), dryRun = false } = {}) {
+  if (!existsSync(file)) throw new UsageError(`no bundle output at ${rel(paths, file)} — translate the bundle first`);
+  const expected = existsSync(bundleDir(paths, "bundle.json")) ? readJson(bundleDir(paths, "bundle.json")).languages : {};
+  const output = readJson(file).languages ?? {};
+  const results = {};
+  for (const code of Object.keys(expected)) {
+    if (!output[code]) results[code] = { written: 0, valid: 0, rejected: [`${code}: missing from the bundle output`], enIssues: [] };
+  }
+  const scratch = dryRun ? mkdtempSync(join(tmpdir(), "l10n-bundle-")) : null;
+  for (const [code, block] of Object.entries(output)) {
+    const got = (block.units ?? []).map((u) => u.id).sort();
+    const want = (expected[code]?.units ?? []).map((u) => u.id).sort();
+    if (expected[code] && stableJson(got) !== stableJson(want)) {
+      results[code] = { written: 0, valid: 0, rejected: [`${code}: output units ${got.join(", ")} differ from the bundle's ${want.join(", ")}`], enIssues: [] };
+      continue;
+    }
+    const target = dryRun ? join(scratch, `${code}.json`) : paths.logs(code, "out", "bundle.json");
+    mkdirSync(dirname(target), { recursive: true });
+    writeFileSync(target, `${JSON.stringify({ lang: code, segment: "bundle", ...block }, null, 2)}\n`);
+    results[code] = await apply(paths, code, { files: [target], dryRun });
+  }
+  return results;
+}
+
 // ── apply ────────────────────────────────────────────────────
 
 /**
@@ -1003,6 +1152,25 @@ async function main(argv) {
     if (!Number.isInteger(maxChars) || maxChars <= 0) throw new UsageError("--max-chars must be a positive integer");
     console.log(JSON.stringify({ app: appName, jobs: jobs(paths, args, { maxChars }) }));
     return 0;
+  }
+  if (verb === "bundle" && args[0]) {
+    const { units, languages, file } = await bundle(paths, args);
+    console.log(file ? `${appName}: ${units} unit(s) × ${languages} language(s) → ${file}` : `${appName}: no listed language has units to translate`);
+    return 0;
+  }
+  if (verb === "apply-bundle") {
+    const dryRun = args.includes("--dry-run");
+    const results = await applyBundle(paths, { dryRun });
+    let rejected = 0;
+    for (const [code, result] of Object.entries(results)) {
+      const verbText = dryRun ? `${result.valid} unit(s) valid` : `wrote ${result.written} unit(s)`;
+      console.log(`${appName} ${code}: ${verbText}; rejected ${result.rejected.length}`);
+      for (const problem of result.rejected) console.error(`  rejected ${problem}`);
+      if (result.enIssues.length) console.log(`  ${result.enIssues.length} en issue(s) reported in the outputs`);
+      rejected += result.rejected.length ? 1 : 0;
+    }
+    console.log(`${appName} bundle: ${Object.keys(results).length} language(s), ${rejected} rejected${dryRun ? " (dry run, nothing written)" : ""}`);
+    return rejected ? 1 : 0;
   }
   if (verb === "apply" && args[0]) {
     const code = args.shift();

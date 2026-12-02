@@ -3,8 +3,8 @@
 // Run: subagent { workflow: "./.pi/workflows/l10n-translate.js", args, async: true, options: { globalConcurrencyLimit: 6 } }
 // Procedure and why it is shaped this way: docs/specs/seo-aeo.md §翻譯語言.
 
-// Thinking medium measured as cheap as high with the same review findings (2026-11-27, de + th sample).
-const TRANSLATOR_MODEL = "anthropic/claude-sonnet-5-5:medium";
+// The model and its medium thinking come from the l10n-translator agent file, the one place they are set.
+// A delta of a few UI strings skips this workflow: `bundle` and one child (docs/specs/seo-aeo.md §翻譯語言).
 
 const app = args.app;
 const jobs = args.jobs ?? [];
@@ -18,7 +18,6 @@ const tasks = jobs.map(([code, segments], i) => {
     segments,
     params: {
       agent: "l10n-translator",
-      model: TRANSLATOR_MODEL,
       task: [
         `Translate these ${segments.length} packet(s) for ${code}, one after another, in this order:`,
         ...packets,

@@ -5,7 +5,7 @@ import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync, ut
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { APPS, apply, changedSince, check, enHash, enUnits, jobs, newLanguage, progress, readEn, readManifest, readRegistry, sitePaths, sync, textOf } from "./l10n.mjs";
+import { APPS, apply, applyBundle, bundle, changedSince, check, enHash, enUnits, glossaryTableRows, jobs, mentionsTerm, newLanguage, progress, readEn, readManifest, readRegistry, sitePaths, sync, textOf } from "./l10n.mjs";
 
 const DINGPOS = APPS.dingpos;
 
@@ -218,6 +218,63 @@ test("jobs: one job per language, smallest packet first, split where the next pa
   assert.ok(tight.every(([code, list]) => code === "ja" && (list.length === 1 || list.reduce((n, s) => n + size(s), 0) <= size(bySize.at(-1)))));
 
   assert.throws(() => jobs(paths, ["es-419"]), /es-419 has no packets — run `npm run l10n -- dingpos sync es-419` first/);
+});
+
+test("bundle: refuses article units and deltas over the limit; matches glossary terms as whole words", async () => {
+  const { paths, appRepo } = fixture();
+  newLanguage(paths, "ja");
+  await sync(paths, "ja", { appRepo });
+  await assert.rejects(bundle(paths, ["ja"]), /ja needs cat:getting-started: a bundle carries UI strings only/);
+  await assert.rejects(bundle(paths, ["es-419"]), /es-419 has no packets/);
+
+  assert.equal(mentionsTerm("Plan (Lite / Standard / Pro; the names stay in English)", "Compare plans"), true);
+  assert.equal(mentionsTerm("Billed monthly / billed annually", "or /yr billed annually"), true);
+  assert.equal(mentionsTerm("Cart", "Cartography"), false);
+  assert.deepEqual(glossaryTableRows("| Term | Meaning | Term in language | Note |\n|---|---|---|---|\n| Activity | idea | あそび | 避ける |\n"), [
+    { term: "Activity", "Term in language": "あそび", Note: "避ける" },
+  ]);
+});
+
+test("bundle: one packet of a few UI strings with each language's glossary rows and siblings; apply-bundle splits and applies it", async () => {
+  const { paths, appRepo } = fixture();
+  await translateAll(paths, appRepo);
+  write(paths.ui("en"), JSON.stringify({ ...EN_UI, nav: { ...EN_UI.nav, legal: "Privacy Policy" }, pricing: { ...EN_UI.pricing, doc_title: "Pricing plans" } }));
+  write(paths.siteGlossary("ja"), "| en | Term in language | Note |\n|----|----|----|\n| Pricing (the page) | 料金 |  |\n| Contact us | お問い合わせ |  |\n");
+  write(join(appRepo, "l10n/glossary/ja.md"), "| Term | Meaning | Avoid (en) | Term in language | Avoid in language |\n|---|---|---|---|---|\n| Plan | a tier | Tier | プラン | 段階 |\n");
+  await sync(paths, "ja", { appRepo });
+  await assert.rejects(bundle(paths, ["ja"], { maxUnits: 1 }), /2 units to translate, over the bundle limit of 1/);
+
+  const made = await bundle(paths, ["ja"]);
+  assert.deepEqual(made, { units: 2, languages: 1, file: ".logs/l10n/dingpos/bundle/bundle.json" });
+  const packet = JSON.parse(readFileSync(join(paths.root, made.file), "utf8"));
+  assert.deepEqual([packet.contract, packet.output], [".pi/l10n/dingpos.md", ".logs/l10n/dingpos/bundle/out.json"]);
+  assert.deepEqual(packet.units.map((u) => u.id), ["ui:nav.legal", "ui:pricing.doc_title"]);
+  const ja = packet.languages.ja;
+  assert.deepEqual(ja.units.find((u) => u.id === "ui:nav.legal").appMatch.value, "プライバシーポリシー");
+  const docTitle = ja.units.find((u) => u.id === "ui:pricing.doc_title");
+  assert.deepEqual([docTitle.stale, docTitle.current], [true, "料金"]);
+  assert.deepEqual(ja.glossary, [
+    { source: "app", term: "Plan", "Avoid (en)": "Tier", "Term in language": "プラン", "Avoid in language": "段階" },
+    { source: "site", term: "Pricing (the page)", "Term in language": "料金" },
+  ]);
+  assert.equal(ja.siblings["ui:pricing.trial"], "{{days}}日間の無料体験");
+  assert.equal(ja.siblings["ui:nav.home"], "ホーム");
+  assert.equal(packet.siblingEn["ui:nav.home"], "Home");
+
+  const hashes = Object.fromEntries(packet.units.map((u) => [u.id, u.enHash]));
+  const units = [{ id: "ui:nav.legal", enHash: hashes["ui:nav.legal"], value: "プライバシーポリシー" }, { id: "ui:pricing.doc_title", enHash: hashes["ui:pricing.doc_title"], value: "料金プラン" }];
+  write(join(paths.root, packet.output), JSON.stringify({ languages: { ja: { units: units.slice(0, 1) } } }));
+  assert.match((await applyBundle(paths, { dryRun: true })).ja.rejected[0], /output units ui:nav.legal differ from the bundle's ui:nav.legal, ui:pricing.doc_title/);
+  write(join(paths.root, packet.output), JSON.stringify({ languages: {} }));
+  assert.deepEqual((await applyBundle(paths, { dryRun: true })).ja.rejected, ["ja: missing from the bundle output"]);
+
+  write(join(paths.root, packet.output), JSON.stringify({ languages: { ja: { units } } }));
+  const dry = await applyBundle(paths, { dryRun: true });
+  assert.deepEqual([dry.ja.valid, dry.ja.written, dry.ja.rejected], [2, 0, []]);
+  const applied = await applyBundle(paths);
+  assert.deepEqual([applied.ja.written, applied.ja.rejected], [2, []]);
+  assert.equal(JSON.parse(readFileSync(paths.ui("ja"), "utf8")).pricing.doc_title, "料金プラン");
+  assert.equal((await sync(paths, "ja", { appRepo })).total, 0);
 });
 
 test("apply: writes the strings, the pack with every structure field from en, and the manifest", async () => {
