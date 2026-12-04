@@ -118,7 +118,7 @@
   },
   "privacy": {
     "title": "Informativa sulla Privacy",
-    "effective_date": "Data di efficacia: 30 aprile 2026",
+    "effective_date": "Data di efficacia: 4 dicembre 2026",
     "intro": "ALU Studio (\"noi\") ha sviluppato Sotto (l'\"App\"). Questa Informativa sulla Privacy spiega come gestiamo le tue informazioni. Crediamo che la privacy sia un diritto fondamentale e Sotto è progettato fin dall'inizio per proteggere la tua.",
     "local_storage": {
       "title": "Come vengono conservati i tuoi dati",
@@ -134,7 +134,7 @@
       "title": "Informazioni che non raccogliamo",
       "desc": "Sotto non raccoglie, trasmette né condivide alcun contenuto personale:",
       "items": [
-        "Raccolta di informazioni identificabili",
+        "Chiederti il nome, l’indirizzo email o un account",
         "Tracciamento della posizione",
         "Uso di SDK pubblicitari",
         "Condivisione dei contenuti personali (contatti, misurazioni, note) con terze parti",
@@ -153,30 +153,51 @@
       "title": "Analisi e segnalazioni di crash",
       "desc": "Sotto utilizza Firebase Analytics e Firebase Crashlytics, forniti da Google, per comprendere l'utilizzo dell'App e identificare e correggere i crash. Questi servizi raccolgono:",
       "items": [
-        "Dati di utilizzo anonimi (es.: funzionalità utilizzate, durata della sessione)",
+        "Dati di utilizzo (es.: funzionalità utilizzate, durata della sessione)",
         "Rapporti di crash (es.: stack trace, modello del dispositivo, versione del SO)",
         "Informazioni sul dispositivo (es.: tipo di dispositivo, sistema operativo, versione dell'app)",
-        "Un identificatore di istanza generato casualmente (non collegato alla tua identità)"
+        "Un identificatore di installazione generato casualmente, non collegato al tuo nome né ai tuoi dati di contatto"
       ],
-      "note": "Questi dati sono anonimi e non includono alcun contenuto personale inserito nell'App (come contatti, misurazioni o note). Per maggiori informazioni, consulta l'Informativa sulla Privacy di Google: https://policies.google.com/privacy."
+      "note": "Questi dati non sono collegati al tuo nome né ai tuoi dati di contatto e non includono alcun contenuto personale inserito nell'App (come contatti, misurazioni o note). Per maggiori informazioni, consulta l'Informativa sulla privacy di Google: https://policies.google.com/privacy."
     },
     "data_deletion": {
       "title": "Eliminazione dei dati",
       "intro": "Tutti i dati personali in Sotto — profili dei contatti, misurazioni, note, campi personalizzati, impostazioni e token OAuth — sono archiviati solo sul tuo dispositivo. I nostri server non ricevono mai questi dati.",
       "how_title": "Per eliminare tutti i tuoi dati",
       "how_desc": "Disinstalla Sotto oppure usa “Cancella dati app” nelle impostazioni di sistema del tuo dispositivo. Questa azione è irreversibile.",
-      "analytics_title": "Statistiche anonime raccolte da Firebase Analytics",
-      "analytics_desc": "L'install ID è un identificatore anonimo generato casualmente per ogni installazione. Non è collegato al tuo account Google né ad alcuna informazione personale. Disinstallando l'app questo ID viene invalidato e una nuova installazione ne genera uno nuovo. Gli eventi registrati in precedenza vengono eliminati automaticamente da Google dopo 14 mesi.",
+      "analytics_title": "Statistiche raccolte da Firebase Analytics",
+      "analytics_desc": "L'identificatore di installazione viene generato casualmente per ogni installazione e non è collegato al tuo account Google né ad alcuna informazione personale. Disinstallando l'app questo identificatore viene invalidato e una nuova installazione ne genera uno nuovo. Gli eventi registrati in precedenza vengono eliminati automaticamente da Google dopo 2 mesi, mentre i dati collegati all'identificatore di installazione dopo 14 mesi dall'ultima attività. I report di crash in Firebase Crashlytics vengono eliminati dopo 90 giorni.",
       "backup_title": "File di backup su cloud (se hai attivato il backup)",
       "backup_desc": "I file di backup sono archiviati nel tuo account Google Drive o Dropbox. Per eliminarli, rimuovi i file direttamente in quel servizio."
     },
     "third_party": {
       "title": "Servizi di terze parti",
-      "desc": "Sotto integra esclusivamente Firebase Analytics e Firebase Crashlytics di Google per analisi anonime d'utilizzo e segnalazioni di crash. Nessun altro servizio di terze parti viene utilizzato. Tutte le funzionalità principali dell'App funzionano senza connessione internet."
+      "desc": "Sotto integra esclusivamente Firebase Analytics e Firebase Crashlytics di Google per le analisi d'utilizzo e le segnalazioni di crash. Nessun altro servizio di terze parti viene utilizzato. Tutte le funzionalità principali dell'App funzionano senza connessione internet."
     },
     "children": {
       "title": "Privacy dei minori",
-      "desc": "Sotto non raccoglie informazioni personali di minori. I dati analitici anonimi raccolti da Firebase non identificano singoli utenti di qualsiasi età."
+      "desc": "Sotto non raccoglie informazioni personali di minori. I dati analitici raccolti da Firebase non sono collegati al nome o ai dati di contatto di nessuno, a prescindere dall'età."
+    },
+    "website": {
+      "title": "Questo sito web",
+      "desc": "Questa informativa riguarda anche alu-studio.com, il sito su cui ti trovi. Il sito non imposta cookie e non mostra pubblicità. Alcune pagine conservano le tue scelte di visualizzazione, come lingua, tema o valuta, nella memoria locale (local storage) del tuo browser: restano sul tuo dispositivo e non vengono inviate a noi.",
+      "items": [
+        "Hosting: il sito è servito da Cloudflare. Per consegnare ogni pagina e proteggere il sito dagli attacchi, Cloudflare tratta il tuo indirizzo IP e i dettagli tecnici che il tuo browser invia con la richiesta.",
+        "Statistiche: fuori dall'UE, Cloudflare Web Analytics conta le visualizzazioni di pagina e misura la velocità di caricamento. Non usa cookie, non memorizza nulla sul tuo dispositivo e non ti riconosce da una visita all'altra. Cloudflare conserva le singole misurazioni per sette giorni e poi solo i totali; noi vediamo totali come visualizzazioni di pagina, siti di provenienza, paesi, browser e tempi di caricamento degli ultimi sei mesi. Le visite dall'UE non vengono misurate.",
+        "Email: quando ci scrivi, riceviamo il tuo indirizzo email e il tuo messaggio e li usiamo solo per risponderti. Conserviamo la conversazione soltanto per il tempo necessario a gestire la tua richiesta. La nostra posta funziona con Gmail di Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Per gli utenti nell'UE, nel SEE, nel Regno Unito e in Svizzera",
+      "desc": "Shih Shiang Jih, che opera a Taiwan con il nome ALU Studio, è il titolare del trattamento descritto in questa informativa. Contatto: alustudio14@gmail.com.",
+      "items": [
+        "Base giuridica: ci basiamo sui nostri legittimi interessi (art. 6, par. 1, lett. f, GDPR): fornire e proteggere il sito, contare le visite, individuare i crash, capire come viene usata l'app e rispondere ai tuoi messaggi. Nel Regno Unito si applicano le stesse disposizioni del GDPR britannico, in Svizzera la legge federale sulla protezione dei dati.",
+        "Trasferimenti: ci invii i tuoi dati direttamente a Taiwan, che non ha una decisione di adeguatezza da parte dell'UE, del Regno Unito o della Svizzera; è lì che leggiamo i messaggi. I nostri fornitori Cloudflare (il sito web) e Google (Firebase, Gmail) trattano i dati negli Stati Uniti e in altri paesi in cui operano. Sono certificati nell'ambito dell'EU–U.S. Data Privacy Framework, della sua UK Extension e dello Swiss–U.S. Data Privacy Framework.",
+        "I tuoi diritti: puoi chiedere l'accesso ai tuoi dati personali, la loro rettifica o cancellazione, la limitazione del loro trattamento o una copia in un formato portabile. Scrivici: rispondiamo entro i tempi previsti dalla legge e ti avvisiamo se ci serve più tempo.",
+        "Diritto di opposizione: puoi opporti in qualsiasi momento al trattamento basato sui nostri legittimi interessi. Scrivici e smetteremo, a meno che non abbiamo motivi legittimi cogenti per proseguire.",
+        "Nessuna legge o contratto ti obbliga a fornirci dati, ma senza di essi non possiamo rispondere a una richiesta.",
+        "Reclami: puoi presentare reclamo a noi o a un'autorità di controllo per la protezione dei dati: nel SEE, quella del luogo in cui vivi, lavori o ritieni sia avvenuta la violazione; nel Regno Unito, l'Information Commissioner's Office (ICO); in Svizzera, l'Incaricato federale della protezione dei dati e della trasparenza (IFPDT)."
+      ]
     },
     "changes": {
       "title": "Modifiche",
