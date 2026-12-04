@@ -425,7 +425,6 @@ const BABBBY_OVERRIDES = {
     "服务提供者不对因进行建议活动所导致的任何伤害、损害或后果承担责任",
   ],
   "ui:privacy_policy.info_collection.items.2": ["使用數據，例如功能互動、使用時長及瀏覽畫面", "使用数据，例如功能交互、使用时长及访问页面"],
-  "ui:privacy_policy.rights.gdpr_items.4": ["資料可攜性的權利", "数据可携带权"],
 };
 
 export const APPS = {

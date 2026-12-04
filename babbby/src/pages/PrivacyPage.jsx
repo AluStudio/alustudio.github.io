@@ -92,15 +92,6 @@ function PrivacyPage() {
                 <h2>{t("privacy_policy.rights.title")}</h2>
                 <p>{t("privacy_policy.rights.desc")}</p>
 
-                <h3>{t("privacy_policy.rights.gdpr_title")}</h3>
-                <ul>
-                  {t("privacy_policy.rights.gdpr_items", { returnObjects: true }).map(
-                    (item, i) => (
-                      <li key={i}>{item}</li>
-                    )
-                  )}
-                </ul>
-
                 <h3>{t("privacy_policy.rights.ccpa_title")}</h3>
                 <p>{t("privacy_policy.rights.ccpa_desc")}</p>
 
@@ -118,6 +109,26 @@ function PrivacyPage() {
               <section className="legal-section">
                 <h2>{t("privacy_policy.security.title")}</h2>
                 <p>{t("privacy_policy.security.desc")}</p>
+              </section>
+
+              <section className="legal-section">
+                <h2>{t("privacy_policy.website.title")}</h2>
+                <p>{t("privacy_policy.website.desc")}</p>
+                <ul>
+                  {t("privacy_policy.website.items", { returnObjects: true }).map((item, i) => (
+                    <li key={i}>{item}</li>
+                  ))}
+                </ul>
+              </section>
+
+              <section className="legal-section">
+                <h2>{t("privacy_policy.gdpr.title")}</h2>
+                <p>{t("privacy_policy.gdpr.desc")}</p>
+                <ul>
+                  {t("privacy_policy.gdpr.items", { returnObjects: true }).map((item, i) => (
+                    <li key={i}>{item}</li>
+                  ))}
+                </ul>
               </section>
 
               {/* Changes */}

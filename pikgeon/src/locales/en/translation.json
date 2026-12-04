@@ -85,8 +85,8 @@
   },
   "privacy_policy": {
     "title": "Privacy Policy",
-    "effective_date": "Effective Date: March 11, 2026",
-    "intro": "This privacy policy applies to the Pikgeon app (\"Application\") for mobile devices, created by Alu Studio (\"Service Provider\") as a free service. This service is intended for use \"AS IS\". By using the Application, you agree to the collection and use of information as described in this policy.",
+    "effective_date": "Effective Date: December 4, 2026",
+    "intro": "This privacy policy applies to the Pikgeon app (\"Application\") for mobile devices, created by Alu Studio (\"Service Provider\") as a free service. This service is intended for use \"AS IS\".",
     "info_collection": {
       "title": "Information Collection and Use",
       "desc": "The Application may collect certain information automatically when you download and use it. This information may include:",
@@ -109,7 +109,7 @@
         "Interaction data (ad views, clicks) for performance measurement"
       ],
       "personalized": "On iOS, the Application respects the App Tracking Transparency (ATT) framework. If you decline tracking permission, only non-personalized ads will be served. You can also adjust ad personalization settings on your device at any time.",
-      "consent_management": "In-App Ad Privacy Settings: To review or revoke your consent at any time, open the Pikgeon app and go to Settings → About → Manage Ad Privacy."
+      "consent_management": "In-App Ad Privacy Settings: To review or revoke your consent at any time, open the Pikgeon app and go to Settings → About → Manage Ad Privacy on iOS, or Settings → Privacy → Privacy Settings on Android."
     },
     "third_party": {
       "title": "Third-Party Services",
@@ -121,7 +121,7 @@
     },
     "data_retention": {
       "title": "Data Retention",
-      "desc": "All postcard recognition data and app settings are stored locally on your device and are never transmitted to our servers. Data collected by third-party services (AdMob, Firebase) is retained according to their respective data retention policies. If you wish to delete your local data, you may uninstall the Application or clear its data through your device settings."
+      "desc": "All postcard recognition data and app settings are stored locally on your device and are never transmitted to our servers. Crash reports in Firebase Crashlytics are deleted after 90 days, and Firebase Analytics events after §FA_MONTHS§ months; Google keeps AdMob data under its own retention rules (https://policies.google.com/technologies/retention). In-app feedback you send, with its screenshots and any email address you add, is kept until you ask us to delete it. If you wish to delete your local data, you may uninstall the Application or clear its data through your device settings."
     },
     "children": {
       "title": "Children's Privacy",
@@ -130,14 +130,6 @@
     "rights": {
       "title": "Your Rights and Choices",
       "desc": "Depending on your location, you may have certain rights regarding your personal data:",
-      "gdpr_title": "For EU/EEA Users (GDPR)",
-      "gdpr_items": [
-        "Right to access your personal data",
-        "Right to rectify inaccurate personal data",
-        "Right to erasure (\"right to be forgotten\")",
-        "Right to restrict or object to data processing",
-        "Right to data portability"
-      ],
       "ccpa_title": "For California Users (CCPA)",
       "ccpa_desc": "You have the right to know what personal information is collected, request deletion of your personal information, and opt out of the sale of your personal information. We do not sell your personal information.",
       "opt_out_title": "Opt-Out Options",
@@ -152,9 +144,30 @@
       "title": "Security",
       "desc": "We value the security of your information and employ commercially reasonable measures to protect it. However, no method of electronic transmission or storage is 100% secure. While we strive to protect your personal information, we cannot guarantee absolute security."
     },
+    "website": {
+      "title": "This website",
+      "desc": "This policy also covers alu-studio.com, the website this page is on. The website sets no cookies and shows no ads. Some pages keep your display choices, such as language, theme or currency, in your browser's local storage; they stay on your device and are not sent to us.",
+      "items": [
+        "Hosting: Cloudflare serves the website. To deliver each page and protect the site from attacks, it processes your IP address and the technical details your browser sends with the request.",
+        "Statistics: outside the EEA, the UK and Switzerland, Cloudflare Web Analytics counts page views and measures how fast pages load. It uses no cookies, stores nothing on your device and does not recognise you from one visit to the next. Cloudflare keeps the individual measurements for seven days and then only totals; we see totals such as page views, referring sites, countries, browsers and loading times for the past six months. Visits from the EEA, the UK and Switzerland are not measured.",
+        "Email: when you write to us, we receive your email address and your message and use them only to answer you. We keep the conversation only as long as we need it to handle your request. Our email runs on Google's Gmail."
+      ]
+    },
+    "gdpr": {
+      "title": "For users in the EU, EEA, UK and Switzerland",
+      "desc": "Shih Shiang Jih, trading as Alu Studio in Taiwan is the controller for the processing this policy describes. Contact: alustudio14@gmail.com.",
+      "items": [
+        "Legal basis: we rely on our legitimate interests (Art. 6(1)(f) GDPR): delivering and securing the website, finding crashes, understanding how the app is used, showing the ads that keep the app free, and answering your messages and in-app feedback. Personalized ads are shown only with your consent (Art. 6(1)(a) GDPR); you can withdraw it at any time in the app (iOS: Settings → About → Manage Ad Privacy; Android: Settings → Privacy → Privacy Settings), which does not affect ads shown before. In the UK the same provisions of the UK GDPR apply, and in Switzerland the Federal Act on Data Protection.",
+        "Transfers: you send your data directly to us in Taiwan, which has no adequacy decision from the EU, the UK or Switzerland; we read messages and feedback there. Our providers Cloudflare (the website, and your in-app feedback with its screenshots), Google (Firebase, AdMob, Gmail) and GitHub (where we keep your in-app feedback as issues in a private repository) process data in the United States and other countries where they operate. They are certified under the EU–U.S. Data Privacy Framework, its UK Extension and the Swiss–U.S. Data Privacy Framework.",
+        "Your rights: you can ask for access to your personal data, its correction or deletion, a restriction of its processing, or a copy in a portable format. Write to us; we answer within the time the law allows and tell you if we need longer.",
+        "Right to object: you can object at any time to processing that rests on our legitimate interests. Write to us and we will stop unless we have compelling reasons to continue.",
+        "No law or contract requires you to give us data, but we cannot answer a request without it.",
+        "Complaints: you can complain to us, or to a data protection authority: in the EEA, the one where you live, work or think the infringement happened; in the UK, the Information Commissioner's Office (ICO); in Switzerland, the Federal Data Protection and Information Commissioner (FDPIC)."
+      ]
+    },
     "changes": {
       "title": "Changes to This Privacy Policy",
-      "desc": "We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated effective date. We encourage you to review this page periodically. Continued use of the Application after changes constitutes acceptance of the updated policy."
+      "desc": "We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated effective date. We encourage you to review this page periodically."
     },
     "contact": {
       "title": "Contact Us",
