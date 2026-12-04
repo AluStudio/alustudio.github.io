@@ -16,6 +16,7 @@ import "../assets/scss/scenes.scss";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import AppStoreButton from "../components/AppStoreButton";
+import { marketNotice } from "../data/market-notices";
 import TransitionLink from "../components/TransitionLink";
 import Device from "../components/Device";
 import TaglineReveal from "../components/TaglineReveal";
@@ -128,6 +129,11 @@ function Hero() {
         <div className="hero__actions">
           <AppStoreButton className="button button--primary button--lg">{t("hero.download")}</AppStoreButton>
           <p className="hero__note">{t("hero.note")}</p>
+          {marketNotice && (
+            <p className="hero__market">
+              <a href="#market-notice">{marketNotice.short}</a>
+            </p>
+          )}
         </div>
         <ul className="hero__proof">
           {proof.map((item) => (

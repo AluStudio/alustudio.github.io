@@ -77,6 +77,16 @@
     color: $ink-muted;
   }
 
+  &__market {
+    @include text("sm");
+    font-weight: 600;
+
+    a {
+      color: $amber;
+      text-underline-offset: 3px;
+    }
+  }
+
   &__proof {
     display: flex;
     flex-wrap: wrap;

@@ -1,5 +1,5 @@
 {
-  "_doc": "The DingPOS site's languages, mirroring the app's l10n/languages.json (same code, kind and order). code: the app's lproj id, also the locale folder and FAQ pack name. label: the language's own name as the app's settings show it. hreflang: the code Google accepts, also <html lang>. pathPrefix: hreflang in lowercase ('' for en, the x-default). shipped: true once the language has its own URLs, hreflang entries and sitemap lines. kind: source | owner | generated | translated (translated = from en only, by `npm run l10n`). Rules: docs/specs/seo-aeo.md §多語系 URL.",
+  "_doc": "The DingPOS site's languages, mirroring the app's l10n/languages.json (same code, kind and order). code: the app's lproj id, also the locale folder and FAQ pack name. label: the language's own name as the app's settings show it. hreflang: the code Google accepts, also <html lang>. pathPrefix: hreflang in lowercase ('' for en, the x-default). shipped: true once the language has its own URLs, hreflang entries and sitemap lines. hreflangTags (optional): the hreflang values the language's pages announce when they target only some regions — de lists de-AT and de-CH, because DingPOS has no TSE and may not be advertised in Germany (§ 146a Abs. 1 Satz 5 AO); <html lang> stays hreflang. kind: source | owner | generated | translated (translated = from en only, by `npm run l10n`). Rules: docs/specs/seo-aeo.md §多語系 URL.",
   "languages": [
     { "code": "en", "kind": "source", "label": "English", "hreflang": "en", "pathPrefix": "", "ogLocale": "en_US", "shipped": true },
     { "code": "zh-Hant", "kind": "owner", "label": "繁體中文", "hreflang": "zh-Hant", "pathPrefix": "zh-hant", "ogLocale": "zh_TW", "shipped": true },
@@ -11,7 +11,7 @@
     { "code": "id", "kind": "translated", "label": "Bahasa Indonesia", "hreflang": "id", "pathPrefix": "id", "ogLocale": "id_ID", "shipped": true },
     { "code": "es-419", "kind": "translated", "label": "Español (Latinoamérica)", "hreflang": "es", "pathPrefix": "es", "ogLocale": "es_LA", "shipped": true },
     { "code": "fr", "kind": "translated", "label": "Français", "hreflang": "fr", "pathPrefix": "fr", "ogLocale": "fr_FR", "shipped": true },
-    { "code": "de", "kind": "translated", "label": "Deutsch", "hreflang": "de", "pathPrefix": "de", "ogLocale": "de_DE", "shipped": true },
+    { "code": "de", "kind": "translated", "label": "Deutsch", "hreflang": "de", "hreflangTags": ["de-AT", "de-CH"], "pathPrefix": "de", "ogLocale": "de_AT", "shipped": true },
     { "code": "pt-BR", "kind": "translated", "label": "Português (Brasil)", "hreflang": "pt-BR", "pathPrefix": "pt-br", "ogLocale": "pt_BR", "shipped": true },
     { "code": "it", "kind": "translated", "label": "Italiano", "hreflang": "it", "pathPrefix": "it", "ogLocale": "it_IT", "shipped": true },
     { "code": "nl", "kind": "translated", "label": "Nederlands", "hreflang": "nl", "pathPrefix": "nl", "ogLocale": "nl_NL", "shipped": true },

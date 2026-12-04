@@ -83,9 +83,11 @@ const readFaq = (code) => import(pathToFileURL(join(__dirname, "..", "src", "dat
 const LOCALES = await Promise.all(
   JSON.parse(readFileSync(registryPath, "utf8"))
     .languages.filter((l) => l.shipped)
-    .map(async ({ code, hreflang, pathPrefix, ogLocale }) => ({
+    .map(async ({ code, hreflang, hreflangTags, pathPrefix, ogLocale }) => ({
       code,
       hreflang,
+      // A language aimed at only some regions announces those (de: de-AT, de-CH).
+      hreflangTags: hreflangTags ?? [hreflang],
       pathPrefix: pathPrefix ? `${pathPrefix}/` : "",
       ogLocale,
       faq: await readFaq(code),
@@ -535,7 +537,7 @@ for (const { path, title, description, jsonLd, standalone, locale, url } of page
   const versions = standalone
     ? []
     : [
-        ...LOCALES.map((l) => ({ hreflang: l.hreflang, href: routeUrl(l, path) })),
+        ...LOCALES.flatMap((l) => l.hreflangTags.map((hreflang) => ({ hreflang, href: routeUrl(l, path) }))),
         { hreflang: "x-default", href: routeUrl(DEFAULT_LOCALE, path) },
       ];
   let html = setSelfCanonical(template, url);

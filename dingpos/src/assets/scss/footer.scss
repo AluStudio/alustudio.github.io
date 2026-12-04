@@ -5,6 +5,21 @@
   border-top: 1px solid $line;
   background: $surface;
 
+  &__notice {
+    margin-bottom: s(600);
+    padding: s(300);
+    border: 1px solid $line-strong;
+    border-radius: $radius-xl;
+    background: $amber-soft;
+    @include text("sm");
+    color: $ink;
+  }
+
+  &__notice-title {
+    margin-bottom: s(75);
+    font-weight: 700;
+  }
+
   &__inner {
     display: grid;
     gap: s(500);

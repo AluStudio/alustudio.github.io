@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import { EnvelopeSimple } from "@phosphor-icons/react";
 import { getGuides } from "../data/guides";
+import { marketNotice } from "../data/market-notices";
 import Brand from "./Brand";
 import "../assets/scss/footer.scss";
 
@@ -16,6 +17,14 @@ function Footer() {
 
   return (
     <footer className="footer">
+      {marketNotice && (
+        <div className="shell">
+          <aside className="footer__notice" id="market-notice">
+            <p className="footer__notice-title">{marketNotice.title}</p>
+            <p>{marketNotice.text}</p>
+          </aside>
+        </div>
+      )}
       <div className="shell footer__inner">
         <div className="footer__brand">
           <Link to="/" className="footer__home">

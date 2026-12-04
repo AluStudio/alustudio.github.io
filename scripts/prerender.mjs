@@ -123,7 +123,12 @@ function auditAlternates(route, html, pages, sitemapRoutes) {
   const self = set.find((a) => a.path === route && a.hreflang !== "x-default");
   if (!self) return [`${route}: hreflang set does not list the page itself`];
   const lang = html.match(/<html\b[^>]*\blang="([^"]*)"/)?.[1];
-  if (lang !== self.hreflang) errors.push(`${route}: <html lang="${lang}"> but hreflang says ${self.hreflang}`);
+  // A page aimed at some regions lists language-region tags (de-AT, de-CH) under its plain language.
+  const selfTags = set.filter((a) => a.path === route && a.hreflang !== "x-default").map((a) => a.hreflang);
+  const regional = selfTags.every((tag) => new RegExp(`^${lang}-[A-Z]{2}$`).test(tag));
+  if (!selfTags.includes(lang) && !regional) {
+    errors.push(`${route}: <html lang="${lang}"> but hreflang says ${selfTags.join(", ")}`);
+  }
   for (const { path } of set) {
     if (path === route) continue;
     if (!sitemapRoutes.has(path)) {

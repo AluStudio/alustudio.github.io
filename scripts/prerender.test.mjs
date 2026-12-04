@@ -139,6 +139,22 @@ test("auditRoutes accepts a reciprocal hreflang pair with matching html lang", (
   assert.deepEqual(auditRoutes(pages), []);
 });
 
+test("auditRoutes accepts region tags under the page's plain language, and only those", () => {
+  const regional = [
+    ["en", "/dingpos/pricing/"],
+    ["de-AT", "/dingpos/de/pricing/"],
+    ["de-CH", "/dingpos/de/pricing/"],
+    ["x-default", "/dingpos/pricing/"],
+  ];
+  const pages = new Map([
+    ["/dingpos/pricing/", localePage("en", "Pricing", regional)],
+    ["/dingpos/de/pricing/", localePage("de", "Preise", regional)],
+  ]);
+  assert.deepEqual(auditRoutes(pages), []);
+  pages.set("/dingpos/de/pricing/", localePage("fr", "Preise", regional));
+  assert.deepEqual(auditRoutes(pages), ['/dingpos/de/pricing/: <html lang="fr"> but hreflang says de-AT, de-CH']);
+});
+
 test("auditRoutes flags wrong html lang, missing self and non-reciprocal sets", () => {
   const pages = new Map([
     ["/dingpos/pricing/", localePage("en", "Pricing", TRIO)],
