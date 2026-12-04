@@ -417,7 +417,7 @@
   "privacy": {
     "title": "Politique de confidentialité",
     "meta_description": "Comment DingPOS, l’application de caisse sur iPad conçue pour fonctionner sans connexion, traite vos données : les données de votre commerce restent sur votre appareil et les sauvegardes facultatives vont uniquement vers votre propre compte cloud.",
-    "effective_date": "Date d’entrée en vigueur : 4 novembre 2026",
+    "effective_date": "Date d’entrée en vigueur : 4 décembre 2026",
     "intro": "ALU Studio (« nous ») a développé DingPOS (« l’application »). DingPOS est une caisse conçue avec la confidentialité au cœur : les données de votre commerce vous appartiennent. Cette politique de confidentialité explique comment nous traitons vos informations lorsque vous utilisez l’application.",
     "local_storage": {
       "title": "Comment vos données sont stockées",
@@ -474,6 +474,31 @@
     "children": {
       "title": "Confidentialité des enfants",
       "desc": "DingPOS est un outil de caisse professionnel. Il n’est pas conçu pour les enfants et ne collecte pas d’informations personnelles les concernant."
+    },
+    "retention": {
+      "title": "Durée de conservation des données",
+      "desc": "La copie de la base de données, les photos et les vidéos d’un rapport d’assistance sont supprimées au bout de 30 jours ; le texte du rapport est conservé jusqu’à ce que vous nous demandiez de le supprimer. Les événements de l’application enregistrés sur notre serveur sont conservés 180 jours, puis uniquement sous forme de totaux quotidiens ; les justificatifs d’achat sont conservés aussi longtemps que nécessaire pour la facturation et la comptabilité. L’enregistrement de l’installation et les identifiants d’attribution publicitaire sont conservés jusqu’à ce que vous nous demandiez de les supprimer. Les rapports de plantage sont supprimés au bout de 90 jours. Firebase Analytics supprime les événements après 14 mois, et les données liées à l’identifiant d’installation 14 mois après sa dernière activité."
+    },
+    "website": {
+      "title": "Ce site web",
+      "desc": "Cette politique couvre aussi alu-studio.com, le site web sur lequel se trouve cette page. Le site n’utilise aucun cookie et n’affiche aucune publicité. Certaines pages conservent vos choix d’affichage, comme la langue, le thème ou la devise, dans le stockage local de votre navigateur ; ils restent sur votre appareil et ne nous sont pas envoyés.",
+      "items": [
+        "Hébergement : Cloudflare héberge le site web. Pour diffuser chaque page et protéger le site contre les attaques, il traite votre adresse IP et les informations techniques que votre navigateur envoie avec la requête.",
+        "Statistiques : en dehors de l’UE, Cloudflare Web Analytics comptabilise les pages vues et mesure la vitesse de chargement des pages. Il n’utilise aucun cookie, ne stocke rien sur votre appareil et ne vous reconnaît pas d’une visite à l’autre. Cloudflare conserve les mesures individuelles pendant sept jours, puis uniquement des totaux ; nous voyons des totaux tels que les pages vues, les sites référents, les pays, les navigateurs et les temps de chargement des six derniers mois. Les visites en provenance de l’UE ne sont pas mesurées.",
+        "E-mail : lorsque vous nous écrivez, nous recevons votre adresse e-mail et votre message, et nous les utilisons uniquement pour vous répondre. Nous ne conservons la conversation que le temps nécessaire au traitement de votre demande. Notre messagerie repose sur Gmail, de Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Pour les utilisateurs de l’UE, de l’EEE, du Royaume-Uni et de la Suisse",
+      "desc": "Shih Shiang Jih, exerçant sous le nom d’ALU Studio à Taïwan, est le responsable du traitement décrit dans cette politique. Contact : alustudio14@gmail.com. Les fiches clients contenues dans un rapport d’assistance font exception : la boutique en reste responsable, et nous ne les utilisons que pour le compte de la boutique, afin de résoudre le problème signalé.",
+      "items": [
+        "Base juridique : nous vérifions votre abonnement et répondons à vos rapports d’assistance pour exécuter le contrat qui nous lie (art. 6, par. 1, point b), du RGPD). Tout le reste repose sur nos intérêts légitimes (art. 6, par. 1, point f), du RGPD) : fournir et sécuriser le site web, comptabiliser les visites, repérer les plantages, comprendre comment l’application est utilisée, savoir lesquelles de nos publicités amènent des abonnés, et répondre aux autres messages. Au Royaume-Uni, les mêmes dispositions du RGPD britannique s’appliquent ; en Suisse, c’est la loi fédérale sur la protection des données.",
+        "Transferts : vous nous envoyez vos données directement à Taïwan, pays qui ne bénéficie d’aucune décision d’adéquation de l’UE, du Royaume-Uni ni de la Suisse ; c’est là que nous lisons les messages et les rapports d’assistance. Nos prestataires Cloudflare (le site web, notre serveur et son stockage), Google (Firebase, Gmail) et Slack (une courte notification à l’arrivée d’un rapport d’assistance) traitent des données aux États-Unis et dans d’autres pays où ils sont présents. Ils sont certifiés au titre du cadre de protection des données UE–États-Unis, de son extension pour le Royaume-Uni et du cadre de protection des données Suisse–États-Unis.",
+        "Vos droits : vous pouvez demander l’accès à vos données personnelles, leur rectification ou leur effacement, la limitation de leur traitement, ou une copie dans un format portable. Écrivez-nous ; nous répondons dans le délai prévu par la loi et vous prévenons si nous avons besoin de plus de temps.",
+        "Droit d’opposition : vous pouvez vous opposer à tout moment au traitement fondé sur nos intérêts légitimes. Écrivez-nous et nous cesserons ce traitement, sauf si nous avons des motifs impérieux de le poursuivre.",
+        "Aucune loi ne vous oblige à nous communiquer des données, mais sans elles, nous ne pouvons ni vérifier un abonnement ni répondre à une demande.",
+        "Réclamations : vous pouvez nous adresser une réclamation ou en adresser une à une autorité de protection des données : dans l’EEE, à celle du pays où vous vivez, travaillez ou estimez que l’infraction a eu lieu ; au Royaume-Uni, à l’Information Commissioner’s Office (ICO) ; en Suisse, au Préposé fédéral à la protection des données et à la transparence (PFPDT)."
+      ]
     },
     "changes": {
       "title": "Modifications de cette politique",

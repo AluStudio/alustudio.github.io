@@ -417,7 +417,7 @@
   "privacy": {
     "title": "Maxfiylik siyosati",
     "meta_description": "Oflayn ishlaydigan iPad kassa dasturi DingPOS ma’lumotlaringiz bilan qanday ishlaydi: biznes yozuvlari qurilmangizda qoladi, ixtiyoriy zaxira nusxalar esa faqat o‘zingizning bulut hisobingizga yuboriladi.",
-    "effective_date": "Kuchga kirgan sana: 2026-yil 4-noyabr",
+    "effective_date": "Kuchga kirgan sana: 2026-yil 4-dekabr",
     "intro": "ALU Studio («biz») DingPOS («ilova») dasturini ishlab chiqdi. DingPOS maxfiylik asosiga qurilgan kassa dasturi — biznes ma’lumotlaringiz sizga tegishli. Ushbu Maxfiylik siyosati ilovadan foydalanganingizda ma’lumotlaringiz bilan qanday ishlashimizni tushuntiradi.",
     "local_storage": {
       "title": "Ma’lumotlaringiz qanday saqlanadi",
@@ -474,6 +474,31 @@
     "children": {
       "title": "Bolalar maxfiyligi",
       "desc": "DingPOS — tijorat kassa vositasi. U bolalar uchun mo‘ljallanmagan va bolalarning shaxsiy ma’lumotlarini to‘plamaydi."
+    },
+    "retention": {
+      "title": "Ma’lumotlarni qancha vaqt saqlaymiz",
+      "desc": "Yordam so‘rovidagi ma’lumotlar bazasi nusxasi, fotosuratlar va videolar 30 kundan keyin o‘chiriladi; so‘rovning matni siz o‘chirishni so‘raguningizcha saqlanadi. Serverimizdagi ilova voqealari 180 kun saqlanadi, undan keyin faqat kunlik jami ko‘rsatkichlar sifatida qoladi; xarid yozuvlari hisob-kitob va buxgalteriya uchun kerak bo‘lgan muddat davomida saqlanadi. O‘rnatish yozuvi va reklama manbasini aniqlash identifikatorlari siz o‘chirishni so‘raguningizcha saqlanadi. Ishdan chiqish hisobotlari 90 kundan keyin o‘chiriladi. Firebase Analytics voqealarni 14 oydan keyin, o‘rnatish identifikatoriga bog‘langan ma’lumotlarni esa oxirgi faollikdan 14 oy o‘tgach o‘chiradi."
+    },
+    "website": {
+      "title": "Ushbu veb-sayt",
+      "desc": "Ushbu siyosat alu-studio.com saytini, ya’ni siz hozir turgan sahifani ham qamrab oladi. Sayt cookie fayllarini o‘rnatmaydi va reklama ko‘rsatmaydi. Ba’zi sahifalar til, mavzu yoki valyuta kabi ko‘rinish tanlovlaringizni brauzeringizning mahalliy xotirasida saqlaydi; ular qurilmangizda qoladi va bizga yuborilmaydi.",
+      "items": [
+        "Xosting: saytni Cloudflare yetkazib beradi. Har bir sahifani yetkazish va saytni hujumlardan himoya qilish uchun u IP manzilingizni hamda brauzeringiz so‘rov bilan birga yuboradigan texnik ma’lumotlarni qayta ishlaydi.",
+        "Statistika: Yevropa Ittifoqidan tashqarida Cloudflare Web Analytics sahifa ko‘rishlarini sanaydi va sahifalar qanchalik tez yuklanishini o‘lchaydi. U cookie fayllaridan foydalanmaydi, qurilmangizda hech narsa saqlamaydi va sizni bir tashrifdan keyingisiga tanimaydi. Cloudflare alohida o‘lchovlarni yetti kun saqlaydi, so‘ng faqat jami ko‘rsatkichlarni qoldiradi; biz oxirgi olti oy uchun sahifa ko‘rishlari, yo‘naltiruvchi saytlar, davlatlar, brauzerlar va yuklanish vaqtlari kabi jami ko‘rsatkichlarni ko‘ramiz. Yevropa Ittifoqidan kelgan tashriflar o‘lchanmaydi.",
+        "Elektron pochta: bizga yozganingizda biz elektron pochta manzilingiz va xabaringizni olamiz va ulardan faqat sizga javob berish uchun foydalanamiz. Yozishmani faqat so‘rovingizni hal qilish uchun kerak bo‘lgan muddatda saqlaymiz. Pochtamiz Google Gmail xizmatida ishlaydi."
+      ]
+    },
+    "gdpr": {
+      "title": "Yevropa Ittifoqi, YIH, Buyuk Britaniya va Shveytsariya foydalanuvchilari uchun",
+      "desc": "Tayvanda ALU Studio nomi bilan faoliyat yuritadigan Shih Shiang Jih ushbu siyosatda tavsiflangan ma’lumotlarni qayta ishlash bo‘yicha nazoratchi hisoblanadi. Aloqa: alustudio14@gmail.com. Yordam so‘rovi ichidagi mijoz yozuvlari bundan mustasno: ular uchun do‘kon javobgar bo‘lib qoladi, biz esa ulardan faqat do‘kon nomidan, xabar qilingan muammoni hal qilish uchun foydalanamiz.",
+      "items": [
+        "Huquqiy asos: obunangizni tekshirish va yordam so‘rovlaringizga javob berish siz bilan tuzilgan shartnomamizni bajarish uchun amalga oshiriladi (GDPRning 6(1)(b)-moddasi). Qolgan hamma narsa qonuniy manfaatlarimizga asoslanadi (GDPRning 6(1)(f)-moddasi): saytni yetkazib berish va himoya qilish, tashriflarni hisoblash, ishdan chiqishlarni topish, ilovadan qanday foydalanilishini tushunish, qaysi reklamalarimiz obunachilar keltirishini bilish va boshqa xabarlarga javob berish. Buyuk Britaniyada UK GDPRning xuddi shu qoidalari, Shveytsariyada esa Ma’lumotlarni himoya qilish to‘g‘risidagi federal qonun qo‘llanadi.",
+        "Uzatish: ma’lumotlaringizni bevosita Tayvandagi bizga yuborasiz; Tayvan uchun Yevropa Ittifoqi, Buyuk Britaniya yoki Shveytsariyaning tegishlilik to‘g‘risidagi qarori yo‘q; xabarlar va yordam so‘rovlarini biz o‘sha yerda o‘qiymiz. Provayderlarimiz Cloudflare (sayt, serverimiz va uning xotirasi), Google (Firebase, Gmail) va Slack (yordam so‘rovi kelganda qisqa xabar) ma’lumotlarni Qo‘shma Shtatlarda va ular faoliyat yuritadigan boshqa mamlakatlarda qayta ishlaydi. Ular Yevropa Ittifoqi–AQSH Ma’lumotlar maxfiyligi doirasi (EU–U.S. Data Privacy Framework), uning Buyuk Britaniya kengaytmasi va Shveytsariya–AQSH Ma’lumotlar maxfiyligi doirasi (Swiss–U.S. Data Privacy Framework) bo‘yicha sertifikatlangan.",
+        "Huquqlaringiz: shaxsiy ma’lumotlaringiz bilan tanishishni, ularni tuzatish yoki o‘chirishni, qayta ishlashni cheklashni yoxud ko‘chirib o‘tkazish mumkin bo‘lgan formatda nusxasini olishni so‘rashingiz mumkin. Bizga yozing; biz qonun ruxsat etgan muddatda javob beramiz, ko‘proq vaqt kerak bo‘lsa, sizga xabar beramiz.",
+        "E’tiroz bildirish huquqi: qonuniy manfaatlarimizga asoslangan qayta ishlashga istalgan vaqt e’tiroz bildirishingiz mumkin. Bizga yozing, davom ettirish uchun jiddiy sabablarimiz bo‘lmasa, to‘xtatamiz.",
+        "Hech bir qonun sizni bizga ma’lumot berishga majburlamaydi, ammo ularsiz biz obunani tekshira olmaymiz yoki so‘rovga javob bera olmaymiz.",
+        "Shikoyatlar: shikoyatni bizga yoki ma’lumotlarni himoya qilish organiga yuborishingiz mumkin: YIHda — yashash, ishlash joyingiz yoki buzilish sodir bo‘lgan deb hisoblagan joydagi organga; Buyuk Britaniyada — Axborot komissari idorasiga (ICO); Shveytsariyada — Ma’lumotlarni himoya qilish va axborot bo‘yicha federal komissarga (FDPIC)."
+      ]
     },
     "changes": {
       "title": "Siyosatdagi o‘zgarishlar",

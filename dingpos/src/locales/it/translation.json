@@ -417,7 +417,7 @@
   "privacy": {
     "title": "Informativa sulla privacy",
     "meta_description": "Come DingPOS, l'app POS per iPad che funziona anche offline, tratta i tuoi dati: i dati del negozio restano sul tuo dispositivo e i backup facoltativi vanno solo nel tuo account cloud.",
-    "effective_date": "In vigore dal 4 novembre 2026",
+    "effective_date": "In vigore dal 4 dicembre 2026",
     "intro": "ALU Studio («noi») ha sviluppato DingPOS («l'app»). DingPOS è un punto cassa progettato con la privacy al centro: i dati della tua attività sono tuoi. Questa informativa sulla privacy spiega come trattiamo le tue informazioni quando usi l'app.",
     "local_storage": {
       "title": "Come vengono conservati i tuoi dati",
@@ -474,6 +474,31 @@
     "children": {
       "title": "Privacy dei minori",
       "desc": "DingPOS è uno strumento commerciale per il punto cassa. Non è pensato per i bambini e non raccoglie informazioni personali dei minori."
+    },
+    "retention": {
+      "title": "Per quanto tempo conserviamo i dati",
+      "desc": "La copia del database, le foto e i video di una segnalazione all'assistenza vengono eliminati dopo 30 giorni; il testo della segnalazione viene conservato finché non ci chiedi di eliminarlo. Gli eventi dell'app sul nostro server vengono conservati per 180 giorni e poi solo come totali giornalieri; i dati degli acquisti vengono conservati per il tempo che ci serve per la fatturazione e la contabilità. Il record dell'installazione e gli identificatori di attribuzione degli annunci vengono conservati finché non ci chiedi di eliminarli. I rapporti sui crash vengono eliminati dopo 90 giorni. Firebase Analytics elimina gli eventi dopo 14 mesi e i dati collegati all'identificatore dell'installazione 14 mesi dopo l'ultima attività."
+    },
+    "website": {
+      "title": "Questo sito web",
+      "desc": "Questa informativa riguarda anche alu-studio.com, il sito web su cui si trova questa pagina. Il sito non imposta cookie e non mostra annunci. Alcune pagine conservano le tue scelte di visualizzazione, come lingua, tema o valuta, nella memoria locale del browser; restano sul tuo dispositivo e non vengono inviate a noi.",
+      "items": [
+        "Hosting: il sito web è servito da Cloudflare. Per consegnare ogni pagina e proteggere il sito dagli attacchi, Cloudflare tratta il tuo indirizzo IP e i dettagli tecnici che il browser invia con la richiesta.",
+        "Statistiche: fuori dall'UE, Cloudflare Web Analytics conta le visualizzazioni di pagina e misura la velocità di caricamento. Non usa cookie, non memorizza nulla sul tuo dispositivo e non ti riconosce da una visita all'altra. Cloudflare conserva le singole misurazioni per sette giorni e poi solo i totali; noi vediamo totali come visualizzazioni di pagina, siti di provenienza, paesi, browser e tempi di caricamento degli ultimi sei mesi. Le visite dall'UE non vengono misurate.",
+        "E-mail: quando ci scrivi, riceviamo il tuo indirizzo e-mail e il tuo messaggio e li usiamo solo per risponderti. Conserviamo la conversazione solo per il tempo che ci serve a gestire la tua richiesta. Il nostro servizio di posta elettronica è gestito tramite Gmail di Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Per gli utenti dell'UE, del SEE, del Regno Unito e della Svizzera",
+      "desc": "Shih Shiang Jih, che opera come ALU Studio a Taiwan, è il titolare del trattamento descritto in questa informativa. Contatto: alustudio14@gmail.com. Fanno eccezione i dati dei clienti contenuti in una segnalazione all'assistenza: ne resta responsabile il negozio, e noi li usiamo solo per conto del negozio, per risolvere il problema segnalato.",
+      "items": [
+        "Base giuridica: verifichiamo il tuo abbonamento e rispondiamo alle tue segnalazioni all'assistenza per adempiere al contratto con te (art. 6, par. 1, lett. b, GDPR). Tutto il resto si fonda sui nostri legittimi interessi (art. 6, par. 1, lett. f, GDPR): fornire e proteggere il sito web, contare le visite, individuare i crash, capire come viene usata l'app, scoprire quali nostri annunci portano abbonati e rispondere agli altri messaggi. Nel Regno Unito si applicano le corrispondenti disposizioni del UK GDPR e in Svizzera la legge federale sulla protezione dei dati.",
+        "Trasferimenti: invii i tuoi dati direttamente a noi a Taiwan, che non ha una decisione di adeguatezza da parte di UE, Regno Unito o Svizzera; è lì che leggiamo i messaggi e le segnalazioni all'assistenza. I nostri fornitori Cloudflare (il sito web, il nostro server e il relativo archivio), Google (Firebase, Gmail) e Slack (una breve notifica quando arriva una segnalazione all'assistenza) trattano i dati negli Stati Uniti e negli altri paesi in cui operano. Sono certificati nell'ambito dell'EU–U.S. Data Privacy Framework, della sua estensione per il Regno Unito e dello Swiss–U.S. Data Privacy Framework.",
+        "I tuoi diritti: puoi chiedere l'accesso ai tuoi dati personali, la loro rettifica o cancellazione, la limitazione del trattamento o una copia in formato portabile. Scrivici; rispondiamo entro i termini consentiti dalla legge e ti avvisiamo se ci serve più tempo.",
+        "Diritto di opposizione: puoi opporti in qualsiasi momento al trattamento fondato sul nostro legittimo interesse. Scrivici e smetteremo, a meno che non abbiamo motivi legittimi cogenti per continuare.",
+        "Nessuna legge ti obbliga a fornirci dati, ma senza di essi non possiamo verificare un abbonamento né rispondere a una richiesta.",
+        "Reclami: puoi presentare reclamo a noi o a un'autorità di controllo per la protezione dei dati: nel SEE, quella del luogo in cui vivi, lavori o ritieni sia avvenuta la violazione; nel Regno Unito, l'Information Commissioner's Office (ICO); in Svizzera, l'Incaricato federale della protezione dei dati e della trasparenza (IFPDT)."
+      ]
     },
     "changes": {
       "title": "Modifiche a questa informativa",

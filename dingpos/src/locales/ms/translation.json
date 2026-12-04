@@ -417,7 +417,7 @@
   "privacy": {
     "title": "Dasar Privasi",
     "meta_description": "Cara DingPOS, aplikasi sistem point of sale (POS) untuk iPad yang berfungsi tanpa internet, mengendalikan data anda: rekod perniagaan kekal pada peranti anda, dan sandaran pilihan hanya dihantar ke akaun awan anda sendiri.",
-    "effective_date": "Tarikh berkuat kuasa: 4 November 2026",
+    "effective_date": "Tarikh berkuat kuasa: 4 Disember 2026",
     "intro": "ALU Studio (\"kami\") membangunkan DingPOS (\"aplikasi\"). DingPOS ialah aplikasi sistem point of sale (POS) yang dibina dengan privasi sebagai teras — data perniagaan anda milik anda. Dasar Privasi ini menerangkan cara kami mengendalikan maklumat anda apabila anda menggunakan aplikasi.",
     "local_storage": {
       "title": "Cara data anda disimpan",
@@ -474,6 +474,31 @@
     "children": {
       "title": "Privasi kanak-kanak",
       "desc": "DingPOS ialah aplikasi sistem point of sale (POS) untuk perniagaan. Ia tidak direka untuk kanak-kanak dan tidak mengumpul maklumat peribadi kanak-kanak."
+    },
+    "retention": {
+      "title": "Berapa lama kami menyimpan data",
+      "desc": "Salinan pangkalan data, foto dan video dalam laporan sokongan dipadam selepas 30 hari; teks laporan disimpan sehingga anda meminta kami memadamnya. Peristiwa aplikasi pada pelayan kami disimpan selama 180 hari dan selepas itu hanya sebagai jumlah harian; rekod pembelian disimpan selama kami memerlukannya untuk pengebilan dan perakaunan. Rekod pemasangan dan pengecam atribusi iklan disimpan sehingga anda meminta kami memadamnya. Laporan ranap dipadam selepas 90 hari. Firebase Analytics memadam peristiwa selepas 14 bulan, dan data yang dipautkan kepada pengecam pemasangan dipadam 14 bulan selepas aktiviti terakhirnya."
+    },
+    "website": {
+      "title": "Laman web ini",
+      "desc": "Dasar ini turut meliputi alu-studio.com, laman web tempat halaman ini berada. Laman web ini tidak menetapkan kuki dan tidak memaparkan iklan. Sesetengah halaman menyimpan pilihan paparan anda, seperti bahasa, tema atau mata wang, dalam storan setempat pelayar anda; pilihan ini kekal pada peranti anda dan tidak dihantar kepada kami.",
+      "items": [
+        "Pengehosan: Cloudflare menyajikan laman web ini. Untuk menghantar setiap halaman dan melindungi laman daripada serangan, Cloudflare memproses alamat IP anda dan butiran teknikal yang dihantar oleh pelayar anda bersama permintaan itu.",
+        "Statistik: di luar EU, Cloudflare Web Analytics mengira paparan halaman dan mengukur kelajuan halaman dimuatkan. Ia tidak menggunakan kuki, tidak menyimpan apa-apa pada peranti anda dan tidak mengecam anda dari satu lawatan ke lawatan berikutnya. Cloudflare menyimpan ukuran individu selama tujuh hari dan selepas itu hanya jumlah; kami melihat jumlah seperti paparan halaman, laman perujuk, negara, pelayar dan masa pemuatan bagi enam bulan lepas. Lawatan dari EU tidak diukur.",
+        "E-mel: apabila anda menulis kepada kami, kami menerima alamat e-mel dan mesej anda dan menggunakannya hanya untuk menjawab anda. Kami menyimpan perbualan itu hanya selama kami memerlukannya untuk menguruskan permintaan anda. E-mel kami dijalankan pada Gmail milik Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Untuk pengguna di EU, EEA, UK dan Switzerland",
+      "desc": "Shih Shiang Jih, yang berniaga sebagai ALU Studio di Taiwan, ialah pengawal bagi pemprosesan yang diterangkan dalam dasar ini. Hubungi: alustudio14@gmail.com. Rekod pelanggan dalam laporan sokongan ialah pengecualian: kedai kekal bertanggungjawab ke atasnya, dan kami menggunakannya hanya bagi pihak kedai untuk menyelesaikan masalah yang dilaporkan.",
+      "items": [
+        "Asas undang-undang: kami mengesahkan langganan anda dan menjawab laporan sokongan anda untuk melaksanakan kontrak kami dengan anda (Perkara 6(1)(b) GDPR). Segala yang lain berasaskan kepentingan sah kami (Perkara 6(1)(f) GDPR): menyampaikan dan melindungi laman web, mengira lawatan, mencari ranap, memahami cara aplikasi digunakan, mengetahui iklan kami yang membawa pelanggan, dan menjawab mesej lain. Di UK, peruntukan yang sama dalam UK GDPR terpakai, dan di Switzerland, Akta Persekutuan mengenai Perlindungan Data.",
+        "Pemindahan: anda menghantar data anda terus kepada kami di Taiwan, yang tidak mempunyai keputusan kecukupan daripada EU, UK atau Switzerland; kami membaca mesej dan laporan sokongan di sana. Penyedia kami, iaitu Cloudflare (laman web, pelayan kami dan storannya), Google (Firebase, Gmail) dan Slack (notis ringkas apabila laporan sokongan tiba), memproses data di Amerika Syarikat dan negara lain tempat mereka beroperasi. Mereka diperakui di bawah EU–U.S. Data Privacy Framework, Sambungan UK kepada EU–U.S. Data Privacy Framework dan Swiss–U.S. Data Privacy Framework.",
+        "Hak anda: anda boleh meminta akses kepada data peribadi anda, pembetulan atau pemadamannya, sekatan pemprosesannya, atau salinan dalam format mudah alih. Tulis kepada kami; kami akan menjawab dalam tempoh yang dibenarkan undang-undang dan memberitahu anda jika kami memerlukan masa lebih lama.",
+        "Hak membantah: anda boleh membantah pada bila-bila masa terhadap pemprosesan yang berasaskan kepentingan sah kami. Tulis kepada kami dan kami akan berhenti melainkan kami mempunyai sebab yang kukuh untuk meneruskannya.",
+        "Tiada undang-undang yang mewajibkan anda memberikan data kepada kami, tetapi tanpanya kami tidak dapat mengesahkan langganan atau menjawab permintaan.",
+        "Aduan: anda boleh membuat aduan kepada kami, atau kepada pihak berkuasa perlindungan data: di EEA, pihak berkuasa di tempat anda tinggal, bekerja atau menyangka pelanggaran berlaku; di UK, Pejabat Pesuruhjaya Maklumat (ICO); di Switzerland, Pesuruhjaya Perlindungan dan Maklumat Data Persekutuan (FDPIC)."
+      ]
     },
     "changes": {
       "title": "Perubahan pada dasar ini",

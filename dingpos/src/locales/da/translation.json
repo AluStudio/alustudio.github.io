@@ -417,7 +417,7 @@
   "privacy": {
     "title": "Privatlivspolitik",
     "meta_description": "Sådan behandler DingPOS, kassesystem-appen til iPad, der virker uden internet, dine data: dine forretningsdata bliver på din enhed, og valgfri backups gemmes kun i din egen cloudkonto.",
-    "effective_date": "Ikrafttrædelsesdato: 4. november 2026",
+    "effective_date": "Ikrafttrædelsesdato: 4. december 2026",
     "intro": "ALU Studio (\"vi\") har udviklet DingPOS (\"appen\"). DingPOS er et kassesystem bygget med privatlivet i centrum – dine forretningsdata tilhører dig. Denne privatlivspolitik forklarer, hvordan vi behandler dine oplysninger, når du bruger appen.",
     "local_storage": {
       "title": "Sådan gemmes dine data",
@@ -474,6 +474,31 @@
     "children": {
       "title": "Børns privatliv",
       "desc": "DingPOS er et kommercielt kassesystem. Det er ikke designet til børn og indsamler ikke personlige oplysninger om børn."
+    },
+    "retention": {
+      "title": "Hvor længe vi gemmer data",
+      "desc": "Databasekopien, fotos og video i en supportrapport slettes efter 30 dage. Rapportens tekst gemmes, indtil du beder os slette den. Appbegivenheder på vores server gemmes i 180 dage og derefter kun som daglige totaler. Købsoplysninger gemmes, så længe vi har brug for dem til fakturering og regnskab. Installationsposten og annonceattributionsidentifikatorerne gemmes, indtil du beder os slette dem. Nedbrudsrapporter slettes efter 90 dage. Firebase Analytics sletter begivenheder efter 14 måneder og de data, der er knyttet til installationsidentifikatoren, 14 måneder efter dens seneste aktivitet."
+    },
+    "website": {
+      "title": "Dette websted",
+      "desc": "Denne politik gælder også for alu-studio.com, det websted, du læser den på. Webstedet sætter ingen cookies og viser ingen annoncer. Nogle sider gemmer dine visningsvalg, f.eks. sprog, tema eller valuta, i din browsers lokale lager. De bliver på din enhed og sendes ikke til os.",
+      "items": [
+        "Hosting: Cloudflare leverer webstedet. For at levere hver side og beskytte webstedet mod angreb behandler Cloudflare din IP-adresse og de tekniske oplysninger, som din browser sender med forespørgslen.",
+        "Statistik: uden for EU tæller Cloudflare Web Analytics sidevisninger og måler, hvor hurtigt siderne indlæses. Den bruger ingen cookies, gemmer intet på din enhed og genkender dig ikke fra besøg til besøg. Cloudflare gemmer de enkelte målinger i syv dage og derefter kun totaler. Vi ser totaler som sidevisninger, henvisende websteder, lande, browsere og indlæsningstider for de seneste seks måneder. Besøg fra EU bliver ikke målt.",
+        "E-mail: når du skriver til os, modtager vi din e-mailadresse og din besked og bruger dem kun til at svare dig. Vi gemmer korrespondancen, kun så længe vi har brug for den til at behandle din henvendelse. Vores e-mail kører på Googles Gmail."
+      ]
+    },
+    "gdpr": {
+      "title": "For brugere i EU, EØS, Storbritannien og Schweiz",
+      "desc": "Shih Shiang Jih, der driver virksomhed under navnet ALU Studio i Taiwan, er dataansvarlig for den behandling, som denne politik beskriver. Kontakt: alustudio14@gmail.com. Kunderegistrene i en supportrapport er undtaget: Butikken er fortsat ansvarlig for dem, og vi bruger dem kun på butikkens vegne til at løse det rapporterede problem.",
+      "items": [
+        "Retsgrundlag: Vi kontrollerer dit abonnement og besvarer dine supportrapporter for at opfylde vores aftale med dig (art. 6, stk. 1, litra b, i GDPR). Alt andet bygger på vores legitime interesser (art. 6, stk. 1, litra f, i GDPR): at levere og sikre webstedet, tælle besøg, finde nedbrud, forstå hvordan appen bruges, finde ud af hvilke af vores annoncer der giver abonnenter, og besvare andre beskeder. I Storbritannien gælder de samme bestemmelser i UK GDPR, og i Schweiz gælder den føderale lov om databeskyttelse.",
+        "Overførsler: Du sender dine data direkte til os i Taiwan, som hverken har en tilstrækkelighedsafgørelse fra EU, Storbritannien eller Schweiz. Vi læser beskeder og supportrapporter dér. Vores leverandører Cloudflare (webstedet, vores server og dens lager), Google (Firebase, Gmail) og Slack (en kort besked, når en supportrapport ankommer) behandler data i USA og i andre lande, hvor de opererer. De er certificeret under EU–U.S. Data Privacy Framework, dets UK-udvidelse og Swiss–U.S. Data Privacy Framework.",
+        "Dine rettigheder: Du kan bede om indsigt i dine personoplysninger, om at få dem rettet eller slettet, om at få behandlingen begrænset eller om en kopi i et overførbart format. Skriv til os. Vi svarer inden for den frist, loven tillader, og giver dig besked, hvis vi har brug for længere tid.",
+        "Ret til indsigelse: Du kan til enhver tid gøre indsigelse mod behandling, der bygger på vores legitime interesser. Skriv til os, så stopper vi, medmindre vi har tvingende grunde til at fortsætte.",
+        "Ingen lov kræver, at du giver os data, men uden dem kan vi hverken kontrollere et abonnement eller besvare en henvendelse.",
+        "Klager: Du kan klage til os eller til en databeskyttelsesmyndighed: I EØS kan du klage til myndigheden i det land, hvor du bor eller arbejder, eller hvor du mener, at overtrædelsen fandt sted. I Storbritannien kan du klage til Information Commissioner's Office (ICO), og i Schweiz til Den Føderale Databeskyttelses- og Offentlighedskommissær (FDPIC)."
+      ]
     },
     "changes": {
       "title": "Ændringer af denne politik",

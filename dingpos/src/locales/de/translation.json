@@ -417,7 +417,7 @@
   "privacy": {
     "title": "Datenschutzerklärung",
     "meta_description": "So geht DingPOS, die auch offline nutzbare Kassen-App für das iPad, mit Ihren Daten um: Geschäftsdaten bleiben auf Ihrem Gerät, optionale Backups landen nur in Ihrem eigenen Cloud-Konto.",
-    "effective_date": "Gültig ab: 4. November 2026",
+    "effective_date": "Gültig ab: 4. Dezember 2026",
     "intro": "ALU Studio („wir“) hat DingPOS („die App“) entwickelt. DingPOS ist eine Kassen-App, bei der der Datenschutz im Mittelpunkt steht – Ihre Geschäftsdaten gehören Ihnen. Diese Datenschutzerklärung beschreibt, wie wir mit Ihren Informationen umgehen, wenn Sie die App nutzen.",
     "local_storage": {
       "title": "So werden Ihre Daten gespeichert",
@@ -474,6 +474,31 @@
     "children": {
       "title": "Datenschutz für Kinder",
       "desc": "DingPOS ist ein Kassenwerkzeug für den gewerblichen Einsatz. Die App richtet sich nicht an Kinder und erfasst keine personenbezogenen Daten von Kindern."
+    },
+    "retention": {
+      "title": "Wie lange wir Daten aufbewahren",
+      "desc": "Die Datenbankkopie, Fotos und Videos einer Supportmeldung werden nach 30 Tagen gelöscht; der Text der Meldung bleibt gespeichert, bis Sie uns um Löschung bitten. App-Ereignisse auf unserem Server werden 180 Tage aufbewahrt und danach nur noch als Tagessummen; Kaufdaten bewahren wir so lange auf, wie wir sie für Abrechnung und Buchhaltung benötigen. Der Installationsdatensatz und die Kennungen der Anzeigenzuordnung bleiben gespeichert, bis Sie uns um Löschung bitten. Absturzberichte werden nach 90 Tagen gelöscht. Firebase Analytics löscht Ereignisse nach 14 Monaten und die mit der Installationskennung verknüpften Daten 14 Monate nach der letzten Aktivität."
+    },
+    "website": {
+      "title": "Diese Website",
+      "desc": "Diese Erklärung gilt auch für alu-studio.com, die Website, auf der Sie sich gerade befinden. Die Website setzt keine Cookies und zeigt keine Werbung. Einige Seiten speichern Ihre Anzeigeeinstellungen, etwa Sprache, Design oder Währung, im lokalen Speicher Ihres Browsers; diese bleiben auf Ihrem Gerät und werden nicht an uns gesendet.",
+      "items": [
+        "Hosting: Cloudflare liefert die Website aus. Um jede Seite auszuliefern und die Website vor Angriffen zu schützen, verarbeitet Cloudflare Ihre IP-Adresse und die technischen Angaben, die Ihr Browser mit der Anfrage sendet.",
+        "Statistik: Außerhalb der EU zählt Cloudflare Web Analytics Seitenaufrufe und misst, wie schnell Seiten laden. Dabei kommen keine Cookies zum Einsatz, es wird nichts auf Ihrem Gerät gespeichert, und Sie werden von einem Besuch zum nächsten nicht wiedererkannt. Cloudflare bewahrt die einzelnen Messwerte sieben Tage lang auf und danach nur noch Summen; wir sehen Summen wie Seitenaufrufe, verweisende Websites, Länder, Browser und Ladezeiten der letzten sechs Monate. Besuche aus der EU werden nicht gemessen.",
+        "E-Mail: Wenn Sie uns schreiben, erhalten wir Ihre E-Mail-Adresse und Ihre Nachricht und verwenden sie ausschließlich, um Ihnen zu antworten. Den Schriftverkehr bewahren wir nur so lange auf, wie wir ihn zur Bearbeitung Ihres Anliegens brauchen. Unsere E-Mails laufen über Google Gmail."
+      ]
+    },
+    "gdpr": {
+      "title": "Für Nutzer:innen in der EU, im EWR, im Vereinigten Königreich und in der Schweiz",
+      "desc": "Verantwortlicher für die in dieser Erklärung beschriebene Verarbeitung ist Shih Shiang Jih, der in Taiwan unter dem Namen ALU Studio tätig ist. Kontakt: alustudio14@gmail.com. Eine Ausnahme bilden die Kundendatensätze in einer Supportmeldung: Dafür bleibt der Laden verantwortlich, und wir verwenden sie nur im Auftrag des Ladens, um das gemeldete Problem zu lösen.",
+      "items": [
+        "Rechtsgrundlage: Wir prüfen Ihr Abonnement und beantworten Ihre Supportmeldungen, um unseren Vertrag mit Ihnen zu erfüllen (Art. 6 Abs. 1 lit. b DSGVO). Alles Übrige beruht auf unseren berechtigten Interessen (Art. 6 Abs. 1 lit. f DSGVO): die Website bereitzustellen und abzusichern, Besuche zu zählen, Abstürze zu finden, zu verstehen, wie die App genutzt wird, zu erfahren, welche unserer Anzeigen Abonnenten bringen, und andere Nachrichten zu beantworten. Im Vereinigten Königreich gelten dieselben Bestimmungen der UK GDPR, in der Schweiz das Bundesgesetz über den Datenschutz.",
+        "Übermittlungen: Sie senden Ihre Daten direkt an uns nach Taiwan, für das weder die EU noch das Vereinigte Königreich noch die Schweiz einen Angemessenheitsbeschluss erlassen haben; dort lesen wir Nachrichten und Supportmeldungen. Unsere Dienstleister Cloudflare (die Website, unser Server und dessen Speicher), Google (Firebase, Gmail) und Slack (eine kurze Benachrichtigung, wenn eine Supportmeldung eingeht) verarbeiten Daten in den USA und in anderen Ländern, in denen sie tätig sind. Sie sind unter dem EU-U.S. Data Privacy Framework, seiner UK-Erweiterung und dem Swiss-U.S. Data Privacy Framework zertifiziert.",
+        "Ihre Rechte: Sie können Auskunft über Ihre personenbezogenen Daten, deren Berichtigung oder Löschung, die Einschränkung der Verarbeitung oder eine Kopie in einem übertragbaren Format verlangen. Schreiben Sie uns; wir antworten innerhalb der gesetzlichen Frist und teilen Ihnen mit, wenn wir länger brauchen.",
+        "Widerspruchsrecht: Sie können jederzeit der Verarbeitung widersprechen, die auf unseren berechtigten Interessen beruht. Schreiben Sie uns, und wir beenden sie, es sei denn, wir können zwingende Gründe für die Fortsetzung nachweisen.",
+        "Kein Gesetz verpflichtet Sie, uns Daten zu geben; ohne sie können wir jedoch ein Abonnement nicht prüfen und keine Anfrage beantworten.",
+        "Beschwerden: Sie können sich bei uns oder bei einer Datenschutzaufsichtsbehörde beschweren: im EWR bei der Behörde an Ihrem Wohn- oder Arbeitsort oder am Ort des mutmaßlichen Verstoßes; im Vereinigten Königreich beim Information Commissioner's Office (ICO); in der Schweiz beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB)."
+      ]
     },
     "changes": {
       "title": "Änderungen dieser Erklärung",
