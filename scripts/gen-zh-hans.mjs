@@ -108,6 +108,23 @@ const DINGPOS_APP_GLOSSARY = [
 // says it, so the FAQ names screens the way shop owners see them; fix those in
 // the app first. Same ordering rule as APP_GLOSSARY.
 const DINGPOS_SITE_GLOSSARY = [
+  // Privacy policy website and GDPR sections (reviewed 2026-12 by zh-hans-reviewer)
+  ["标识符链接的数据", "标识符关联的数据"],
+  ["送出并保护网站", "提供并保护网站"],
+  ["送出每个页面", "提供每个页面"],
+  ["随请求送出", "随请求发送"],
+  ["本机保存空间", "本地存储"],
+  ["其保存空间", "其存储空间"],
+  ["适足性认定", "充分性认定"],
+  ["直接寄给", "直接发送给"],
+  ["可携格式", "可携带格式"],
+  ["主机代管", "主机托管"],
+  ["布景主题", "主题"],
+  ["正当利益", "合法利益"],
+  ["控管者", "控制者"],
+  ["造访", "访问"],
+  ["币别", "币种"],
+  ["契约", "合同"],
   // Converter mistranslations
   ["结列表张", "结清单张"], // APP_GLOSSARY 清单→列表 also hits 結清單張 (settle one bill)
   ["数据报括", "数据包括"], // OpenCC splits 資料包括 as 資料包 + 括
@@ -296,6 +313,23 @@ const SOTTO_APP_GLOSSARY = [
 
 // Website-only replacements for Sotto, applied after SOTTO_APP_GLOSSARY.
 const SOTTO_SITE_GLOSSARY = [
+  // Privacy policy website and GDPR sections (reviewed 2026-12 by zh-hans-reviewer)
+  ["标识符链接的数据", "标识符关联的数据"],
+  ["送出并保护网站", "提供并保护网站"],
+  ["送出每个页面", "提供每个页面"],
+  ["随请求送出", "随请求发送"],
+  ["本机保存空间", "本地存储"],
+  ["其保存空间", "其存储空间"],
+  ["适足性认定", "充分性认定"],
+  ["直接寄给", "直接发送给"],
+  ["可携格式", "可携带格式"],
+  ["主机代管", "主机托管"],
+  ["布景主题", "主题"],
+  ["正当利益", "合法利益"],
+  ["控管者", "控制者"],
+  ["造访", "访问"],
+  ["币别", "币种"],
+  ["契约", "合同"],
   // Taiwan wording opencc leaves (mainland form; reviewed 2026-10 by zh-hans-reviewer)
   ["当机回报", "崩溃报告"], // before 当机
   ["当机", "崩溃"],
@@ -369,6 +403,24 @@ const BABBBY_APP_GLOSSARY = [];
 
 // Website-only replacements for Babbby, applied after BABBBY_APP_GLOSSARY.
 const BABBBY_SITE_GLOSSARY = [
+  // Privacy policy website and GDPR sections (reviewed 2026-12 by zh-hans-reviewer)
+  ["标识符链接的数据", "标识符关联的数据"],
+  ["送出并保护网站", "提供并保护网站"],
+  ["送出每个页面", "提供每个页面"],
+  ["随请求送出", "随请求发送"],
+  ["本机保存空间", "本地存储"],
+  ["其保存空间", "其存储空间"],
+  ["适足性认定", "充分性认定"],
+  ["直接寄给", "直接发送给"],
+  ["可携格式", "可携带格式"],
+  ["主机代管", "主机托管"],
+  ["布景主题", "主题"],
+  ["正当利益", "合法利益"],
+  ["控管者", "控制者"],
+  ["造访", "访问"],
+  ["币别", "币种"],
+  ["契约", "合同"],
+  ["营运", "运营"],
   // Taiwan wording opencc leaves (mainland form; reviewed 2026-11 by zh-hans-reviewer)
   ["透过", "通过"],
   ["隐私权", "隐私"], // 隐私政策, and iOS's 隐私与安全性
