@@ -89,7 +89,7 @@
     "intro": "La presente informativa sulla privacy si applica all'applicazione Pikgeon (\"Applicazione\") per dispositivi mobili, creata da Alu Studio (\"Fornitore di Servizi\") come servizio gratuito. Il presente servizio è destinato all'uso \"COSÌ COM'È\".",
     "info_collection": {
       "title": "Raccolta e utilizzo delle informazioni",
-      "desc": "L'Applicazione può raccogliere automaticamente determinate informazioni durante il download e l'utilizzo. Tali informazioni possono includere:",
+      "desc": "L'Applicazione può raccogliere automaticamente determinate informazioni quando la scarichi e la usi. Tali informazioni possono includere:",
       "items": [
         "L'indirizzo Internet Protocol del dispositivo (indirizzo IP)",
         "Tipo di dispositivo, versione del sistema operativo e identificatori univoci del dispositivo",
@@ -97,7 +97,7 @@
         "Dati di utilizzo, come le pagine visitate nell'Applicazione, la data e l'ora delle visite e il tempo trascorso sulle pagine",
         "Log degli arresti anomali e diagnostica delle prestazioni"
       ],
-      "no_location": "L'Applicazione non raccoglie informazioni precise sulla posizione dal dispositivo mobile dell'utente."
+      "no_location": "L'Applicazione non raccoglie informazioni precise sulla posizione dal tuo dispositivo mobile."
     },
     "advertising": {
       "title": "Pubblicità",
@@ -108,7 +108,7 @@
         "Informazioni sul dispositivo (modello, versione del SO, dimensione dello schermo) per la formattazione degli annunci",
         "Dati di interazione (visualizzazioni e clic sugli annunci) per la misurazione delle prestazioni"
       ],
-      "personalized": "Su iOS, l'Applicazione rispetta il framework App Tracking Transparency (ATT). Se l'utente rifiuta l'autorizzazione al tracciamento, verranno mostrati solo annunci non personalizzati. È possibile modificare le impostazioni di personalizzazione degli annunci sul proprio dispositivo in qualsiasi momento.",
+      "personalized": "Su iOS, l'Applicazione rispetta il framework App Tracking Transparency (ATT). Se rifiuti l'autorizzazione al tracciamento, verranno mostrati solo annunci non personalizzati. Puoi inoltre modificare le impostazioni di personalizzazione degli annunci sul tuo dispositivo in qualsiasi momento.",
       "consent_management": "Impostazioni di privacy degli annunci nell'app: per rivedere o revocare il tuo consenso in qualsiasi momento, apri l'app Pikgeon e vai a «Impostazioni → Info → Privacy degli annunci» su iOS, oppure a «Impostazioni → Privacy → Impostazioni privacy» su Android."
     },
     "third_party": {
@@ -117,32 +117,32 @@
     },
     "cookies": {
       "title": "Cookie e tecnologie simili",
-      "desc": "L'Applicazione stessa non utilizza esplicitamente i cookie. Tuttavia, i servizi di terze parti integrati nell'Applicazione (come AdMob) possono utilizzare cookie, identificatori di dispositivo e tecnologie di tracciamento simili per raccogliere informazioni e mostrare pubblicità mirata. È possibile gestire le preferenze sui cookie tramite le impostazioni del dispositivo."
+      "desc": "L'Applicazione stessa non utilizza esplicitamente i cookie. Tuttavia, i servizi di terze parti integrati nell'Applicazione (come AdMob) possono utilizzare cookie, identificatori di dispositivo e tecnologie di tracciamento simili per raccogliere informazioni e mostrare pubblicità mirata. Puoi gestire le preferenze sui cookie tramite le impostazioni del tuo dispositivo."
     },
     "data_retention": {
       "title": "Conservazione dei dati",
-      "desc": "Tutti i dati di riconoscimento delle cartoline postali e le impostazioni dell'applicazione vengono archiviati localmente sul dispositivo dell'utente e non vengono mai trasmessi ai nostri server. I report degli arresti anomali in Firebase Crashlytics vengono eliminati dopo 90 giorni. Firebase Analytics elimina gli eventi dopo 2 mesi e i dati collegati all'identificatore dell'installazione 14 mesi dopo la sua ultima attività; Google conserva i dati di AdMob secondo le proprie regole di conservazione (https://policies.google.com/technologies/retention). Il feedback inviato nell'app, con i relativi screenshot ed eventuale indirizzo email aggiunto, viene conservato finché non ci chiedi di eliminarlo. Se si desidera eliminare i dati locali, è possibile disinstallare l'Applicazione o cancellarne i dati tramite le impostazioni del dispositivo."
+      "desc": "Tutti i dati di riconoscimento delle cartoline postali e le impostazioni dell'applicazione vengono archiviati localmente sul tuo dispositivo e non vengono mai trasmessi ai nostri server. I report degli arresti anomali in Firebase Crashlytics vengono eliminati dopo 90 giorni. Firebase Analytics elimina gli eventi dopo 2 mesi e i dati collegati all'identificatore dell'installazione 14 mesi dopo la sua ultima attività; Google conserva i dati di AdMob secondo le proprie regole di conservazione (https://policies.google.com/technologies/retention). Il feedback inviato nell'app, con i relativi screenshot ed eventuale indirizzo email aggiunto, viene conservato finché non ci chiedi di eliminarlo. Se desideri eliminare i tuoi dati locali, puoi disinstallare l'Applicazione o cancellarne i dati tramite le impostazioni del dispositivo."
     },
     "children": {
       "title": "Privacy dei minori",
       "desc": "L'Applicazione non è destinata a minori di 13 anni. Non raccogliamo consapevolmente informazioni di identificazione personale da minori di 13 anni. Se scopriamo che un minore di 13 anni ha fornito informazioni personali, le elimineremo tempestivamente. Se sei un genitore o tutore e ritieni che tuo figlio ci abbia fornito informazioni personali, ti preghiamo di contattarci all'indirizzo alustudio14@gmail.com."
     },
     "rights": {
-      "title": "Diritti e scelte dell'utente",
-      "desc": "A seconda della propria posizione geografica, l'utente potrebbe disporre di determinati diritti in merito ai propri dati personali:",
-      "ccpa_title": "Per gli utenti della California (CCPA)",
-      "ccpa_desc": "L'utente ha il diritto di sapere quali informazioni personali vengono raccolte, di richiederne la cancellazione e di opporsi alla vendita delle proprie informazioni personali. Non vendiamo le informazioni personali degli utenti.",
+      "title": "I tuoi diritti e le tue scelte",
+      "desc": "A seconda di dove ti trovi, potresti avere determinati diritti in merito ai tuoi dati personali:",
+      "ccpa_title": "Se usi Pikgeon in California (CCPA)",
+      "ccpa_desc": "Hai il diritto di sapere quali informazioni personali vengono raccolte, di richiederne la cancellazione e di opporti alla vendita delle tue informazioni personali. Non vendiamo le tue informazioni personali.",
       "opt_out_title": "Opzioni di rinuncia",
       "opt_out_items": [
         "iOS: Accedi a Impostazioni → Privacy e sicurezza → Tracciamento per gestire le autorizzazioni di tracciamento delle app, oppure a Impostazioni → Privacy e sicurezza → Apple Advertising per limitare il tracciamento pubblicitario",
         "Android: Accedi a Impostazioni → Privacy → Annunci per disattivare la personalizzazione degli annunci o reimpostare il tuo ID pubblicitario",
         "Impostazioni annunci Google: Visita https://adssettings.google.com per gestire le preferenze degli annunci Google",
-        "Disinstallazione: È possibile interrompere tutta la raccolta di dati disinstallando l'Applicazione"
+        "Disinstallazione: puoi interrompere tutta la raccolta di dati disinstallando l'Applicazione"
       ]
     },
     "security": {
       "title": "Sicurezza",
-      "desc": "Attribuiamo grande importanza alla sicurezza delle informazioni degli utenti e adottiamo misure commercialmente ragionevoli per proteggerle. Tuttavia, nessun metodo di trasmissione elettronica o archiviazione è sicuro al 100%. Pur adoperandoci per proteggere le informazioni personali degli utenti, non possiamo garantire una sicurezza assoluta."
+      "desc": "Attribuiamo grande importanza alla sicurezza delle tue informazioni e adottiamo misure commercialmente ragionevoli per proteggerle. Tuttavia, nessun metodo di trasmissione elettronica o archiviazione è sicuro al 100%. Pur adoperandoci per proteggere le tue informazioni personali, non possiamo garantire una sicurezza assoluta."
     },
     "website": {
       "title": "Questo sito web",
@@ -154,7 +154,7 @@
       ]
     },
     "gdpr": {
-      "title": "Per gli utenti nell'UE, nel SEE, nel Regno Unito e in Svizzera",
+      "title": "Se ti trovi nell'UE, nel SEE, nel Regno Unito o in Svizzera",
       "desc": "Shih Shiang Jih, che opera come Alu Studio a Taiwan, è il titolare del trattamento per i trattamenti descritti nella presente informativa. Contatto: alustudio14@gmail.com.",
       "items": [
         "Base giuridica: ci basiamo sui nostri legittimi interessi (art. 6, par. 1, lett. f), GDPR): fornire e proteggere il sito web, contare le visite, individuare gli arresti anomali, capire come viene usata l'app, mostrare gli annunci che mantengono gratuita l'app e rispondere ai tuoi messaggi e al tuo feedback nell'app. Gli annunci personalizzati vengono mostrati solo con il tuo consenso (art. 6, par. 1, lett. a), GDPR); puoi revocarlo in qualsiasi momento nell'app (iOS: Impostazioni → Info → Privacy degli annunci; Android: Impostazioni → Privacy → Impostazioni privacy), senza che ciò pregiudichi gli annunci mostrati in precedenza. Nel Regno Unito si applicano le stesse disposizioni del GDPR del Regno Unito (UK GDPR) e in Svizzera la legge federale sulla protezione dei dati.",
