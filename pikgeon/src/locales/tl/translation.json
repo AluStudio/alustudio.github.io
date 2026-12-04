@@ -85,8 +85,8 @@
   },
   "privacy_policy": {
     "title": "Patakaran sa Pagkapribado",
-    "effective_date": "Petsa ng Bisa: Marso 11, 2026",
-    "intro": "Ang patakarang ito sa pagkapribado ay naaangkop sa Pikgeon app (\"Aplikasyon\") para sa mga mobile device, na nilikha ng Alu Studio (\"Tagapagbigay ng Serbisyo\") bilang libreng serbisyo. Ang serbisyong ito ay nilayong gamitin \"TULAD NG KUNG ANO ITO\". Sa paggamit ng Aplikasyon, sumasang-ayon ka sa pangongolekta at paggamit ng impormasyon ayon sa inilarawan sa patakarang ito.",
+    "effective_date": "Petsa ng Bisa: Disyembre 4, 2026",
+    "intro": "Ang patakarang ito sa pagkapribado ay naaangkop sa Pikgeon app (\"Aplikasyon\") para sa mga mobile device, na nilikha ng Alu Studio (\"Tagapagbigay ng Serbisyo\") bilang libreng serbisyo. Ang serbisyong ito ay nilayong gamitin \"TULAD NG KUNG ANO ITO\".",
     "info_collection": {
       "title": "Pangongolekta at Paggamit ng Impormasyon",
       "desc": "Maaaring awtomatikong mangolekta ang Aplikasyon ng ilang impormasyon kapag dina-download at ginagamit ito. Maaaring kabilang dito ang:",
@@ -109,7 +109,7 @@
         "Data ng interaksyon (mga panonood ng ad, mga click) para sa pagsukat ng performance"
       ],
       "personalized": "Sa iOS, iginagalang ng Aplikasyon ang App Tracking Transparency (ATT) framework. Kung tatanggihan mo ang pahintulot sa pagsubaybay, mga hindi personalisadong ad lamang ang ipapakita. Maaari ka ring mag-adjust ng mga setting ng personalisasyon ng ad sa iyong device anumang oras.",
-      "consent_management": "In-App na Setting ng Privacy ng Ad: Buksan ang Pikgeon at pumunta sa 'Mga Setting → Tungkol → Privacy ng Ad' para suriin o bawiin ang iyong pahintulot anumang oras."
+      "consent_management": "In-App na Setting ng Privacy ng Ad: Para suriin o bawiin ang iyong pahintulot anumang oras, buksan ang Pikgeon app at pumunta sa Mga Setting → Tungkol Sa → Privacy ng Ad sa iOS, o sa Mga Setting → Privacy → Mga Setting ng Privacy sa Android."
     },
     "third_party": {
       "title": "Mga Serbisyo ng Ikatlong Partido",
@@ -121,7 +121,7 @@
     },
     "data_retention": {
       "title": "Pagpapanatili ng Data",
-      "desc": "Ang lahat ng data ng pagkilala sa postcard at mga setting ng app ay lokal na naka-imbak sa iyong device at hindi kailanman ipinapadala sa aming mga server. Ang data na kinokolekta ng mga serbisyo ng ikatlong partido (AdMob, Firebase) ay pinapanatili ayon sa kani-kanilang mga patakaran sa pagpapanatili ng data. Kung nais mong burahin ang iyong lokal na data, maaari mong i-uninstall ang Aplikasyon o i-clear ang data nito sa pamamagitan ng mga setting ng iyong device."
+      "desc": "Ang lahat ng data ng pagkilala sa postcard at mga setting ng app ay lokal na naka-imbak sa iyong device at hindi kailanman ipinapadala sa aming mga server. Ang mga crash report sa Firebase Crashlytics ay binubura pagkalipas ng 90 araw. Binubura ng Firebase Analytics ang mga event pagkalipas ng 2 buwan, at binubura ang data na naka-link sa identifier ng installation 14 na buwan pagkatapos ng huling aktibidad nito; pinapanatili ng Google ang data ng AdMob ayon sa sarili nitong mga patakaran sa pagpapanatili (https://policies.google.com/technologies/retention). Ang in-app na feedback na ipinapadala mo, kasama ang mga screenshot nito at anumang email address na idinagdag mo, ay pinapanatili hanggang hilingin mong burahin namin ito. Kung nais mong burahin ang iyong lokal na data, maaari mong i-uninstall ang Aplikasyon o i-clear ang data nito sa pamamagitan ng mga setting ng iyong device."
     },
     "children": {
       "title": "Pagkapribado ng mga Bata",
@@ -130,14 +130,6 @@
     "rights": {
       "title": "Iyong mga Karapatan at Pagpipilian",
       "desc": "Depende sa iyong lokasyon, maaaring mayroon kang ilang mga karapatan patungkol sa iyong personal na data:",
-      "gdpr_title": "Para sa mga Gumagamit ng EU/EEA (GDPR)",
-      "gdpr_items": [
-        "Karapatan na ma-access ang iyong personal na data",
-        "Karapatan na ituwid ang hindi tumpak na personal na data",
-        "Karapatan sa pagbubura (\"karapatang makalimutan\")",
-        "Karapatan na paghigpitan o tumutol sa pagpoproseso ng data",
-        "Karapatan sa portability ng data"
-      ],
       "ccpa_title": "Para sa mga Gumagamit ng California (CCPA)",
       "ccpa_desc": "Mayroon kang karapatang malaman kung anong personal na impormasyon ang kinokolekta, humiling ng pagtanggal ng iyong personal na impormasyon, at mag-opt out sa pagbebenta ng iyong personal na impormasyon. Hindi namin ibinebenta ang iyong personal na impormasyon.",
       "opt_out_title": "Mga Opsyon sa Opt-Out",
@@ -152,9 +144,30 @@
       "title": "Seguridad",
       "desc": "Pinahahalagahan namin ang seguridad ng iyong impormasyon at gumagamit ng mga komersyal na makatuwirang hakbang upang protektahan ito. Gayunpaman, walang paraan ng electronic na pagpapadala o pag-iimbak na 100% secure. Habang nagsisikap kaming protektahan ang iyong personal na impormasyon, hindi namin magagarantiyahan ang ganap na seguridad."
     },
+    "website": {
+      "title": "Ang website na ito",
+      "desc": "Saklaw rin ng patakarang ito ang alu-studio.com, ang website kung nasaan ang pahinang ito. Walang itinatakdang cookie ang website at hindi ito nagpapakita ng mga ad. Ang ilang pahina ay nagtatago ng iyong mga pinili sa display, tulad ng wika, tema o pera, sa local storage ng iyong browser; nananatili ang mga ito sa iyong device at hindi ipinapadala sa amin.",
+      "items": [
+        "Hosting: Ang Cloudflare ang nagseserbisyo ng website. Para maihatid ang bawat pahina at maprotektahan ang site laban sa mga pag-atake, pinoproseso nito ang iyong IP address at ang mga teknikal na detalyeng ipinapadala ng iyong browser kasama ng request.",
+        "Mga estadistika: sa labas ng EU, binibilang ng Cloudflare Web Analytics ang mga panonood ng pahina at sinusukat kung gaano kabilis mag-load ang mga pahina. Hindi ito gumagamit ng cookie, walang iniimbak sa iyong device at hindi ka nito nakikilala mula sa isang pagbisita hanggang sa susunod. Pinapanatili ng Cloudflare ang mga indibidwal na sukat sa loob ng pitong araw at pagkatapos ay mga kabuuan na lamang; nakikita namin ang mga kabuuan tulad ng mga panonood ng pahina, mga referring site, bansa, browser at oras ng pag-load para sa nakalipas na anim na buwan. Hindi sinusukat ang mga pagbisita mula sa EU.",
+        "Email: kapag sumulat ka sa amin, natatanggap namin ang iyong email address at mensahe, at ginagamit lamang namin ang mga ito para sagutin ka. Pinapanatili lamang namin ang pag-uusap hangga't kailangan namin ito para maasikaso ang iyong kahilingan. Ang aming email ay tumatakbo sa Gmail ng Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Para sa mga gumagamit sa EU, EEA, UK at Switzerland",
+      "desc": "Si Shih Shiang Jih, na nagpapatakbo bilang Alu Studio sa Taiwan, ang controller para sa pagproseso na inilalarawan ng patakarang ito. Makipag-ugnayan: alustudio14@gmail.com.",
+      "items": [
+        "Legal na batayan: umaasa kami sa aming mga lehitimong interes (Art. 6(1)(f) ng Pangkalahatang Regulasyon sa Proteksyon ng Datos (GDPR)): ang paghahatid at pag-secure ng website, pagbibilang ng mga pagbisita, paghahanap ng mga crash, pag-unawa kung paano ginagamit ang app, pagpapakita ng mga ad na nagpapanatiling libre ng app, at pagsagot sa iyong mga mensahe at in-app na feedback. Ang mga personalisadong ad ay ipinapakita lamang kapag may pahintulot mo (Art. 6(1)(a) ng GDPR); maaari mo itong bawiin anumang oras sa app (iOS: Mga Setting → Tungkol Sa → Privacy ng Ad; Android: Mga Setting → Privacy → Mga Setting ng Privacy), na hindi nakakaapekto sa mga ad na naipakita na. Sa UK, ang parehong mga probisyon ng UK GDPR ang umiiral, at sa Switzerland, ang Federal Act on Data Protection.",
+        "Mga paglilipat: direkta mong ipinapadala ang iyong data sa amin sa Taiwan, na walang adequacy decision mula sa EU, sa UK o sa Switzerland; doon namin binabasa ang mga mensahe at feedback. Ang aming mga provider na Cloudflare (ang website, at ang iyong in-app na feedback kasama ang mga screenshot nito), Google (Firebase, AdMob, Gmail) at GitHub (kung saan namin iniimbak ang iyong in-app na feedback bilang mga issue sa isang pribadong repository) ay nagpoproseso ng data sa United States at sa iba pang bansa kung saan sila nagpapatakbo. Sertipikado sila sa ilalim ng EU–U.S. Data Privacy Framework, ng UK Extension nito at ng Swiss–U.S. Data Privacy Framework.",
+        "Iyong mga karapatan: maaari kang humiling ng access sa iyong personal na data, ng pagwawasto o pagbura nito, ng paghihigpit sa pagproseso nito, o ng kopya sa portable na format. Sumulat sa amin; sasagot kami sa loob ng panahong pinapayagan ng batas at ipaaalam namin sa iyo kung kailangan namin ng mas mahabang panahon.",
+        "Karapatang tumutol: maaari kang tumutol anumang oras sa pagproseso na nakabatay sa aming mga lehitimong interes. Sumulat sa amin at titigil kami, maliban kung may matitibay kaming dahilan para magpatuloy.",
+        "Walang batas o kontratang nag-aatas sa iyo na magbigay sa amin ng data, ngunit hindi namin masasagot ang isang kahilingan kung wala ito.",
+        "Mga reklamo: maaari kang magreklamo sa amin, o sa isang awtoridad sa proteksyon ng data: sa EEA, ang awtoridad sa lugar kung saan ka nakatira, nagtatrabaho o kung saan mo inaakalang naganap ang paglabag; sa UK, ang Information Commissioner's Office (ICO); sa Switzerland, ang Federal Data Protection and Information Commissioner (FDPIC)."
+      ]
+    },
     "changes": {
       "title": "Mga Pagbabago sa Patakarang ito sa Pagkapribado",
-      "desc": "Maaari naming i-update ang Patakarang ito sa Pagkapribado paminsan-minsan. Ang mga pagbabago ay ipapaskil sa pahinang ito na may na-update na petsa ng bisa. Hinihikayat ka naming suriin ang pahinang ito nang pana-panahon. Ang patuloy na paggamit ng Aplikasyon pagkatapos ng mga pagbabago ay bumubuo ng pagtanggap sa na-update na patakaran."
+      "desc": "Maaari naming i-update ang Patakarang ito sa Pagkapribado paminsan-minsan. Ang mga pagbabago ay ipapaskil sa pahinang ito na may na-update na petsa ng bisa. Hinihikayat ka naming suriin ang pahinang ito nang pana-panahon."
     },
     "contact": {
       "title": "Makipag-ugnayan sa Amin",

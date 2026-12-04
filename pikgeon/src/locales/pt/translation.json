@@ -85,8 +85,8 @@
   },
   "privacy_policy": {
     "title": "Política de Privacidade",
-    "effective_date": "Data de vigência: 11 de março de 2026",
-    "intro": "Esta política de privacidade aplica-se ao aplicativo Pikgeon (\"Aplicativo\") para dispositivos móveis, criado pela Alu Studio (\"Prestador de Serviços\") como um serviço gratuito. Este serviço destina-se ao uso \"NO ESTADO EM QUE SE ENCONTRA\". Ao utilizar o Aplicativo, você concorda com a coleta e o uso de informações conforme descrito nesta política.",
+    "effective_date": "Data de vigência: 4 de dezembro de 2026",
+    "intro": "Esta política de privacidade aplica-se ao aplicativo Pikgeon (\"Aplicativo\") para dispositivos móveis, criado pela Alu Studio (\"Prestador de Serviços\") como um serviço gratuito. Este serviço destina-se ao uso \"NO ESTADO EM QUE SE ENCONTRA\".",
     "info_collection": {
       "title": "Coleta e uso de informações",
       "desc": "O Aplicativo pode coletar automaticamente determinadas informações quando você o baixa e o utiliza. Essas informações podem incluir:",
@@ -109,7 +109,7 @@
         "Dados de interação (visualizações e cliques em anúncios) para medição de desempenho"
       ],
       "personalized": "No iOS, o Aplicativo respeita o framework de Transparência de Rastreamento de Aplicativos (ATT). Se você recusar a permissão de rastreamento, somente anúncios não personalizados serão exibidos. Você também pode ajustar as configurações de personalização de anúncios no seu dispositivo a qualquer momento.",
-      "consent_management": "Definições de privacidade dos anúncios na app: Abra o Pikgeon e aceda a «Definições → Sobre → Privacidade dos anúncios» para rever ou revogar o seu consentimento a qualquer momento."
+      "consent_management": "Configurações de privacidade de anúncios no Aplicativo: para revisar ou revogar seu consentimento a qualquer momento, abra o aplicativo Pikgeon e acesse Definições → Sobre → Privacidade dos anúncios no iOS, ou Definições → Privacidade → Configurações de privacidade no Android."
     },
     "third_party": {
       "title": "Serviços de terceiros",
@@ -121,7 +121,7 @@
     },
     "data_retention": {
       "title": "Retenção de dados",
-      "desc": "Todos os dados de reconhecimento de cartão-postal e as configurações do aplicativo são armazenados localmente no seu dispositivo e nunca são transmitidos aos nossos servidores. Os dados coletados por serviços de terceiros (AdMob, Firebase) são retidos de acordo com suas respectivas políticas de retenção de dados. Se desejar excluir seus dados locais, você pode desinstalar o Aplicativo ou limpar seus dados nas configurações do dispositivo."
+      "desc": "Todos os dados de reconhecimento de cartão-postal e as configurações do aplicativo são armazenados localmente no seu dispositivo e nunca são transmitidos aos nossos servidores. Os relatórios de falhas do Firebase Crashlytics são excluídos após 90 dias. O Firebase Analytics exclui os eventos após 2 meses e os dados vinculados ao identificador da instalação 14 meses após a última atividade; o Google mantém os dados do AdMob de acordo com suas próprias regras de retenção (https://policies.google.com/technologies/retention). Os feedbacks que você envia no Aplicativo, com suas capturas de tela e qualquer endereço de e-mail que informar, são mantidos até que você nos peça para excluí-los. Se desejar excluir seus dados locais, você pode desinstalar o Aplicativo ou limpar seus dados nas configurações do dispositivo."
     },
     "children": {
       "title": "Privacidade de crianças",
@@ -130,14 +130,6 @@
     "rights": {
       "title": "Seus direitos e escolhas",
       "desc": "Dependendo da sua localização, você pode ter determinados direitos em relação aos seus dados pessoais:",
-      "gdpr_title": "Para usuários da UE/EEE (RGPD)",
-      "gdpr_items": [
-        "Direito de acesso aos seus dados pessoais",
-        "Direito de retificação de dados pessoais incorretos",
-        "Direito ao apagamento (\"direito a ser esquecido\")",
-        "Direito de restringir ou se opor ao tratamento de dados",
-        "Direito à portabilidade de dados"
-      ],
       "ccpa_title": "Para usuários da Califórnia (CCPA)",
       "ccpa_desc": "Você tem o direito de saber quais informações pessoais são coletadas, solicitar a exclusão das suas informações pessoais e optar por não participar da venda das suas informações pessoais. Não vendemos suas informações pessoais.",
       "opt_out_title": "Opções de exclusão",
@@ -152,9 +144,30 @@
       "title": "Segurança",
       "desc": "Valorizamos a segurança das suas informações e empregamos medidas comercialmente razoáveis para protegê-las. No entanto, nenhum método de transmissão eletrônica ou armazenamento é 100% seguro. Embora nos esforcemos para proteger suas informações pessoais, não podemos garantir segurança absoluta."
     },
+    "website": {
+      "title": "Este site",
+      "desc": "Esta política também abrange o alu-studio.com, o site em que esta página está. O site não define cookies e não exibe anúncios. Algumas páginas guardam suas escolhas de exibição, como idioma, tema ou moeda, no armazenamento local do seu navegador; elas permanecem no seu dispositivo e não são enviadas para nós.",
+      "items": [
+        "Hospedagem: a Cloudflare fornece o site. Para entregar cada página e proteger o site contra ataques, ela processa seu endereço IP e os detalhes técnicos que seu navegador envia com a solicitação.",
+        "Estatísticas: fora da UE, o Cloudflare Web Analytics conta as visualizações de página e mede a velocidade de carregamento das páginas. Ele não usa cookies, não armazena nada no seu dispositivo e não reconhece você de uma visita para outra. A Cloudflare mantém as medições individuais por sete dias e depois apenas os totais; nós vemos totais como visualizações de página, sites de origem, países, navegadores e tempos de carregamento dos últimos seis meses. As visitas da UE não são medidas.",
+        "E-mail: quando você nos escreve, recebemos seu endereço de e-mail e sua mensagem e os usamos apenas para responder a você. Guardamos a conversa somente pelo tempo necessário para tratar sua solicitação. Nosso e-mail funciona com o Gmail do Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Para usuários na UE, no EEE, no Reino Unido e na Suíça",
+      "desc": "Shih Shiang Jih, que atua como Alu Studio em Taiwan, é o controlador do tratamento de dados descrito nesta política. Contato: alustudio14@gmail.com.",
+      "items": [
+        "Base legal: baseamo-nos em nossos interesses legítimos (art. 6º, 1, f, do RGPD): fornecer e proteger o site, contar visitas, identificar falhas, entender como o aplicativo é usado, exibir os anúncios que mantêm o aplicativo gratuito e responder às suas mensagens e aos feedbacks enviados no aplicativo. Anúncios personalizados são exibidos somente com seu consentimento (art. 6º, 1, a, do RGPD); você pode retirá-lo a qualquer momento no aplicativo (iOS: Definições → Sobre → Privacidade dos anúncios; Android: Definições → Privacidade → Configurações de privacidade), o que não afeta os anúncios exibidos antes. No Reino Unido aplicam-se as mesmas disposições do RGPD do Reino Unido e, na Suíça, a Lei Federal de Proteção de Dados.",
+        "Transferências: você envia seus dados diretamente para nós em Taiwan, que não possui decisão de adequação da UE, do Reino Unido nem da Suíça; é lá que lemos as mensagens e os feedbacks. Nossos provedores Cloudflare (o site e os feedbacks que você envia no aplicativo, com suas capturas de tela), Google (Firebase, AdMob, Gmail) e GitHub (onde guardamos os feedbacks enviados no aplicativo como issues em um repositório privado) processam dados nos Estados Unidos e em outros países em que operam. Eles são certificados pelo EU–U.S. Data Privacy Framework, pela UK Extension e pelo Swiss–U.S. Data Privacy Framework.",
+        "Seus direitos: você pode solicitar acesso aos seus dados pessoais, sua retificação ou exclusão, a limitação do tratamento ou uma cópia em formato portátil. Escreva para nós; responderemos dentro do prazo permitido por lei e avisaremos se precisarmos de mais tempo.",
+        "Direito de oposição: você pode se opor a qualquer momento ao tratamento baseado em nossos interesses legítimos. Escreva para nós e interromperemos o tratamento, a menos que tenhamos motivos legítimos imperiosos para continuar.",
+        "Nenhuma lei ou contrato obriga você a nos fornecer dados, mas não podemos responder a uma solicitação sem eles.",
+        "Reclamações: você pode apresentar uma reclamação a nós ou a uma autoridade de proteção de dados: no EEE, aquela do local onde você mora, trabalha ou onde acredita que a infração ocorreu; no Reino Unido, o Information Commissioner's Office (ICO); na Suíça, o Federal Data Protection and Information Commissioner (FDPIC)."
+      ]
+    },
     "changes": {
       "title": "Alterações nesta Política de Privacidade",
-      "desc": "Podemos atualizar esta Política de Privacidade periodicamente. As alterações serão publicadas nesta página com uma data de vigência atualizada. Recomendamos que você revise esta página periodicamente. O uso continuado do Aplicativo após as alterações constitui aceitação da política atualizada."
+      "desc": "Podemos atualizar esta Política de Privacidade periodicamente. As alterações serão publicadas nesta página com uma data de vigência atualizada. Recomendamos que você revise esta página periodicamente."
     },
     "contact": {
       "title": "Fale conosco",

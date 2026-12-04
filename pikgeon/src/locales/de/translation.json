@@ -85,8 +85,8 @@
   },
   "privacy_policy": {
     "title": "Datenschutzrichtlinie",
-    "effective_date": "Gültig ab: 11. März 2026",
-    "intro": "Diese Datenschutzrichtlinie gilt für die Pikgeon-App (\"Anwendung\") für mobile Geräte, die von Alu Studio (\"Dienstleister\") als kostenloser Dienst entwickelt wurde. Dieser Dienst ist zur Nutzung \"WIE BESEHEN\" vorgesehen. Durch die Nutzung der Anwendung stimmen Sie der Erhebung und Verwendung von Informationen gemäß dieser Richtlinie zu.",
+    "effective_date": "Gültig ab: 4. Dezember 2026",
+    "intro": "Diese Datenschutzrichtlinie gilt für die Pikgeon-App (\"Anwendung\") für mobile Geräte, die von Alu Studio (\"Dienstleister\") als kostenloser Dienst entwickelt wurde. Dieser Dienst ist zur Nutzung \"WIE BESEHEN\" vorgesehen.",
     "info_collection": {
       "title": "Informationserhebung und -nutzung",
       "desc": "Die Anwendung kann beim Herunterladen und Verwenden automatisch bestimmte Informationen erfassen. Zu diesen Informationen können gehören:",
@@ -109,7 +109,7 @@
         "Interaktionsdaten (Anzeigenaufrufe, Klicks) zur Leistungsmessung"
       ],
       "personalized": "Unter iOS berücksichtigt die Anwendung das App-Tracking-Transparenz-Framework (ATT). Wenn Sie die Tracking-Berechtigung ablehnen, werden nur nicht personalisierte Anzeigen geschaltet. Sie können die Einstellungen zur Anzeigenpersonalisierung auf Ihrem Gerät jederzeit anpassen.",
-      "consent_management": "Werbe-Datenschutz in der App: Öffnen Sie Pikgeon und gehen Sie zu „Einstellungen → Über → Werbe-Datenschutz“, um Ihre Einwilligung jederzeit einzusehen oder zu widerrufen."
+      "consent_management": "Werbe-Datenschutz in der App: Öffnen Sie die Pikgeon-App, um Ihre Einwilligung jederzeit einzusehen oder zu widerrufen, und gehen Sie unter iOS zu „Einstellungen → Über → Werbe-Datenschutz“ bzw. unter Android zu „Einstellungen → Datenschutz → Datenschutzeinstellungen“."
     },
     "third_party": {
       "title": "Dienste Dritter",
@@ -121,7 +121,7 @@
     },
     "data_retention": {
       "title": "Datenspeicherung",
-      "desc": "Alle Postkarten-Erkennungsdaten und App-Einstellungen werden lokal auf Ihrem Gerät gespeichert und niemals an unsere Server übertragen. Von Drittanbieterdiensten (AdMob, Firebase) erfasste Daten werden gemäß deren jeweiligen Datenspeicherungsrichtlinien aufbewahrt. Wenn Sie Ihre lokalen Daten löschen möchten, können Sie die Anwendung deinstallieren oder ihre Daten über Ihre Geräteeinstellungen löschen."
+      "desc": "Alle Postkarten-Erkennungsdaten und App-Einstellungen werden lokal auf Ihrem Gerät gespeichert und niemals an unsere Server übertragen. Absturzberichte in Firebase Crashlytics werden nach 90 Tagen gelöscht. Firebase Analytics löscht Ereignisse nach 2 Monaten und die mit der Installationskennung verknüpften Daten 14 Monate nach der letzten Aktivität; Google bewahrt AdMob-Daten nach eigenen Aufbewahrungsregeln auf (https://policies.google.com/technologies/retention). In-App-Feedback, das Sie senden, samt Screenshots und einer eventuell angegebenen E-Mail-Adresse, wird aufbewahrt, bis Sie uns um Löschung bitten. Wenn Sie Ihre lokalen Daten löschen möchten, können Sie die Anwendung deinstallieren oder ihre Daten über Ihre Geräteeinstellungen löschen."
     },
     "children": {
       "title": "Datenschutz für Kinder",
@@ -130,14 +130,6 @@
     "rights": {
       "title": "Ihre Rechte und Wahlmöglichkeiten",
       "desc": "Je nach Ihrem Standort haben Sie möglicherweise bestimmte Rechte in Bezug auf Ihre personenbezogenen Daten:",
-      "gdpr_title": "Für EU/EWR-Nutzer (DSGVO)",
-      "gdpr_items": [
-        "Recht auf Auskunft über Ihre personenbezogenen Daten",
-        "Recht auf Berichtigung unrichtiger personenbezogener Daten",
-        "Recht auf Löschung (\"Recht auf Vergessenwerden\")",
-        "Recht auf Einschränkung oder Widerspruch gegen die Datenverarbeitung",
-        "Recht auf Datenübertragbarkeit"
-      ],
       "ccpa_title": "Für Nutzer in Kalifornien (CCPA)",
       "ccpa_desc": "Sie haben das Recht zu erfahren, welche personenbezogenen Daten erfasst werden, die Löschung Ihrer personenbezogenen Daten zu verlangen und der Weitergabe Ihrer personenbezogenen Daten zu widersprechen. Wir verkaufen Ihre personenbezogenen Daten nicht.",
       "opt_out_title": "Opt-out-Optionen",
@@ -152,9 +144,30 @@
       "title": "Sicherheit",
       "desc": "Wir legen großen Wert auf die Sicherheit Ihrer Informationen und setzen handelsüblich angemessene Maßnahmen zu deren Schutz ein. Jedoch ist keine Methode der elektronischen Übertragung oder Speicherung zu 100 % sicher. Wir bemühen uns um den Schutz Ihrer personenbezogenen Daten, können jedoch keine absolute Sicherheit garantieren."
     },
+    "website": {
+      "title": "Diese Website",
+      "desc": "Diese Richtlinie gilt auch für alu-studio.com, die Website, auf der diese Seite steht. Die Website setzt keine Cookies und zeigt keine Werbung. Einige Seiten speichern Ihre Darstellungseinstellungen, etwa Sprache, Design oder Währung, im lokalen Speicher Ihres Browsers; sie bleiben auf Ihrem Gerät und werden nicht an uns gesendet.",
+      "items": [
+        "Hosting: Cloudflare stellt die Website bereit. Um jede Seite auszuliefern und die Website vor Angriffen zu schützen, verarbeitet Cloudflare Ihre IP-Adresse und die technischen Angaben, die Ihr Browser mit der Anfrage sendet.",
+        "Statistik: Außerhalb der EU zählt Cloudflare Web Analytics Seitenaufrufe und misst, wie schnell Seiten laden. Es verwendet keine Cookies, speichert nichts auf Ihrem Gerät und erkennt Sie nicht von einem Besuch zum nächsten wieder. Cloudflare bewahrt die einzelnen Messwerte sieben Tage lang auf und danach nur noch Summen; wir sehen Summen wie Seitenaufrufe, verweisende Websites, Länder, Browser und Ladezeiten für die vergangenen sechs Monate. Besuche aus der EU werden nicht gemessen.",
+        "E-Mail: Wenn Sie uns schreiben, erhalten wir Ihre E-Mail-Adresse und Ihre Nachricht und verwenden sie nur, um Ihnen zu antworten. Wir bewahren die Korrespondenz nur so lange auf, wie wir sie zur Bearbeitung Ihrer Anfrage benötigen. Unsere E-Mail läuft über Google Gmail."
+      ]
+    },
+    "gdpr": {
+      "title": "Für Nutzer in der EU, im EWR, im Vereinigten Königreich und in der Schweiz",
+      "desc": "Verantwortlicher für die in dieser Richtlinie beschriebene Verarbeitung ist Shih Shiang Jih, in Taiwan tätig unter dem Namen Alu Studio. Kontakt: alustudio14@gmail.com.",
+      "items": [
+        "Rechtsgrundlage: Wir stützen uns auf unsere berechtigten Interessen (Art. 6 Abs. 1 Buchst. f DSGVO): die Bereitstellung und Absicherung der Website, das Zählen von Besuchen, das Auffinden von Abstürzen, das Verstehen der App-Nutzung, das Anzeigen der Werbung, die die App kostenlos hält, sowie die Beantwortung Ihrer Nachrichten und Ihres In-App-Feedbacks. Personalisierte Werbung wird nur mit Ihrer Einwilligung angezeigt (Art. 6 Abs. 1 Buchst. a DSGVO); Sie können diese jederzeit in der App widerrufen (iOS: Einstellungen → Über → Werbe-Datenschutz; Android: Einstellungen → Datenschutz → Datenschutzeinstellungen); bereits zuvor angezeigte Werbung bleibt davon unberührt. Im Vereinigten Königreich gelten dieselben Bestimmungen der UK-DSGVO, in der Schweiz das Bundesgesetz über den Datenschutz.",
+        "Übermittlungen: Sie senden Ihre Daten direkt an uns in Taiwan, für das weder von der EU noch vom Vereinigten Königreich oder der Schweiz ein Angemessenheitsbeschluss vorliegt; dort lesen wir Nachrichten und Feedback. Unsere Dienstleister Cloudflare (die Website sowie Ihr In-App-Feedback samt Screenshots), Google (Firebase, AdMob, Gmail) und GitHub (wo wir Ihr In-App-Feedback als Issues in einem privaten Repository aufbewahren) verarbeiten Daten in den USA und in anderen Ländern, in denen sie tätig sind. Sie sind unter dem EU–U.S. Data Privacy Framework, seiner UK Extension und dem Swiss–U.S. Data Privacy Framework zertifiziert.",
+        "Ihre Rechte: Sie können Auskunft über Ihre personenbezogenen Daten, deren Berichtigung oder Löschung, eine Einschränkung ihrer Verarbeitung oder eine Kopie in einem übertragbaren Format verlangen. Schreiben Sie uns; wir antworten innerhalb der gesetzlich zulässigen Frist und teilen Ihnen mit, falls wir länger brauchen.",
+        "Widerspruchsrecht: Sie können jederzeit der Verarbeitung widersprechen, die auf unseren berechtigten Interessen beruht. Schreiben Sie uns, und wir beenden sie, sofern wir keine zwingenden Gründe für die Fortsetzung haben.",
+        "Kein Gesetz und kein Vertrag verpflichtet Sie, uns Daten zu geben, aber ohne sie können wir eine Anfrage nicht beantworten.",
+        "Beschwerden: Sie können sich bei uns oder bei einer Datenschutzaufsichtsbehörde beschweren: im EWR bei der Behörde an Ihrem Wohn- oder Arbeitsort oder am Ort des mutmaßlichen Verstoßes; im Vereinigten Königreich beim Information Commissioner's Office (ICO); in der Schweiz beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB)."
+      ]
+    },
     "changes": {
       "title": "Änderungen dieser Datenschutzrichtlinie",
-      "desc": "Wir können diese Datenschutzrichtlinie von Zeit zu Zeit aktualisieren. Änderungen werden auf dieser Seite mit einem aktualisierten Gültigkeitsdatum veröffentlicht. Wir empfehlen Ihnen, diese Seite regelmäßig zu überprüfen. Die weitere Nutzung der Anwendung nach Änderungen gilt als Zustimmung zur aktualisierten Richtlinie."
+      "desc": "Wir können diese Datenschutzrichtlinie von Zeit zu Zeit aktualisieren. Änderungen werden auf dieser Seite mit einem aktualisierten Gültigkeitsdatum veröffentlicht. Wir empfehlen Ihnen, diese Seite regelmäßig zu überprüfen."
     },
     "contact": {
       "title": "Kontakt",

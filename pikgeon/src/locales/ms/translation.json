@@ -85,8 +85,8 @@
   },
   "privacy_policy": {
     "title": "Dasar Privasi",
-    "effective_date": "Tarikh Berkuat Kuasa: 11 Mac 2026",
-    "intro": "Dasar privasi ini terpakai kepada aplikasi Pikgeon (\"Aplikasi\") untuk peranti mudah alih, yang dicipta oleh Alu Studio (\"Pembekal Perkhidmatan\") sebagai perkhidmatan percuma. Perkhidmatan ini bertujuan untuk digunakan \"SEBAGAIMANA ADANYA\". Dengan menggunakan Aplikasi ini, anda bersetuju dengan pengumpulan dan penggunaan maklumat seperti yang dinyatakan dalam dasar ini.",
+    "effective_date": "Tarikh Berkuat Kuasa: 4 Disember 2026",
+    "intro": "Dasar privasi ini terpakai kepada aplikasi Pikgeon (\"Aplikasi\") untuk peranti mudah alih, yang dicipta oleh Alu Studio (\"Pembekal Perkhidmatan\") sebagai perkhidmatan percuma. Perkhidmatan ini bertujuan untuk digunakan \"SEBAGAIMANA ADANYA\".",
     "info_collection": {
       "title": "Pengumpulan dan Penggunaan Maklumat",
       "desc": "Aplikasi ini mungkin mengumpul maklumat tertentu secara automatik apabila anda memuat turun dan menggunakannya. Maklumat ini mungkin termasuk:",
@@ -109,7 +109,7 @@
         "Data interaksi (paparan iklan, klik) untuk pengukuran prestasi"
       ],
       "personalized": "Pada iOS, Aplikasi ini menghormati rangka kerja App Tracking Transparency (ATT). Jika anda menolak kebenaran penjejakan, hanya iklan yang tidak diperibadikan akan disajikan. Anda juga boleh melaraskan tetapan pemperibadian iklan pada peranti anda pada bila-bila masa.",
-      "consent_management": "Tetapan Privasi Iklan Dalam Aplikasi: Buka aplikasi Pikgeon dan pergi ke 'Tetapan → Mengenai → Privasi Iklan' untuk menyemak atau menarik balik persetujuan anda pada bila-bila masa."
+      "consent_management": "Tetapan Privasi Iklan Dalam Aplikasi: Untuk menyemak atau menarik balik persetujuan anda pada bila-bila masa, buka aplikasi Pikgeon dan pergi ke Tetapan → About → Privasi Iklan pada iOS, atau Tetapan → Privasi → Tetapan Privasi pada Android."
     },
     "third_party": {
       "title": "Perkhidmatan Pihak Ketiga",
@@ -121,7 +121,7 @@
     },
     "data_retention": {
       "title": "Pengekalan Data",
-      "desc": "Semua data pengecaman poskad dan tetapan aplikasi disimpan secara tempatan pada peranti anda dan tidak pernah dihantar ke pelayan kami. Data yang dikumpul oleh perkhidmatan pihak ketiga (AdMob, Firebase) disimpan mengikut dasar pengekalan data masing-masing. Jika anda ingin memadamkan data tempatan anda, anda boleh menyahpasang Aplikasi atau mengosongkan datanya melalui tetapan peranti anda."
+      "desc": "Semua data pengecaman poskad dan tetapan aplikasi disimpan secara tempatan pada peranti anda dan tidak pernah dihantar ke pelayan kami. Laporan ranap dalam Firebase Crashlytics dipadamkan selepas 90 hari. Firebase Analytics memadamkan peristiwa selepas 2 bulan dan data yang dipautkan kepada pengecam pemasangan 14 bulan selepas aktiviti terakhirnya; Google menyimpan data AdMob mengikut peraturan pengekalannya sendiri (https://policies.google.com/technologies/retention). Maklum balas dalam aplikasi yang anda hantar, bersama tangkapan skrin dan sebarang alamat e-mel yang anda tambahkan, disimpan sehingga anda meminta kami memadamkannya. Jika anda ingin memadamkan data tempatan anda, anda boleh menyahpasang Aplikasi atau mengosongkan datanya melalui tetapan peranti anda."
     },
     "children": {
       "title": "Privasi Kanak-Kanak",
@@ -130,14 +130,6 @@
     "rights": {
       "title": "Hak dan Pilihan Anda",
       "desc": "Bergantung pada lokasi anda, anda mungkin mempunyai hak tertentu berkaitan data peribadi anda:",
-      "gdpr_title": "Untuk Pengguna EU/EEA (GDPR)",
-      "gdpr_items": [
-        "Hak untuk mengakses data peribadi anda",
-        "Hak untuk membetulkan data peribadi yang tidak tepat",
-        "Hak untuk pemadaman (\"hak untuk dilupakan\")",
-        "Hak untuk menyekat atau membantah pemprosesan data",
-        "Hak untuk mudah alih data"
-      ],
       "ccpa_title": "Untuk Pengguna California (CCPA)",
       "ccpa_desc": "Anda berhak mengetahui maklumat peribadi yang dikumpul, meminta pemadaman maklumat peribadi anda, dan memilih untuk tidak terlibat dalam penjualan maklumat peribadi anda. Kami tidak menjual maklumat peribadi anda.",
       "opt_out_title": "Pilihan Opt-Out",
@@ -152,9 +144,30 @@
       "title": "Keselamatan",
       "desc": "Kami menghargai keselamatan maklumat anda dan menggunakan langkah-langkah yang munasabah secara komersial untuk melindunginya. Walau bagaimanapun, tiada kaedah penghantaran atau penyimpanan elektronik yang 100% selamat. Walaupun kami berusaha untuk melindungi maklumat peribadi anda, kami tidak dapat menjamin keselamatan mutlak."
     },
+    "website": {
+      "title": "Laman web ini",
+      "desc": "Dasar ini turut meliputi alu-studio.com, iaitu laman web tempat halaman ini berada. Laman web ini tidak menetapkan kuki dan tidak memaparkan iklan. Sesetengah halaman menyimpan pilihan paparan anda, seperti bahasa, tema atau mata wang, dalam storan setempat pelayar anda; pilihan itu kekal pada peranti anda dan tidak dihantar kepada kami.",
+      "items": [
+        "Pengehosan: Cloudflare menyajikan laman web ini. Untuk menyampaikan setiap halaman dan melindungi laman daripada serangan, Cloudflare memproses alamat IP anda dan butiran teknikal yang dihantar oleh pelayar anda bersama permintaan.",
+        "Statistik: di luar EU, Cloudflare Web Analytics mengira paparan halaman dan mengukur kelajuan halaman dimuatkan. Ia tidak menggunakan kuki, tidak menyimpan apa-apa pada peranti anda dan tidak mengenali anda dari satu lawatan ke lawatan berikutnya. Cloudflare menyimpan ukuran individu selama tujuh hari dan selepas itu hanya jumlah keseluruhan; kami melihat jumlah seperti paparan halaman, laman perujuk, negara, pelayar dan masa pemuatan untuk enam bulan yang lalu. Lawatan dari EU tidak diukur.",
+        "E-mel: apabila anda menulis kepada kami, kami menerima alamat e-mel dan mesej anda serta menggunakannya hanya untuk membalas anda. Kami menyimpan perbualan itu hanya selama yang diperlukan untuk mengendalikan permintaan anda. E-mel kami dikendalikan oleh Gmail milik Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Untuk pengguna di EU, EEA, UK dan Switzerland",
+      "desc": "Shih Shiang Jih, yang beroperasi sebagai Alu Studio di Taiwan, ialah pengawal bagi pemprosesan yang diterangkan dalam dasar ini. Hubungi: alustudio14@gmail.com.",
+      "items": [
+        "Asas undang-undang: kami bergantung pada kepentingan sah kami (Perkara 6(1)(f) Peraturan Perlindungan Data Umum (GDPR)): menyampaikan dan melindungi laman web, mengira lawatan, mengesan ranap, memahami cara aplikasi digunakan, memaparkan iklan yang menjadikan aplikasi ini percuma, dan membalas mesej serta maklum balas dalam aplikasi anda. Iklan diperibadikan dipaparkan hanya dengan persetujuan anda (Perkara 6(1)(a) GDPR); anda boleh menarik balik persetujuan itu pada bila-bila masa dalam aplikasi (iOS: Tetapan → About → Privasi Iklan; Android: Tetapan → Privasi → Tetapan Privasi), dan ini tidak menjejaskan iklan yang telah dipaparkan sebelum itu. Di UK, peruntukan yang sama dalam GDPR UK terpakai, dan di Switzerland, Akta Persekutuan mengenai Perlindungan Data.",
+        "Pemindahan: anda menghantar data anda terus kepada kami di Taiwan, yang tidak mempunyai keputusan kecukupan daripada EU, UK atau Switzerland; kami membaca mesej dan maklum balas di sana. Penyedia kami, iaitu Cloudflare (laman web, serta maklum balas dalam aplikasi anda beserta tangkapan skrinnya), Google (Firebase, AdMob, Gmail) dan GitHub (tempat kami menyimpan maklum balas dalam aplikasi anda sebagai isu dalam repositori persendirian), memproses data di Amerika Syarikat dan negara lain tempat mereka beroperasi. Mereka diperakui di bawah EU–U.S. Data Privacy Framework, UK Extension dan Swiss–U.S. Data Privacy Framework.",
+        "Hak anda: anda boleh meminta akses kepada data peribadi anda, pembetulan atau pemadamannya, sekatan ke atas pemprosesannya, atau salinan dalam format mudah alih. Tulis kepada kami; kami akan menjawab dalam tempoh yang dibenarkan undang-undang dan memberitahu anda jika kami memerlukan masa lebih lama.",
+        "Hak untuk membantah: anda boleh membantah pada bila-bila masa terhadap pemprosesan yang berasaskan kepentingan sah kami. Tulis kepada kami dan kami akan berhenti melainkan kami mempunyai alasan kukuh yang mengatasi untuk meneruskannya.",
+        "Tiada undang-undang atau kontrak yang mewajibkan anda memberikan data kepada kami, tetapi kami tidak dapat menjawab sesuatu permintaan tanpanya.",
+        "Aduan: anda boleh membuat aduan kepada kami, atau kepada pihak berkuasa perlindungan data: di EEA, pihak berkuasa di tempat anda tinggal, bekerja atau percaya pelanggaran itu berlaku; di UK, Information Commissioner's Office (ICO); di Switzerland, Federal Data Protection and Information Commissioner (FDPIC)."
+      ]
+    },
     "changes": {
       "title": "Perubahan kepada Dasar Privasi Ini",
-      "desc": "Kami mungkin mengemas kini Dasar Privasi ini dari semasa ke semasa. Perubahan akan disiarkan di halaman ini dengan tarikh berkuat kuasa yang dikemas kini. Kami menggalakkan anda untuk menyemak halaman ini secara berkala. Penggunaan Aplikasi yang berterusan selepas perubahan membentuk penerimaan dasar yang dikemas kini."
+      "desc": "Kami mungkin mengemas kini Dasar Privasi ini dari semasa ke semasa. Perubahan akan disiarkan di halaman ini dengan tarikh berkuat kuasa yang dikemas kini. Kami menggalakkan anda untuk menyemak halaman ini secara berkala."
     },
     "contact": {
       "title": "Hubungi Kami",

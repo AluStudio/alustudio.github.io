@@ -85,8 +85,8 @@
   },
   "privacy_policy": {
     "title": "Privacybeleid",
-    "effective_date": "Ingangsdatum: 11 maart 2026",
-    "intro": "Dit privacybeleid is van toepassing op de Pikgeon-app (\"Applicatie\") voor mobiele apparaten, ontwikkeld door Alu Studio (\"Dienstverlener\") als gratis dienst. Deze dienst is bedoeld voor gebruik \"ZOALS HET IS\". Door de Applicatie te gebruiken, stemt u in met het verzamelen en gebruiken van informatie zoals beschreven in dit beleid.",
+    "effective_date": "Ingangsdatum: 4 december 2026",
+    "intro": "Dit privacybeleid is van toepassing op de Pikgeon-app (\"Applicatie\") voor mobiele apparaten, ontwikkeld door Alu Studio (\"Dienstverlener\") als gratis dienst. Deze dienst is bedoeld voor gebruik \"ZOALS HET IS\".",
     "info_collection": {
       "title": "Informatie verzamelen en gebruik",
       "desc": "De Applicatie kan automatisch bepaalde informatie verzamelen wanneer u deze downloadt en gebruikt. Deze informatie kan het volgende bevatten:",
@@ -109,7 +109,7 @@
         "Interactiegegevens (advertentieweergaven, klikken) voor prestatiemeting"
       ],
       "personalized": "Op iOS respecteert de Applicatie het App Tracking Transparency (ATT)-framework. Als u toestemming voor tracking weigert, worden alleen niet-gepersonaliseerde advertenties getoond. U kunt de instellingen voor advertentiepersonalisatie op uw apparaat ook op elk moment aanpassen.",
-      "consent_management": "Advertentieprivacy in de app: open Pikgeon en ga naar 'Instellingen → Over → Advertentieprivacy' om je toestemming op elk moment te bekijken of in te trekken."
+      "consent_management": "Advertentieprivacy in de app: om uw toestemming op elk moment te bekijken of in te trekken, opent u de Pikgeon-app en gaat u op iOS naar Instellingen → About → Advertentieprivacy, of op Android naar Instellingen → Privacy → Privacy-instellingen."
     },
     "third_party": {
       "title": "Diensten van derden",
@@ -121,7 +121,7 @@
     },
     "data_retention": {
       "title": "Gegevensbewaring",
-      "desc": "Alle postkaartherkenningsgegevens en app-instellingen worden lokaal op uw apparaat opgeslagen en worden nooit naar onze servers verzonden. Gegevens die door diensten van derden (AdMob, Firebase) worden verzameld, worden bewaard volgens hun respectieve gegevensbewaringsbeleid. Als u uw lokale gegevens wilt verwijderen, kunt u de Applicatie verwijderen of de gegevens wissen via de instellingen van uw apparaat."
+      "desc": "Alle postkaartherkenningsgegevens en app-instellingen worden lokaal op uw apparaat opgeslagen en worden nooit naar onze servers verzonden. Crashrapporten in Firebase Crashlytics worden na 90 dagen verwijderd. Firebase Analytics verwijdert gebeurtenissen na 2 maanden en de gegevens die aan de installatie-ID zijn gekoppeld 14 maanden na de laatste activiteit; Google bewaart AdMob-gegevens volgens zijn eigen bewaarregels (https://policies.google.com/technologies/retention). Feedback in de app die u verstuurt, met de bijbehorende schermafbeeldingen en een eventueel toegevoegd e-mailadres, wordt bewaard totdat u ons vraagt deze te verwijderen. Als u uw lokale gegevens wilt verwijderen, kunt u de Applicatie verwijderen of de gegevens wissen via de instellingen van uw apparaat."
     },
     "children": {
       "title": "Privacy van kinderen",
@@ -130,14 +130,6 @@
     "rights": {
       "title": "Uw rechten en keuzes",
       "desc": "Afhankelijk van uw locatie heeft u mogelijk bepaalde rechten met betrekking tot uw persoonsgegevens:",
-      "gdpr_title": "Voor EU/EEA-gebruikers (GDPR)",
-      "gdpr_items": [
-        "Recht op toegang tot uw persoonsgegevens",
-        "Recht op rectificatie van onjuiste persoonsgegevens",
-        "Recht op verwijdering (\"recht om te worden vergeten\")",
-        "Recht om de verwerking van gegevens te beperken of er bezwaar tegen te maken",
-        "Recht op dataportabiliteit"
-      ],
       "ccpa_title": "Voor gebruikers in Californië (CCPA)",
       "ccpa_desc": "U heeft het recht te weten welke persoonlijke informatie wordt verzameld, verwijdering van uw persoonlijke informatie te verzoeken en u af te melden voor de verkoop van uw persoonlijke informatie. Wij verkopen uw persoonlijke informatie niet.",
       "opt_out_title": "Opt-out opties",
@@ -152,9 +144,30 @@
       "title": "Beveiliging",
       "desc": "Wij hechten waarde aan de beveiliging van uw informatie en nemen commercieel redelijke maatregelen om deze te beschermen. Echter, geen enkele methode van elektronische overdracht of opslag is 100% veilig. Hoewel wij ernaar streven uw persoonlijke informatie te beschermen, kunnen wij geen absolute beveiliging garanderen."
     },
+    "website": {
+      "title": "Deze website",
+      "desc": "Dit beleid geldt ook voor alu-studio.com, de website waarop deze pagina staat. De website plaatst geen cookies en toont geen advertenties. Sommige pagina's bewaren uw weergavekeuzes, zoals taal, thema of valuta, in de lokale opslag van uw browser; die blijven op uw apparaat en worden niet naar ons verzonden.",
+      "items": [
+        "Hosting: Cloudflare levert de website uit. Om elke pagina te leveren en de site tegen aanvallen te beschermen, verwerkt Cloudflare uw IP-adres en de technische gegevens die uw browser met het verzoek meestuurt.",
+        "Statistieken: buiten de EU telt Cloudflare Web Analytics paginaweergaven en meet het hoe snel pagina's laden. Het gebruikt geen cookies, slaat niets op uw apparaat op en herkent u niet van het ene bezoek aan het volgende. Cloudflare bewaart de afzonderlijke metingen zeven dagen en daarna alleen nog totalen; wij zien totalen zoals paginaweergaven, verwijzende sites, landen, browsers en laadtijden over de afgelopen zes maanden. Bezoeken vanuit de EU worden niet gemeten.",
+        "E-mail: wanneer u ons schrijft, ontvangen wij uw e-mailadres en uw bericht en gebruiken wij die alleen om u te antwoorden. Wij bewaren het gesprek alleen zolang als wij het nodig hebben om uw verzoek af te handelen. Onze e-mail draait op Gmail van Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Voor gebruikers in de EU, de EER, het VK en Zwitserland",
+      "desc": "Shih Shiang Jih, die in Taiwan handelt onder de naam Alu Studio, is de verwerkingsverantwoordelijke voor de verwerking die dit beleid beschrijft. Contact: alustudio14@gmail.com.",
+      "items": [
+        "Rechtsgrond: wij baseren ons op onze gerechtvaardigde belangen (art. 6, lid 1, onder f, AVG): het leveren en beveiligen van de website, het tellen van bezoeken, het opsporen van crashes, het begrijpen hoe de app wordt gebruikt, het tonen van de advertenties die de app gratis houden en het beantwoorden van uw berichten en feedback in de app. Gepersonaliseerde advertenties worden alleen met uw toestemming getoond (art. 6, lid 1, onder a, AVG); u kunt die toestemming op elk moment intrekken in de app (iOS: Instellingen → About → Advertentieprivacy; Android: Instellingen → Privacy → Privacy-instellingen), zonder gevolgen voor eerder getoonde advertenties. In het VK gelden dezelfde bepalingen van de UK GDPR en in Zwitserland de federale wet op de gegevensbescherming.",
+        "Doorgifte: u stuurt uw gegevens rechtstreeks naar ons in Taiwan, dat geen adequaatheidsbesluit heeft van de EU, het VK of Zwitserland; wij lezen berichten en feedback daar. Onze dienstverleners Cloudflare (de website, en uw feedback in de app met bijbehorende schermafbeeldingen), Google (Firebase, AdMob, Gmail) en GitHub (waar wij uw feedback in de app als issues bewaren in een privérepository) verwerken gegevens in de Verenigde Staten en andere landen waar zij actief zijn. Zij zijn gecertificeerd onder het EU–U.S. Data Privacy Framework, de UK Extension daarvan en het Swiss–U.S. Data Privacy Framework.",
+        "Uw rechten: u kunt vragen om inzage in uw persoonsgegevens, om rectificatie of verwijdering ervan, om beperking van de verwerking, of om een kopie in een draagbaar formaat. Schrijf ons; wij antwoorden binnen de termijn die de wet toestaat en laten het u weten als wij meer tijd nodig hebben.",
+        "Recht van bezwaar: u kunt op elk moment bezwaar maken tegen verwerking die berust op onze gerechtvaardigde belangen. Schrijf ons en wij stoppen, tenzij wij dwingende redenen hebben om door te gaan.",
+        "Geen wet of overeenkomst verplicht u ons gegevens te geven, maar zonder gegevens kunnen wij een verzoek niet beantwoorden.",
+        "Klachten: u kunt een klacht indienen bij ons of bij een toezichthoudende autoriteit voor gegevensbescherming: in de EER bij die van de plaats waar u woont, werkt of waar volgens u de inbreuk heeft plaatsgevonden; in het VK bij de Information Commissioner's Office (ICO); in Zwitserland bij de Federal Data Protection and Information Commissioner (FDPIC)."
+      ]
+    },
     "changes": {
       "title": "Wijzigingen in dit privacybeleid",
-      "desc": "Wij kunnen dit Privacybeleid van tijd tot tijd bijwerken. Wijzigingen worden op deze pagina gepubliceerd met een bijgewerkte ingangsdatum. Wij raden u aan deze pagina periodiek te raadplegen. Voortgezet gebruik van de Applicatie na wijzigingen houdt aanvaarding van het bijgewerkte beleid in."
+      "desc": "Wij kunnen dit Privacybeleid van tijd tot tijd bijwerken. Wijzigingen worden op deze pagina gepubliceerd met een bijgewerkte ingangsdatum. Wij raden u aan deze pagina periodiek te raadplegen."
     },
     "contact": {
       "title": "Neem contact met ons op",
