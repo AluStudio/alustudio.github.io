@@ -119,7 +119,7 @@
   "privacy": {
     "title": "Política de Privacidade",
     "effective_date": "Data de vigência: 4 de dezembro de 2026",
-    "intro": "A ALU Studio (\"nós\") desenvolveu o Sotto (o \"App\"). Esta Política de Privacidade explica como lidamos com suas informações. Acreditamos que a privacidade é um direito fundamental, e o Sotto foi projetado desde o início para proteger a sua.",
+    "intro": "A ALU Studio (\"nós\") desenvolveu o Sotto (o \"App\"). Esta Política de Privacidade explica como lidamos com suas informações quando você usa o App. Acreditamos que a privacidade é um direito fundamental, e o Sotto foi projetado desde o início para proteger a sua.",
     "local_storage": {
       "title": "Como seus dados são armazenados",
       "desc": "O Sotto armazena todos os seus dados localmente no seu dispositivo. Não enviamos seus dados para nenhum servidor. As informações inseridas incluem:",
@@ -143,11 +143,11 @@
     },
     "biometric": {
       "title": "Autenticação biométrica",
-      "desc": "O Sotto oferece bloqueio opcional via Face ID ou Touch ID. Os dados biométricos são gerenciados pelo framework LocalAuthentication da Apple e armazenados no enclave seguro do dispositivo."
+      "desc": "O Sotto oferece bloqueio opcional via Face ID ou Touch ID. Os dados biométricos são gerenciados pelo framework LocalAuthentication da Apple e armazenados no enclave seguro do dispositivo. Não podemos acessar, coletar nem armazenar nenhum dado biométrico."
     },
     "icloud": {
       "title": "Backup do iCloud",
-      "desc": "Se o backup do iCloud estiver ativado, os dados do dispositivo podem ser incluídos nos backups da Apple. Isso é regido pela política de privacidade da Apple."
+      "desc": "Se o backup do iCloud estiver ativado, os dados do dispositivo podem ser incluídos nos backups da Apple. Isso é regido pela política de privacidade da Apple, não pela do App. Você pode gerenciar isso nos ajustes do iCloud do seu dispositivo."
     },
     "analytics": {
       "title": "Análises e relatórios de falhas",
@@ -201,11 +201,11 @@
     },
     "changes": {
       "title": "Alterações",
-      "desc": "Se fizermos alterações significativas, notificaremos você por uma atualização do app."
+      "desc": "Se fizermos alterações significativas nesta Política de Privacidade, notificaremos você por uma atualização do app. Recomendamos que você consulte esta política periodicamente."
     },
     "contact": {
       "title": "Contato",
-      "desc": "Se tiver dúvidas sobre esta Política de Privacidade, entre em contato:"
+      "desc": "Se tiver dúvidas ou sugestões sobre esta Política de Privacidade, entre em contato:"
     },
     "meta_description": "Como o Sotto trata os seus dados: o que é coletado, como é armazenado e quais são as suas escolhas."
   },

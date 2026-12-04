@@ -117,9 +117,9 @@
     "copyright": "ALU Studio. Tutti i diritti riservati."
   },
   "privacy": {
-    "title": "Informativa sulla Privacy",
+    "title": "Informativa sulla privacy",
     "effective_date": "Data di efficacia: 4 dicembre 2026",
-    "intro": "ALU Studio (\"noi\") ha sviluppato Sotto (l'\"App\"). Questa Informativa sulla Privacy spiega come gestiamo le tue informazioni. Crediamo che la privacy sia un diritto fondamentale e Sotto è progettato fin dall'inizio per proteggere la tua.",
+    "intro": "ALU Studio (\"noi\", \"nostro\" o \"ci\") ha sviluppato Sotto (l'\"App\"). Questa informativa sulla privacy spiega come trattiamo le tue informazioni quando usi l'App. Crediamo che la privacy sia un diritto fondamentale e Sotto è stato progettato fin dall'inizio per proteggerla.",
     "local_storage": {
       "title": "Come vengono conservati i tuoi dati",
       "desc": "Sotto conserva tutti i tuoi dati localmente sul tuo dispositivo. Non carichiamo dati su alcun server. Le informazioni inserite includono:",
@@ -143,11 +143,11 @@
     },
     "biometric": {
       "title": "Autenticazione biometrica",
-      "desc": "Sotto offre un blocco opzionale tramite Face ID o Touch ID. I dati biometrici sono gestiti dal framework LocalAuthentication di Apple e conservati nel secure enclave del dispositivo."
+      "desc": "Sotto offre un blocco opzionale tramite Face ID o Touch ID. I dati biometrici sono gestiti interamente dal framework LocalAuthentication di Apple e conservati nel secure enclave del dispositivo. Non possiamo accedere ai dati biometrici, raccoglierli né conservarli."
     },
     "icloud": {
       "title": "Backup iCloud",
-      "desc": "Se il backup iCloud è attivato, i dati del dispositivo potrebbero essere inclusi nei backup Apple. Questo è regolato dalla politica sulla privacy di Apple."
+      "desc": "Se hai attivato il backup iCloud, i dati sul tuo dispositivo potrebbero essere inclusi nei backup iCloud di Apple. Questo è disciplinato dall'informativa sulla privacy di Apple, non dalla nostra. Puoi gestire questa opzione nelle impostazioni iCloud del tuo dispositivo."
     },
     "analytics": {
       "title": "Analisi e segnalazioni di crash",
@@ -201,11 +201,11 @@
     },
     "changes": {
       "title": "Modifiche",
-      "desc": "In caso di modifiche significative, ti informeremo tramite un aggiornamento dell'app."
+      "desc": "In caso di modifiche sostanziali a questa informativa sulla privacy, ti informeremo tramite un aggiornamento dell'App. Ti invitiamo a consultare periodicamente questa informativa."
     },
     "contact": {
       "title": "Contattaci",
-      "desc": "Per domande su questa Informativa sulla Privacy, contattaci a:"
+      "desc": "Per domande o suggerimenti su questa informativa sulla privacy, contattaci a:"
     },
     "meta_description": "Come Sotto gestisce i tuoi dati: cosa viene raccolto, come viene conservato e quali scelte hai."
   },
