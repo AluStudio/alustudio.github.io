@@ -85,8 +85,8 @@
   },
   "privacy_policy": {
     "title": "Politique de Confidentialité",
-    "effective_date": "Date d'entrée en vigueur : 11 mars 2026",
-    "intro": "La présente politique de confidentialité s'applique à l'application Pikgeon (« Application ») pour appareils mobiles, créée par Alu Studio (« Prestataire de Services ») en tant que service gratuit. Ce service est destiné à être utilisé « EN L'ÉTAT ». En utilisant l'Application, vous acceptez la collecte et l'utilisation des informations telles que décrites dans la présente politique.",
+    "effective_date": "Date d'entrée en vigueur : 4 décembre 2026",
+    "intro": "La présente politique de confidentialité s'applique à l'application Pikgeon (« Application ») pour appareils mobiles, créée par Alu Studio (« Prestataire de Services ») en tant que service gratuit. Ce service est destiné à être utilisé « EN L'ÉTAT ».",
     "info_collection": {
       "title": "Collecte et utilisation des informations",
       "desc": "L'Application peut collecter automatiquement certaines informations lors de son téléchargement et de son utilisation. Ces informations peuvent inclure :",
@@ -109,7 +109,7 @@
         "Les données d'interaction (vues et clics sur les annonces) pour la mesure des performances"
       ],
       "personalized": "Sur iOS, l'Application respecte le cadre App Tracking Transparency (ATT). Si vous refusez l'autorisation de suivi, seules des annonces non personnalisées seront diffusées. Vous pouvez également ajuster les paramètres de personnalisation des annonces sur votre appareil à tout moment.",
-      "consent_management": "Paramètres de confidentialité publicitaire dans l'application : ouvrez Pikgeon et accédez à « Paramètres → À propos → Confidentialité des annonces » pour consulter ou révoquer votre consentement à tout moment."
+      "consent_management": "Paramètres de confidentialité publicitaire dans l'application : pour consulter ou révoquer votre consentement à tout moment, ouvrez l'application Pikgeon et accédez à « Réglages → À propos → Confidentialité des annonces » sur iOS, ou à « Réglages → Confidentialité → Paramètres de confidentialité » sur Android."
     },
     "third_party": {
       "title": "Services tiers",
@@ -121,7 +121,7 @@
     },
     "data_retention": {
       "title": "Conservation des données",
-      "desc": "Toutes les données de reconnaissance de cartes postales et les paramètres de l'application sont stockés localement sur votre appareil et ne sont jamais transmis à nos serveurs. Les données collectées par des services tiers (AdMob, Firebase) sont conservées conformément à leurs politiques de conservation des données respectives. Si vous souhaitez supprimer vos données locales, vous pouvez désinstaller l'Application ou effacer ses données via les paramètres de votre appareil."
+      "desc": "Toutes les données de reconnaissance de cartes postales et les paramètres de l'application sont stockés localement sur votre appareil et ne sont jamais transmis à nos serveurs. Les rapports de plantage dans Firebase Crashlytics sont supprimés au bout de 90 jours. Firebase Analytics supprime les événements au bout de 2 mois et les données liées à l'identifiant d'installation 14 mois après sa dernière activité ; Google conserve les données AdMob selon ses propres règles de conservation (https://policies.google.com/technologies/retention). Les commentaires que vous envoyez depuis l'application, avec leurs captures d'écran et l'éventuelle adresse e-mail que vous ajoutez, sont conservés jusqu'à ce que vous nous demandiez de les supprimer. Si vous souhaitez supprimer vos données locales, vous pouvez désinstaller l'Application ou effacer ses données via les paramètres de votre appareil."
     },
     "children": {
       "title": "Confidentialité des enfants",
@@ -130,14 +130,6 @@
     "rights": {
       "title": "Vos droits et options",
       "desc": "En fonction de votre lieu de résidence, vous pouvez disposer de certains droits concernant vos données personnelles :",
-      "gdpr_title": "Pour les utilisateurs de l'UE/EEE (RGPD)",
-      "gdpr_items": [
-        "Droit d'accès à vos données personnelles",
-        "Droit de rectification des données personnelles inexactes",
-        "Droit à l'effacement (« droit à l'oubli »)",
-        "Droit de restriction ou d'opposition au traitement des données",
-        "Droit à la portabilité des données"
-      ],
       "ccpa_title": "Pour les utilisateurs de Californie (CCPA)",
       "ccpa_desc": "Vous avez le droit de savoir quelles informations personnelles sont collectées, de demander la suppression de vos informations personnelles et de vous opposer à la vente de vos informations personnelles. Nous ne vendons pas vos informations personnelles.",
       "opt_out_title": "Options de désinscription",
@@ -152,9 +144,30 @@
       "title": "Sécurité",
       "desc": "Nous accordons une grande importance à la sécurité de vos informations et mettons en œuvre des mesures raisonnables sur le plan commercial pour les protéger. Cependant, aucune méthode de transmission électronique ou de stockage n'est sécurisée à 100 %. Bien que nous nous efforcions de protéger vos informations personnelles, nous ne pouvons garantir une sécurité absolue."
     },
+    "website": {
+      "title": "Ce site web",
+      "desc": "La présente politique couvre également alu-studio.com, le site web sur lequel se trouve cette page. Le site n'utilise aucun cookie et n'affiche aucune publicité. Certaines pages conservent vos choix d'affichage, tels que la langue, le thème ou la devise, dans le stockage local de votre navigateur ; ils restent sur votre appareil et ne nous sont pas envoyés.",
+      "items": [
+        "Hébergement : Cloudflare diffuse le site web. Pour délivrer chaque page et protéger le site contre les attaques, il traite votre adresse IP et les informations techniques que votre navigateur envoie avec la requête.",
+        "Statistiques : en dehors de l'UE, Cloudflare Web Analytics compte les pages vues et mesure la vitesse de chargement des pages. Il n'utilise aucun cookie, ne stocke rien sur votre appareil et ne vous reconnaît pas d'une visite à l'autre. Cloudflare conserve les mesures individuelles pendant sept jours, puis uniquement des totaux ; nous consultons des totaux tels que les pages vues, les sites référents, les pays, les navigateurs et les temps de chargement sur les six derniers mois. Les visites depuis l'UE ne sont pas mesurées.",
+        "E-mail : lorsque vous nous écrivez, nous recevons votre adresse e-mail et votre message, et les utilisons uniquement pour vous répondre. Nous ne conservons la conversation que le temps nécessaire au traitement de votre demande. Notre messagerie fonctionne avec Gmail de Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Pour les utilisateurs dans l'UE, l'EEE, au Royaume-Uni et en Suisse",
+      "desc": "Shih Shiang Jih, exerçant sous le nom d'Alu Studio à Taïwan, est le responsable des traitements décrits dans la présente politique. Contact : alustudio14@gmail.com.",
+      "items": [
+        "Base juridique : nous nous appuyons sur nos intérêts légitimes (art. 6, par. 1, point f), du RGPD) : fournir et sécuriser le site web, comptabiliser les visites, repérer les plantages, comprendre comment l'application est utilisée, afficher les publicités qui permettent à l'application de rester gratuite, et répondre à vos messages et à vos commentaires envoyés depuis l'application. Les publicités personnalisées ne sont affichées qu'avec votre consentement (art. 6, par. 1, point a), du RGPD) ; vous pouvez le retirer à tout moment dans l'application (iOS : Réglages → À propos → Confidentialité des annonces ; Android : Réglages → Confidentialité → Paramètres de confidentialité), ce qui n'affecte pas les publicités déjà affichées. Au Royaume-Uni, les mêmes dispositions du RGPD britannique s'appliquent, et en Suisse la loi fédérale sur la protection des données.",
+        "Transferts : vous nous envoyez vos données directement à Taïwan, qui ne fait l'objet d'aucune décision d'adéquation de la part de l'UE, du Royaume-Uni ou de la Suisse ; c'est là que nous lisons les messages et les commentaires. Nos prestataires Cloudflare (le site web, ainsi que vos commentaires envoyés depuis l'application avec leurs captures d'écran), Google (Firebase, AdMob, Gmail) et GitHub (où nous conservons vos commentaires envoyés depuis l'application sous forme de tickets dans un dépôt privé) traitent les données aux États-Unis et dans d'autres pays où ils opèrent. Ils sont certifiés au titre de l'EU–U.S. Data Privacy Framework, de son UK Extension et du Swiss–U.S. Data Privacy Framework.",
+        "Vos droits : vous pouvez demander l'accès à vos données personnelles, leur rectification ou leur effacement, la limitation de leur traitement, ou une copie dans un format portable. Écrivez-nous ; nous répondons dans le délai prévu par la loi et vous prévenons si nous avons besoin de plus de temps.",
+        "Droit d'opposition : vous pouvez vous opposer à tout moment au traitement fondé sur nos intérêts légitimes. Écrivez-nous et nous cesserons ce traitement, sauf si nous avons des motifs impérieux de le poursuivre.",
+        "Aucune loi ni aucun contrat ne vous oblige à nous fournir des données, mais nous ne pouvons pas répondre à une demande sans elles.",
+        "Réclamations : vous pouvez nous adresser une réclamation ou en adresser une à une autorité de protection des données : dans l'EEE, celle du lieu où vous vivez, où vous travaillez ou où la violation aurait eu lieu ; au Royaume-Uni, l'Information Commissioner's Office (ICO) ; en Suisse, le Préposé fédéral à la protection des données et à la transparence (PFPDT)."
+      ]
+    },
     "changes": {
       "title": "Modifications de la présente Politique de Confidentialité",
-      "desc": "Nous pouvons mettre à jour la présente Politique de Confidentialité périodiquement. Les modifications seront publiées sur cette page avec une date d'entrée en vigueur mise à jour. Nous vous encourageons à consulter régulièrement cette page. L'utilisation continue de l'Application après les modifications vaut acceptation de la politique mise à jour."
+      "desc": "Nous pouvons mettre à jour la présente Politique de Confidentialité périodiquement. Les modifications seront publiées sur cette page avec une date d'entrée en vigueur mise à jour. Nous vous encourageons à consulter régulièrement cette page."
     },
     "contact": {
       "title": "Nous contacter",

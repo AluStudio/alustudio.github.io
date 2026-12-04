@@ -417,7 +417,7 @@
   "privacy": {
     "title": "Gizlilik Politikası",
     "meta_description": "İnternetsiz çalışan iPad POS uygulaması DingPOS verilerinizi nasıl işler: işletme kayıtlarınız cihazınızda kalır, isteğe bağlı yedekler yalnızca kendi bulut hesabınıza gider.",
-    "effective_date": "Yürürlük tarihi: 4 Kasım 2026",
+    "effective_date": "Yürürlük tarihi: 4 Aralık 2026",
     "intro": "ALU Studio (\"biz\"), DingPOS'u (\"uygulama\") geliştirdi. DingPOS, gizliliği temele alan bir satış noktası uygulamasıdır; işletme verileriniz size aittir. Bu Gizlilik Politikası, uygulamayı kullandığınızda bilgilerinizi nasıl işlediğimizi açıklar.",
     "local_storage": {
       "title": "Verileriniz nasıl saklanır",
@@ -474,6 +474,31 @@
     "children": {
       "title": "Çocukların gizliliği",
       "desc": "DingPOS ticari bir satış noktası aracıdır. Çocuklar için tasarlanmamıştır ve çocuklara ait kişisel bilgileri toplamaz."
+    },
+    "retention": {
+      "title": "Verileri ne kadar süre saklarız",
+      "desc": "Bir destek raporundaki veritabanı kopyası, fotoğraflar ve videolar 30 gün sonra silinir; raporun metni, silmemizi isteyene kadar saklanır. Sunucumuzdaki uygulama olayları 180 gün saklanır, ardından yalnızca günlük toplamlar olarak tutulur; satın alma kayıtları faturalandırma ve muhasebe için gerektiği sürece saklanır. Kurulum kaydı ve reklam ilişkilendirme tanımlayıcıları, silmemizi isteyene kadar saklanır. Çökme raporları 90 gün sonra silinir. Firebase Analytics olayları 14 ay sonra, kurulum tanımlayıcısına bağlı verileri ise son etkinlikten 14 ay sonra siler."
+    },
+    "website": {
+      "title": "Bu web sitesi",
+      "desc": "Bu politika, bu sayfanın bulunduğu web sitesi alu-studio.com için de geçerlidir. Web sitesi çerez kullanmaz ve reklam göstermez. Bazı sayfalar dil, tema veya para birimi gibi görünüm tercihlerinizi tarayıcınızın yerel depolama alanında tutar; bunlar cihazınızda kalır ve bize gönderilmez.",
+      "items": [
+        "Barındırma: Web sitesini Cloudflare sunar. Her sayfayı iletmek ve siteyi saldırılara karşı korumak için IP adresinizi ve tarayıcınızın istekle birlikte gönderdiği teknik bilgileri işler.",
+        "İstatistikler: AB dışında Cloudflare Web Analytics sayfa görüntülemelerini sayar ve sayfaların yüklenme hızını ölçer. Çerez kullanmaz, cihazınızda hiçbir şey saklamaz ve sizi bir ziyaretten diğerine tanımaz. Cloudflare tekil ölçümleri yedi gün saklar, ardından yalnızca toplamları tutar; biz son altı aya ait sayfa görüntüleme, yönlendiren siteler, ülkeler, tarayıcılar ve yüklenme süreleri gibi toplamları görürüz. AB'den gelen ziyaretler ölçülmez.",
+        "E-posta: Bize yazdığınızda e-posta adresinizi ve mesajınızı alırız; bunları yalnızca size yanıt vermek için kullanırız. Yazışmayı yalnızca talebinizi ele almak için gerektiği sürece saklarız. E-postamız Google'ın Gmail hizmetiyle çalışır."
+      ]
+    },
+    "gdpr": {
+      "title": "AB, AEA, Birleşik Krallık ve İsviçre'deki kullanıcılar için",
+      "desc": "Tayvan'da ALU Studio adıyla faaliyet gösteren Shih Shiang Jih, bu politikada açıklanan işlemenin veri sorumlusudur. İletişim: alustudio14@gmail.com. Bir destek raporundaki müşteri kayıtları bunun dışındadır: bu kayıtlardan işletme sorumlu kalır; biz onları yalnızca işletme adına, bildirilen sorunu çözmek için kullanırız.",
+      "items": [
+        "Hukuki dayanak: Aboneliğinizi doğrulamamız ve destek raporlarınızı yanıtlamamız, sizinle olan sözleşmemizin ifası içindir (GDPR md. 6(1)(b)). Geri kalan her şey meşru menfaatlerimize dayanır (GDPR md. 6(1)(f)): web sitesini sunmak ve güvence altına almak, ziyaretleri saymak, çökmeleri bulmak, uygulamanın nasıl kullanıldığını anlamak, hangi reklamlarımızın abone getirdiğini öğrenmek ve diğer mesajları yanıtlamak. Birleşik Krallık'ta UK GDPR'nin aynı hükümleri, İsviçre'de ise Federal Veri Koruma Yasası uygulanır.",
+        "Aktarımlar: Verilerinizi doğrudan Tayvan'daki tarafımıza gönderirsiniz; Tayvan için AB, Birleşik Krallık veya İsviçre tarafından verilmiş bir yeterlilik kararı yoktur; mesajları ve destek raporlarını orada okuruz. Hizmet sağlayıcılarımız Cloudflare (web sitesi, sunucumuz ve depolaması), Google (Firebase, Gmail) ve Slack (bir destek raporu geldiğinde kısa bir bildirim) verileri Amerika Birleşik Devletleri'nde ve faaliyet gösterdikleri diğer ülkelerde işler. Bunlar AB–ABD Veri Gizliliği Çerçevesi, onun Birleşik Krallık Uzantısı ve İsviçre–ABD Veri Gizliliği Çerçevesi kapsamında sertifikalıdır.",
+        "Haklarınız: Kişisel verilerinize erişim, verilerinizin düzeltilmesi veya silinmesi, işlenmesinin kısıtlanması ya da taşınabilir biçimde bir kopyasının verilmesini talep edebilirsiniz. Bize yazın; yasanın izin verdiği süre içinde yanıt veririz, daha uzun süreye ihtiyaç duyarsak size bildiririz.",
+        "İtiraz hakkı: Meşru menfaatlerimize dayanan işlemeye istediğiniz zaman itiraz edebilirsiniz. Bize yazın; devam etmek için zorlayıcı nedenlerimiz yoksa işlemeyi durdururuz.",
+        "Hiçbir yasa bize veri vermenizi zorunlu kılmaz, ancak veri olmadan bir aboneliği doğrulayamayız veya bir talebi yanıtlayamayız.",
+        "Şikâyetler: Bize veya bir veri koruma otoritesine şikâyette bulunabilirsiniz: AEA'da yaşadığınız, çalıştığınız ya da ihlalin gerçekleştiğini düşündüğünüz yerdeki otoriteye; Birleşik Krallık'ta Information Commissioner's Office'e (ICO); İsviçre'de Federal Veri Koruma ve Bilgi Komiserliği'ne (FDPIC)."
+      ]
     },
     "changes": {
       "title": "Bu politikadaki değişiklikler",

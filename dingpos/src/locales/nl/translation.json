@@ -417,7 +417,7 @@
   "privacy": {
     "title": "Privacybeleid",
     "meta_description": "Zo gaat DingPOS, de kassa-app voor iPad die ook offline werkt, met je gegevens om: je bedrijfsgegevens blijven op je apparaat en optionele back-ups gaan alleen naar je eigen cloudaccount.",
-    "effective_date": "Ingangsdatum: 4 november 2026",
+    "effective_date": "Ingangsdatum: 4 december 2026",
     "intro": "ALU Studio (‘wij’) heeft DingPOS (‘de app’) ontwikkeld. DingPOS is een kassa-app waarin privacy centraal staat: je bedrijfsgegevens zijn en blijven van jou. In dit privacybeleid leggen we uit hoe we omgaan met je gegevens wanneer je de app gebruikt.",
     "local_storage": {
       "title": "Hoe je gegevens worden opgeslagen",
@@ -474,6 +474,31 @@
     "children": {
       "title": "Privacy van kinderen",
       "desc": "DingPOS is een zakelijke kassa-app. De app is niet bedoeld voor kinderen en verzamelt geen persoonsgegevens van kinderen."
+    },
+    "retention": {
+      "title": "Hoe lang we gegevens bewaren",
+      "desc": "De databasekopie, foto’s en video’s in een supportrapport worden na 30 dagen verwijderd; de tekst van het rapport bewaren we tot je ons vraagt die te verwijderen. Appgebeurtenissen op onze server bewaren we 180 dagen en daarna alleen nog als dagtotalen; aankoopgegevens bewaren we zolang we ze nodig hebben voor facturatie en boekhouding. De installatieregistratie en de ID’s voor advertentie-attributie bewaren we tot je ons vraagt ze te verwijderen. Crashrapporten worden na 90 dagen verwijderd. Firebase Analytics verwijdert gebeurtenissen na 14 maanden, en de gegevens die aan de installatie-ID zijn gekoppeld 14 maanden na de laatste activiteit."
+    },
+    "website": {
+      "title": "Deze website",
+      "desc": "Dit beleid geldt ook voor alu-studio.com, de website waarop deze pagina staat. De website plaatst geen cookies en toont geen advertenties. Sommige pagina’s bewaren je weergavekeuzes, zoals taal, thema of valuta, in de lokale opslag van je browser; die blijven op je apparaat en worden niet naar ons verstuurd.",
+      "items": [
+        "Hosting: Cloudflare levert de website uit. Om elke pagina te laten zien en de site tegen aanvallen te beschermen, verwerkt Cloudflare je IP-adres en de technische gegevens die je browser met het verzoek meestuurt.",
+        "Statistieken: buiten de EU telt Cloudflare Web Analytics paginaweergaven en meet het hoe snel pagina’s laden. Het gebruikt geen cookies, slaat niets op je apparaat op en herkent je niet van het ene bezoek aan het volgende. Cloudflare bewaart de afzonderlijke metingen zeven dagen en daarna alleen nog totalen; wij zien totalen zoals paginaweergaven, verwijzende websites, landen, browsers en laadtijden over de afgelopen zes maanden. Bezoeken uit de EU worden niet gemeten.",
+        "E-mail: als je ons schrijft, ontvangen we je e-mailadres en je bericht en gebruiken we die alleen om je te antwoorden. We bewaren het gesprek alleen zolang we het nodig hebben om je verzoek af te handelen. Onze e-mail draait op Gmail van Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Voor gebruikers in de EU, de EER, het VK en Zwitserland",
+      "desc": "Shih Shiang Jih, handelend onder de naam ALU Studio in Taiwan, is de verwerkingsverantwoordelijke voor de verwerking die dit beleid beschrijft. Contact: alustudio14@gmail.com. De klantgegevens in een supportrapport vormen de uitzondering: daarvoor blijft de winkel verantwoordelijk, en wij gebruiken ze alleen namens de winkel om het gemelde probleem op te lossen.",
+      "items": [
+        "Rechtsgrond: we controleren je abonnement en beantwoorden je supportrapporten om onze overeenkomst met je uit te voeren (art. 6, lid 1, onder b, AVG). Al het andere berust op onze gerechtvaardigde belangen (art. 6, lid 1, onder f, AVG): de website leveren en beveiligen, bezoeken tellen, crashes opsporen, begrijpen hoe de app wordt gebruikt, ontdekken welke van onze advertenties abonnees opleveren en andere berichten beantwoorden. In het VK gelden dezelfde bepalingen van de UK GDPR en in Zwitserland de Federale wet op de gegevensbescherming.",
+        "Doorgifte: je stuurt je gegevens rechtstreeks naar ons in Taiwan, waarvoor de EU, het VK en Zwitserland geen adequaatheidsbesluit hebben genomen; we lezen berichten en supportrapporten daar. Onze dienstverleners Cloudflare (de website, onze server en de opslag ervan), Google (Firebase, Gmail) en Slack (een kort bericht wanneer een supportrapport binnenkomt) verwerken gegevens in de Verenigde Staten en in andere landen waar ze actief zijn. Ze zijn gecertificeerd onder het EU-VS-gegevensprivacykader (EU–U.S. Data Privacy Framework), de VK-uitbreiding daarvan en het Zwitsers-Amerikaanse gegevensprivacykader (Swiss–U.S. Data Privacy Framework).",
+        "Je rechten: je kunt vragen om inzage in je persoonsgegevens, om correctie of verwijdering ervan, om beperking van de verwerking of om een kopie in een overdraagbaar formaat. Schrijf ons; we antwoorden binnen de wettelijke termijn en laten het je weten als we meer tijd nodig hebben.",
+        "Recht van bezwaar: je kunt op elk moment bezwaar maken tegen verwerking die berust op onze gerechtvaardigde belangen. Schrijf ons en we stoppen, tenzij we dwingende redenen hebben om door te gaan.",
+        "Geen enkele wet verplicht je ons gegevens te geven, maar zonder gegevens kunnen we geen abonnement controleren en geen verzoek beantwoorden.",
+        "Klachten: je kunt een klacht indienen bij ons of bij een toezichthoudende autoriteit voor gegevensbescherming: in de EER bij de autoriteit van de plaats waar je woont, werkt of waar volgens jou de inbreuk plaatsvond; in het VK bij de Information Commissioner’s Office (ICO); in Zwitserland bij de Federale Gegevensbeschermings- en Transparantiefunctionaris (FDPIC)."
+      ]
     },
     "changes": {
       "title": "Wijzigingen in dit beleid",

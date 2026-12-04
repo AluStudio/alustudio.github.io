@@ -417,7 +417,7 @@
   "privacy": {
     "title": "Politika e privatësisë",
     "meta_description": "Si i trajton DingPOS, aplikacioni POS për iPad që punon pa internet, të dhënat e tua: regjistrat e biznesit mbeten në pajisjen tënde, ndërsa kopjet rezervë opsionale shkojnë vetëm në llogarinë tënde cloud.",
-    "effective_date": "Data e hyrjes në fuqi: 4 nëntor 2026",
+    "effective_date": "Data e hyrjes në fuqi: 4 dhjetor 2026",
     "intro": "ALU Studio („ne“) ka zhvilluar DingPOS („aplikacioni“). DingPOS është një arkë shitjeje e ndërtuar me privatësinë në qendër — të dhënat e biznesit tënd janë të tuat. Kjo Politikë e privatësisë shpjegon si i trajtojmë informacionet e tua kur përdor aplikacionin.",
     "local_storage": {
       "title": "Si ruhen të dhënat e tua",
@@ -474,6 +474,31 @@
     "children": {
       "title": "Privatësia e fëmijëve",
       "desc": "DingPOS është një mjet komercial arke shitjeje. Nuk është projektuar për fëmijë dhe nuk mbledh të dhëna personale të fëmijëve."
+    },
+    "retention": {
+      "title": "Sa kohë i ruajmë të dhënat",
+      "desc": "Kopja e bazës së të dhënave, fotot dhe videoja në një raport mbështetjeje fshihen pas 30 ditësh; teksti i raportit ruhet derisa të kërkosh ta fshijmë. Ngjarjet e aplikacionit në serverin tonë ruhen për 180 ditë dhe pas kësaj vetëm si totale ditore; të dhënat e blerjeve ruhen për sa kohë na duhen për faturim dhe kontabilitet. Regjistrimi i instalimit dhe identifikuesit e atribuimit të reklamave ruhen derisa të kërkosh t'i fshijmë. Raportet e dështimeve (crash) fshihen pas 90 ditësh. Firebase Analytics i fshin ngjarjet pas 14 muajsh, ndërsa të dhënat e lidhura me identifikuesin e instalimit i fshin 14 muaj pas aktivitetit të fundit."
+    },
+    "website": {
+      "title": "Ky sajt",
+      "desc": "Kjo politikë mbulon edhe alu-studio.com, sajtin ku ndodhet kjo faqe. Sajti nuk vendos asnjë cookie dhe nuk shfaq reklama. Disa faqe i ruajnë zgjedhjet e tua të shfaqjes, si gjuha, tema ose monedha, në ruajtjen lokale (local storage) të shfletuesit; ato mbeten në pajisjen tënde dhe nuk dërgohen te ne.",
+      "items": [
+        "Hosting: Cloudflare hoston sajtin. Për të shfaqur çdo faqe dhe për ta mbrojtur sajtin nga sulmet, përpunon adresën tënde IP dhe detajet teknike që shfletuesi yt dërgon bashkë me kërkesën.",
+        "Statistikat: jashtë BE-së, Cloudflare Web Analytics numëron shfaqjet e faqeve dhe mat sa shpejt ngarkohen. Nuk përdor cookie, nuk ruan asgjë në pajisjen tënde dhe nuk të njeh nga një vizitë te tjetra. Cloudflare i ruan matjet individuale për shtatë ditë dhe pas kësaj vetëm totalet; ne shohim totale si shfaqjet e faqeve, sajtet referuese, shtetet, shfletuesit dhe kohët e ngarkimit për gjashtë muajt e fundit. Vizitat nga BE-ja nuk maten.",
+        "Email-i: kur na shkruan, marrim adresën tënde të email-it dhe mesazhin tënd dhe i përdorim vetëm për të të përgjigjur. E ruajmë bisedën vetëm për sa kohë na duhet për të trajtuar kërkesën tënde. Email-i ynë funksionon në Gmail të Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Për përdoruesit në BE, ZEE, Mbretërinë e Bashkuar dhe Zvicër",
+      "desc": "Shih Shiang Jih, që vepron si ALU Studio në Tajvan, është kontrolluesi i përpunimit që përshkruan kjo politikë. Kontakti: alustudio14@gmail.com. Përjashtim bëjnë të dhënat e klientëve brenda një raporti mbështetjeje: për to përgjegjës mbetet dyqani, dhe ne i përdorim vetëm në emër të dyqanit për të zgjidhur problemin e raportuar.",
+      "items": [
+        "Baza ligjore: e verifikojmë abonimin tënd dhe u përgjigjemi raporteve të tua të mbështetjes për të përmbushur kontratën tonë me ty (neni 6(1)(b) i GDPR). Çdo gjë tjetër mbështetet te interesat tona legjitime (neni 6(1)(f) i GDPR): shërbimi dhe siguria e sajtit, numërimi i vizitave, gjetja e dështimeve, të kuptuarit se si përdoret aplikacioni, mësimi se cilat nga reklamat tona sjellin abonentë dhe përgjigjja ndaj mesazheve të tjera. Në Mbretërinë e Bashkuar zbatohen të njëjtat dispozita të UK GDPR, ndërsa në Zvicër Ligji Federal për Mbrojtjen e të Dhënave.",
+        "Transferimet: të dhënat e tua na i dërgon drejtpërdrejt ne në Tajvan, i cili nuk ka vendim përshtatshmërie nga BE-ja, Mbretëria e Bashkuar apo Zvicra; mesazhet dhe raportet e mbështetjes i lexojmë atje. Ofruesit tanë Cloudflare (sajti, serveri ynë dhe ruajtja e tij), Google (Firebase, Gmail) dhe Slack (një njoftim i shkurtër kur mbërrin një raport mbështetjeje) i përpunojnë të dhënat në Shtetet e Bashkuara dhe në vende të tjera ku operojnë. Ata janë të certifikuar sipas Kuadrit të Privatësisë së të Dhënave BE–SHBA, Shtesës së tij për Mbretërinë e Bashkuar dhe Kuadrit të Privatësisë së të Dhënave Zvicër–SHBA.",
+        "Të drejtat e tua: mund të kërkosh qasje në të dhënat e tua personale, korrigjimin ose fshirjen e tyre, kufizimin e përpunimit, ose një kopje në format të transferueshëm. Na shkruaj; do të përgjigjemi brenda afatit që lejon ligji dhe të njoftojmë nëse na duhet më shumë kohë.",
+        "E drejta e kundërshtimit: mund të kundërshtosh në çdo kohë përpunimin që mbështetet te interesat tona legjitime. Na shkruaj dhe do ta ndalojmë, përveç nëse kemi arsye bindëse për ta vazhduar.",
+        "Asnjë ligj nuk të detyron të na japësh të dhëna, por pa to nuk mund ta verifikojmë një abonim dhe nuk mund t'i përgjigjemi një kërkese.",
+        "Ankesat: mund të ankohesh te ne, ose te një autoritet i mbrojtjes së të dhënave: në ZEE, te ai i vendit ku jeton, punon ose mendon se ka ndodhur shkelja; në Mbretërinë e Bashkuar, te Zyra e Komisionerit për Informacionin (ICO); në Zvicër, te Komisioneri Federal për Mbrojtjen e të Dhënave dhe Informacionin (FDPIC)."
+      ]
     },
     "changes": {
       "title": "Ndryshimet në këtë politikë",

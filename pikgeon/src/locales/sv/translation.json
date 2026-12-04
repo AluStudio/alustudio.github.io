@@ -85,8 +85,8 @@
   },
   "privacy_policy": {
     "title": "Integritetspolicy",
-    "effective_date": "Ikraftträdandedatum: 11 mars 2026",
-    "intro": "Denna integritetspolicy gäller för Pikgeon-appen (\"Applikationen\") för mobila enheter, skapad av Alu Studio (\"Tjänsteleverantören\") som en gratis tjänst. Tjänsten är avsedd att användas \"I BEFINTLIGT SKICK\". Genom att använda Applikationen samtycker du till insamling och användning av information enligt beskrivningen i denna policy.",
+    "effective_date": "Ikraftträdandedatum: 4 december 2026",
+    "intro": "Denna integritetspolicy gäller för Pikgeon-appen (\"Applikationen\") för mobila enheter, skapad av Alu Studio (\"Tjänsteleverantören\") som en gratis tjänst. Tjänsten är avsedd att användas \"I BEFINTLIGT SKICK\".",
     "info_collection": {
       "title": "Insamling och användning av information",
       "desc": "Applikationen kan automatiskt samla in viss information när du laddar ner och använder den. Denna information kan inkludera:",
@@ -109,7 +109,7 @@
         "Interaktionsdata (annonsvisningar, klick) för prestandamätning"
       ],
       "personalized": "På iOS respekterar Applikationen ramverket App Tracking Transparency (ATT). Om du avböjer spårningstillstånd visas endast icke-personanpassade annonser. Du kan också justera inställningarna för annonsanpassning på din enhet när som helst.",
-      "consent_management": "Annonsintegritet i appen: öppna Pikgeon och gå till ”Inställningar → Om → Annonsintegritet” för att granska eller återkalla ditt samtycke när som helst."
+      "consent_management": "Annonsintegritet i appen: för att granska eller återkalla ditt samtycke när som helst, öppna Pikgeon och gå till ”Inställningar → About → Annonsintegritet” på iOS eller ”Inställningar → Integritet → Integritetsinställningar” på Android."
     },
     "third_party": {
       "title": "Tredjepartstjänster",
@@ -121,7 +121,7 @@
     },
     "data_retention": {
       "title": "Datalagring",
-      "desc": "All vykortsigenkänningsdata och appinställningar lagras lokalt på din enhet och överförs aldrig till våra servrar. Data som samlas in av tredjepartstjänster (AdMob, Firebase) lagras i enlighet med respektive tjänsts datalagringspolicy. Om du vill radera dina lokala data kan du avinstallera Applikationen eller rensa dess data via enhetens inställningar."
+      "desc": "All vykortsigenkänningsdata och appinställningar lagras lokalt på din enhet och överförs aldrig till våra servrar. Kraschrapporter i Firebase Crashlytics raderas efter 90 dagar. Firebase Analytics raderar händelser efter 2 månader och data som är kopplade till installationsidentifieraren 14 månader efter dess senaste aktivitet. Google lagrar AdMob-data enligt sina egna regler för datalagring (https://policies.google.com/technologies/retention). Feedback som du skickar i appen, med tillhörande skärmbilder och eventuell e-postadress som du lägger till, sparas tills du ber oss radera den. Om du vill radera dina lokala data kan du avinstallera Applikationen eller rensa dess data via enhetens inställningar."
     },
     "children": {
       "title": "Barns integritet",
@@ -130,14 +130,6 @@
     "rights": {
       "title": "Dina rättigheter och val",
       "desc": "Beroende på din plats kan du ha vissa rättigheter avseende dina personuppgifter:",
-      "gdpr_title": "För EU/EES-användare (GDPR)",
-      "gdpr_items": [
-        "Rätt att få tillgång till dina personuppgifter",
-        "Rätt att rätta felaktiga personuppgifter",
-        "Rätt till radering (\"rätten att bli bortglömd\")",
-        "Rätt att begränsa eller invända mot databehandling",
-        "Rätt till dataportabilitet"
-      ],
       "ccpa_title": "För användare i Kalifornien (CCPA)",
       "ccpa_desc": "Du har rätt att veta vilken personlig information som samlas in, begära radering av din personliga information och välja bort försäljning av din personliga information. Vi säljer inte din personliga information.",
       "opt_out_title": "Alternativ för att välja bort",
@@ -152,9 +144,30 @@
       "title": "Säkerhet",
       "desc": "Vi värdesätter säkerheten för din information och vidtar kommersiellt rimliga åtgärder för att skydda den. Ingen metod för elektronisk överföring eller lagring är dock 100% säker. Även om vi strävar efter att skydda din personliga information kan vi inte garantera absolut säkerhet."
     },
+    "website": {
+      "title": "Denna webbplats",
+      "desc": "Denna policy gäller även alu-studio.com, webbplatsen där den här sidan finns. Webbplatsen använder inga cookies och visar inga annonser. Vissa sidor sparar dina visningsval, till exempel språk, tema eller valuta, i webbläsarens lokala lagring. Valen stannar kvar på din enhet och skickas inte till oss.",
+      "items": [
+        "Hosting: Cloudflare levererar webbplatsen. För att leverera varje sida och skydda webbplatsen mot attacker behandlar Cloudflare din IP-adress och de tekniska uppgifter som din webbläsare skickar med begäran.",
+        "Statistik: utanför EU räknar Cloudflare Web Analytics sidvisningar och mäter hur snabbt sidor laddas. Tjänsten använder inga cookies, lagrar ingenting på din enhet och känner inte igen dig från ett besök till nästa. Cloudflare sparar de enskilda mätningarna i sju dagar och därefter endast summor. Vi ser summor som sidvisningar, hänvisande webbplatser, länder, webbläsare och laddningstider för de senaste sex månaderna. Besök från EU mäts inte.",
+        "E-post: när du skriver till oss får vi din e-postadress och ditt meddelande och använder dem endast för att svara dig. Vi sparar konversationen bara så länge vi behöver den för att hantera din förfrågan. Vår e-post drivs av Googles Gmail."
+      ]
+    },
+    "gdpr": {
+      "title": "För användare i EU, EES, Storbritannien och Schweiz",
+      "desc": "Shih Shiang Jih, som driver verksamhet under namnet Alu Studio i Taiwan, är personuppgiftsansvarig för den behandling som denna policy beskriver. Kontakt: alustudio14@gmail.com.",
+      "items": [
+        "Rättslig grund: vi stöder oss på berättigade intressen (artikel 6.1 f dataskyddsförordningen, GDPR): att leverera och säkra webbplatsen, räkna besök, hitta krascher, förstå hur appen används, visa de annonser som gör att appen kan vara gratis, samt svara på dina meddelanden och din feedback i appen. Personanpassade annonser visas endast med ditt samtycke (artikel 6.1 a GDPR). Du kan när som helst återkalla det i appen (iOS: Inställningar → About → Annonsintegritet; Android: Inställningar → Integritet → Integritetsinställningar), vilket inte påverkar annonser som visats tidigare. I Storbritannien gäller samma bestämmelser i UK GDPR, och i Schweiz den schweiziska federala dataskyddslagen.",
+        "Överföringar: du skickar dina data direkt till oss i Taiwan, som inte har något beslut om adekvat skyddsnivå från EU, Storbritannien eller Schweiz. Vi läser meddelanden och feedback där. Våra leverantörer Cloudflare (webbplatsen samt din feedback i appen med tillhörande skärmbilder), Google (Firebase, AdMob, Gmail) och GitHub (där vi sparar din feedback i appen som ärenden i ett privat arkiv) behandlar data i USA och i andra länder där de är verksamma. De är certifierade enligt EU–U.S. Data Privacy Framework, dess UK Extension och Swiss–U.S. Data Privacy Framework.",
+        "Dina rättigheter: du kan begära tillgång till dina personuppgifter, rättelse eller radering av dem, begränsning av behandlingen eller en kopia i ett portabelt format. Skriv till oss. Vi svarar inom den tid som lagen tillåter och meddelar dig om vi behöver längre tid.",
+        "Rätt att invända: du kan när som helst invända mot behandling som grundas på våra berättigade intressen. Skriv till oss så upphör vi med behandlingen, om vi inte har tvingande skäl att fortsätta.",
+        "Ingen lag eller något avtal kräver att du lämnar uppgifter till oss, men vi kan inte besvara en förfrågan utan dem.",
+        "Klagomål: du kan klaga hos oss eller hos en dataskyddsmyndighet: inom EES hos den myndighet i det land där du bor, arbetar eller anser att överträdelsen skedde; i Storbritannien hos Information Commissioner's Office (ICO); i Schweiz hos Federal Data Protection and Information Commissioner (FDPIC)."
+      ]
+    },
     "changes": {
       "title": "Ändringar i denna integritetspolicy",
-      "desc": "Vi kan uppdatera denna integritetspolicy från tid till annan. Ändringar kommer att publiceras på denna sida med ett uppdaterat ikraftträdandedatum. Vi uppmuntrar dig att regelbundet granska denna sida. Fortsatt användning av Applikationen efter ändringar innebär godkännande av den uppdaterade policyn."
+      "desc": "Vi kan uppdatera denna integritetspolicy från tid till annan. Ändringar kommer att publiceras på denna sida med ett uppdaterat ikraftträdandedatum. Vi uppmuntrar dig att regelbundet granska denna sida."
     },
     "contact": {
       "title": "Kontakta oss",

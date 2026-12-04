@@ -85,8 +85,8 @@
   },
   "privacy_policy": {
     "title": "Tietosuojakäytäntö",
-    "effective_date": "Voimaantulopäivä: 11. maaliskuuta 2026",
-    "intro": "Tämä tietosuojakäytäntö koskee Pikgeon-sovellusta (\"Sovellus\") mobiililaitteille, jonka Alu Studio (\"Palveluntarjoaja\") on luonut ilmaisena palveluna. Tämä palvelu on tarkoitettu käytettäväksi \"SELLAISENAAN\". Käyttämällä Sovellusta hyväksyt tietojen keräämisen ja käytön tässä käytännössä kuvatulla tavalla.",
+    "effective_date": "Voimaantulopäivä: 4. joulukuuta 2026",
+    "intro": "Tämä tietosuojakäytäntö koskee Pikgeon-sovellusta (\"Sovellus\") mobiililaitteille, jonka Alu Studio (\"Palveluntarjoaja\") on luonut ilmaisena palveluna. Tämä palvelu on tarkoitettu käytettäväksi \"SELLAISENAAN\".",
     "info_collection": {
       "title": "Tietojen kerääminen ja käyttö",
       "desc": "Sovellus saattaa kerätä tiettyjä tietoja automaattisesti, kun lataat ja käytät sitä. Nämä tiedot voivat sisältää:",
@@ -109,7 +109,7 @@
         "Vuorovaikutustiedot (mainosnäytöt, klikkaukset) suorituskyvyn mittaamiseen"
       ],
       "personalized": "iOS:ssa Sovellus noudattaa App Tracking Transparency (ATT) -kehystä. Jos kieltäydyt seurantaluvasta, näytetään vain ei-kohdennettuja mainoksia. Voit myös säätää mainosten personointiasetuksia laitteellasi milloin tahansa.",
-      "consent_management": "Mainosten yksityisyysasetukset sovelluksessa: avaa Pikgeon ja siirry kohtaan ”Asetukset → Tietoja → Mainosten yksityisyys” tarkistaaksesi tai peruuttaaksesi suostumuksesi milloin tahansa."
+      "consent_management": "Mainosten yksityisyysasetukset sovelluksessa: voit tarkistaa tai peruuttaa suostumuksesi milloin tahansa avaamalla Pikgeon-sovelluksen ja siirtymällä iOS:ssa kohtaan ”Asetukset → About → Mainosten yksityisyys” tai Androidissa kohtaan ”Asetukset → Tietosuoja → Tietosuoja-asetukset”."
     },
     "third_party": {
       "title": "Kolmansien osapuolten palvelut",
@@ -121,7 +121,7 @@
     },
     "data_retention": {
       "title": "Tietojen säilyttäminen",
-      "desc": "Kaikki postikorttien tunnistustiedot ja sovelluksen asetukset tallennetaan paikallisesti laitteellesi eikä niitä koskaan lähetetä palvelimillemme. Kolmansien osapuolten palvelujen (AdMob, Firebase) keräämät tiedot säilytetään niiden omien tietojen säilytyskäytäntöjen mukaisesti. Jos haluat poistaa paikalliset tietosi, voit poistaa Sovelluksen tai tyhjentää sen tiedot laitteesi asetuksista."
+      "desc": "Kaikki postikorttien tunnistustiedot ja sovelluksen asetukset tallennetaan paikallisesti laitteellesi eikä niitä koskaan lähetetä palvelimillemme. Firebase Crashlyticsin kaatumisraportit poistetaan 90 päivän kuluttua. Firebase Analytics poistaa tapahtumat 2 kuukauden kuluttua ja asennustunnisteeseen liitetyt tiedot 14 kuukauden kuluttua viimeisestä toiminnasta; Google säilyttää AdMob-tiedot omien säilytyssääntöjensä mukaisesti (https://policies.google.com/technologies/retention). Lähettämäsi palaute sovelluksessa kuvakaappauksineen ja mahdollisine lisäämäsi sähköpostiosoitteineen säilytetään, kunnes pyydät meitä poistamaan sen. Jos haluat poistaa paikalliset tietosi, voit poistaa Sovelluksen tai tyhjentää sen tiedot laitteesi asetuksista."
     },
     "children": {
       "title": "Lasten yksityisyys",
@@ -130,14 +130,6 @@
     "rights": {
       "title": "Sinun oikeutesi ja valintasi",
       "desc": "Sijaintisi mukaan sinulla voi olla tiettyjä oikeuksia henkilötietojesi suhteen:",
-      "gdpr_title": "EU/ETA-käyttäjille (GDPR)",
-      "gdpr_items": [
-        "Oikeus saada pääsy henkilötietoihisi",
-        "Oikeus oikaista virheellisiä henkilötietoja",
-        "Oikeus tietojen poistamiseen (\"oikeus tulla unohdetuksi\")",
-        "Oikeus rajoittaa tietojen käsittelyä tai vastustaa sitä",
-        "Oikeus tietojen siirrettävyyteen"
-      ],
       "ccpa_title": "Kalifornian käyttäjille (CCPA)",
       "ccpa_desc": "Sinulla on oikeus tietää, mitä henkilötietoja kerätään, pyytää henkilötietojesi poistamista sekä kieltäytyä henkilötietojesi myynnistä. Emme myy henkilötietojasi.",
       "opt_out_title": "Opt-out-vaihtoehdot",
@@ -152,9 +144,30 @@
       "title": "Turvallisuus",
       "desc": "Arvostamme tietojesi turvallisuutta ja käytämme kaupallisesti kohtuullisia toimenpiteitä niiden suojaamiseksi. Mikään sähköisen tiedonsiirron tai tallennuksen menetelmä ei kuitenkaan ole 100% turvallinen. Vaikka pyrimme suojaamaan henkilötietojasi, emme voi taata ehdotonta turvallisuutta."
     },
+    "website": {
+      "title": "Tämä verkkosivusto",
+      "desc": "Tämä käytäntö koskee myös alu-studio.com-sivustoa, jolla tämä sivu on. Sivusto ei aseta evästeitä eikä näytä mainoksia. Jotkin sivut tallentavat näyttövalintasi, kuten kielen, teeman tai valuutan, selaimesi paikalliseen tallennustilaan; ne pysyvät laitteellasi, eikä niitä lähetetä meille.",
+      "items": [
+        "Isännöinti: Cloudflare tarjoaa sivuston. Jokaisen sivun toimittamiseksi ja sivuston suojaamiseksi hyökkäyksiltä se käsittelee IP-osoitettasi sekä selaimesi pyynnön mukana lähettämiä teknisiä tietoja.",
+        "Tilastot: EU:n ulkopuolella Cloudflare Web Analytics laskee sivunäyttöjä ja mittaa sivujen latausnopeutta. Se ei käytä evästeitä, ei tallenna mitään laitteellesi eikä tunnista sinua kävijänä vierailusta toiseen. Cloudflare säilyttää yksittäiset mittaukset seitsemän päivää ja sen jälkeen vain kokonaismäärät; me näemme kokonaismäärät, kuten sivunäytöt, viittaavat sivustot, maat, selaimet ja latausajat viimeisten kuuden kuukauden ajalta. EU:sta tulevia vierailuja ei mitata.",
+        "Sähköposti: kun kirjoitat meille, saamme sähköpostiosoitteesi ja viestisi ja käytämme niitä vain vastaamiseen. Säilytämme keskustelun vain niin kauan kuin tarvitsemme sitä pyyntösi käsittelyyn. Sähköpostimme toimii Googlen Gmailissa."
+      ]
+    },
+    "gdpr": {
+      "title": "EU:n, ETA:n, Yhdistyneen kuningaskunnan ja Sveitsin käyttäjille",
+      "desc": "Shih Shiang Jih, joka toimii Taiwanissa nimellä Alu Studio, on tässä käytännössä kuvatun käsittelyn rekisterinpitäjä. Yhteystiedot: alustudio14@gmail.com.",
+      "items": [
+        "Oikeusperuste: perustamme käsittelyn oikeutettuihin etuihimme (yleisen tietosuoja-asetuksen (GDPR) 6 artiklan 1 kohdan f alakohta): sivuston toimittamiseen ja suojaamiseen, vierailujen laskemiseen, kaatumisten löytämiseen, sovelluksen käytön ymmärtämiseen, sovelluksen ilmaisena pitävien mainosten näyttämiseen sekä viesteihisi ja sovelluksessa antamaasi palautteeseen vastaamiseen. Personoituja mainoksia näytetään vain suostumuksellasi (yleisen tietosuoja-asetuksen (GDPR) 6 artiklan 1 kohdan a alakohta); voit peruuttaa sen milloin tahansa sovelluksessa (iOS: Asetukset → About → Mainosten yksityisyys; Android: Asetukset → Tietosuoja → Tietosuoja-asetukset), mikä ei vaikuta aiemmin näytettyihin mainoksiin. Yhdistyneessä kuningaskunnassa sovelletaan samoja UK GDPR:n säännöksiä ja Sveitsissä Sveitsin liittovaltion tietosuojalakia.",
+        "Siirrot: lähetät tietosi suoraan meille Taiwaniin, jolle ei ole EU:n, Yhdistyneen kuningaskunnan eikä Sveitsin tekemää tietosuojan riittävyyttä koskevaa päätöstä; luemme viestit ja palautteen siellä. Palveluntarjoajamme Cloudflare (sivusto sekä sovelluksessa antamasi palaute kuvakaappauksineen), Google (Firebase, AdMob, Gmail) ja GitHub (jossa säilytämme sovelluksessa antamasi palautteen issueina yksityisessä arkistossa) käsittelevät tietoja Yhdysvalloissa ja muissa maissa, joissa ne toimivat. Ne on sertifioitu EU–U.S. Data Privacy Framework -kehyksen, sen UK Extension -laajennuksen ja Swiss–U.S. Data Privacy Framework -kehyksen mukaisesti.",
+        "Oikeutesi: voit pyytää pääsyä henkilötietoihisi, niiden oikaisua tai poistamista, käsittelyn rajoittamista tai kopiota siirrettävässä muodossa. Kirjoita meille; vastaamme lain sallimassa ajassa ja kerromme, jos tarvitsemme enemmän aikaa.",
+        "Vastustamisoikeus: voit milloin tahansa vastustaa käsittelyä, joka perustuu oikeutettuihin etuihimme. Kirjoita meille, niin lopetamme käsittelyn, ellei meillä ole pakottavia perusteita jatkaa.",
+        "Mikään laki tai sopimus ei velvoita sinua antamaan meille tietoja, mutta emme voi vastata pyyntöön ilman niitä.",
+        "Valitukset: voit tehdä valituksen meille tai tietosuojaviranomaiselle: ETA:ssa sille viranomaiselle, jonka alueella asut, työskentelet tai jossa uskot rikkomuksen tapahtuneen; Yhdistyneessä kuningaskunnassa Information Commissioner's Office (ICO); Sveitsissä Federal Data Protection and Information Commissioner (FDPIC)."
+      ]
+    },
     "changes": {
       "title": "Muutokset tähän tietosuojakäytäntöön",
-      "desc": "Saatamme päivittää tätä tietosuojakäytäntöä ajoittain. Muutokset julkaistaan tällä sivulla päivitetyllä voimaantulopäivällä. Kannustamme sinua tarkistamaan tämän sivun säännöllisesti. Sovelluksen jatkuva käyttö muutosten jälkeen merkitsee päivitetyn käytännön hyväksymistä."
+      "desc": "Saatamme päivittää tätä tietosuojakäytäntöä ajoittain. Muutokset julkaistaan tällä sivulla päivitetyllä voimaantulopäivällä. Kannustamme sinua tarkistamaan tämän sivun säännöllisesti."
     },
     "contact": {
       "title": "Ota yhteyttä",

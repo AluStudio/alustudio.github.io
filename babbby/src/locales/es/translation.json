@@ -121,8 +121,8 @@
   "privacy_policy": {
     "title": "Política de privacidad",
     "meta_description": "Cómo trata Babbby tus datos: qué se recopila, cómo se guarda y qué puedes decidir tú.",
-    "effective_date": "Fecha de entrada en vigor: 10 de noviembre de 2026",
-    "intro": "Esta política de privacidad se aplica a la app Babbby («Aplicación») para iPhone y iPad, creada por Alu Studio («Proveedor del Servicio»). Este servicio se ofrece «TAL CUAL». Al usar la Aplicación, aceptas la recopilación y el uso de la información tal como se describe en esta política.",
+    "effective_date": "Fecha de entrada en vigor: 4 de diciembre de 2026",
+    "intro": "Esta política de privacidad se aplica a la app Babbby («Aplicación») para iPhone y iPad, creada por Alu Studio («Proveedor del Servicio»). Este servicio se ofrece «TAL CUAL».",
     "info_collection": {
       "title": "Recopilación y uso de la información",
       "desc": "Al descargar y usar la Aplicación, esta puede recopilar cierta información de forma automática mediante servicios de terceros integrados. Esta información puede incluir:",
@@ -162,7 +162,7 @@
     },
     "data_retention": {
       "title": "Conservación de los datos",
-      "desc": "Los datos de actividades, las fotos y los ajustes de la app se guardan localmente en tu dispositivo y nunca se transmiten a nuestros servidores. Los datos que recopilan los servicios de terceros (Firebase Analytics, Firebase Crashlytics) se conservan según sus respectivas políticas de conservación de datos. Al desinstalar la Aplicación, sus datos se eliminan de forma permanente de tu dispositivo. La fecha de inicio de la prueba permanece en el Llavero de iOS después de desinstalarla."
+      "desc": "Los datos de actividades, las fotos y los ajustes de la app se guardan localmente en tu dispositivo y nunca se transmiten a nuestros servidores. Los informes de fallos de Firebase Crashlytics se eliminan después de 90 días. Firebase Analytics elimina los eventos después de 2 meses y los datos vinculados al identificador de instalación, 14 meses después de su última actividad. Al desinstalar la Aplicación, sus datos se eliminan de forma permanente de tu dispositivo. La fecha de inicio de la prueba permanece en el Llavero de iOS después de desinstalarla."
     },
     "children": {
       "title": "Privacidad de los niños",
@@ -171,14 +171,6 @@
     "rights": {
       "title": "Tus derechos y opciones",
       "desc": "Según el lugar donde te encuentres, es posible que tengas ciertos derechos sobre tus datos personales:",
-      "gdpr_title": "Para usuarios de la UE/EEE: RGPD (GDPR)",
-      "gdpr_items": [
-        "Derecho de acceso a tus datos personales",
-        "Derecho a rectificar los datos personales inexactos",
-        "Derecho de supresión («derecho al olvido»)",
-        "Derecho a limitar el tratamiento de tus datos o a oponerte a él",
-        "Derecho a la portabilidad de los datos"
-      ],
       "ccpa_title": "Para usuarios de California (CCPA)",
       "ccpa_desc": "Tienes derecho a saber qué información personal se recopila, a solicitar la eliminación de tu información personal y a optar por que no se venda tu información personal. No vendemos tu información personal.",
       "opt_out_title": "Opciones para desactivar la recopilación de datos",
@@ -191,9 +183,30 @@
       "title": "Seguridad",
       "desc": "Valoramos la seguridad de tu información. Todos los datos del usuario se guardan localmente en tu dispositivo y están protegidos por las medidas de seguridad integradas de iOS. Sin embargo, ningún método de almacenamiento electrónico es 100 % seguro y no podemos garantizar una seguridad absoluta."
     },
+    "website": {
+      "title": "Este sitio web",
+      "desc": "Esta política también cubre alu-studio.com, el sitio web en el que se encuentra esta página. El sitio web no usa cookies ni muestra anuncios. Algunas páginas guardan tus preferencias de visualización, como el idioma, el tema o la moneda, en el almacenamiento local de tu navegador; permanecen en tu dispositivo y no se nos envían.",
+      "items": [
+        "Alojamiento: Cloudflare sirve el sitio web. Para entregar cada página y proteger el sitio contra ataques, procesa tu dirección IP y los datos técnicos que tu navegador envía con la solicitud.",
+        "Estadísticas: fuera de la UE, Cloudflare Web Analytics cuenta las visitas a las páginas y mide la velocidad con que cargan. No usa cookies, no guarda nada en tu dispositivo y no te reconoce de una visita a otra. Cloudflare conserva las mediciones individuales durante siete días y después solo los totales; nosotros vemos totales como las visitas a las páginas, los sitios de referencia, los países, los navegadores y los tiempos de carga de los últimos seis meses. Las visitas desde la UE no se miden.",
+        "Correo electrónico: cuando nos escribes, recibimos tu dirección de correo y tu mensaje, y los usamos solo para responderte. Conservamos la conversación únicamente el tiempo que necesitemos para atender tu solicitud. Nuestro correo funciona con Gmail de Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Para usuarios de la UE, el EEE, el Reino Unido y Suiza",
+      "desc": "Shih Shiang Jih, que opera como Alu Studio en Taiwán, es el responsable del tratamiento que describe esta política. Contacto: alustudio14@gmail.com.",
+      "items": [
+        "Base legal: nos basamos en nuestros intereses legítimos (art. 6, apartado 1, letra f, del Reglamento General de Protección de Datos, RGPD (GDPR)): ofrecer y proteger el sitio web, contabilizar las visitas, detectar fallos, entender cómo se usa la app y responder a tus mensajes. En el Reino Unido se aplican las mismas disposiciones del RGPD del Reino Unido, y en Suiza, la Ley Federal de Protección de Datos.",
+        "Transferencias: tú nos envías tus datos directamente a Taiwán, que no cuenta con una decisión de adecuación de la UE, el Reino Unido ni Suiza; allí leemos los mensajes. Nuestros proveedores Cloudflare (el sitio web) y Google (Firebase, Gmail) procesan datos en Estados Unidos y en otros países donde operan. Están certificados bajo el Marco de Privacidad de Datos UE-EE. UU., su Extensión para el Reino Unido y el Marco de Privacidad de Datos Suiza-EE. UU.",
+        "Tus derechos: puedes solicitar el acceso a tus datos personales, su rectificación o supresión, la limitación de su tratamiento o una copia en un formato portátil. Escríbenos; responderemos en el plazo que permita la ley y te avisaremos si necesitamos más tiempo.",
+        "Derecho de oposición: puedes oponerte en cualquier momento al tratamiento basado en nuestros intereses legítimos. Escríbenos y dejaremos de tratar tus datos, salvo que tengamos motivos imperiosos para continuar.",
+        "Ninguna ley ni contrato te obliga a darnos datos, pero sin ellos no podemos responder a una solicitud.",
+        "Reclamaciones: puedes presentar una reclamación ante nosotros o ante una autoridad de protección de datos: en el EEE, la del lugar donde vives, trabajas o crees que ocurrió la infracción; en el Reino Unido, la Oficina del Comisionado de Información (ICO); en Suiza, el Comisionado Federal de Protección de Datos e Información (FDPIC)."
+      ]
+    },
     "changes": {
       "title": "Cambios en esta política de privacidad",
-      "desc": "Podemos actualizar esta política de privacidad de vez en cuando. Los cambios se publicarán en esta página con una nueva fecha de entrada en vigor. Te recomendamos revisar esta página periódicamente. Si sigues usando la Aplicación después de los cambios, se entenderá que aceptas la política actualizada."
+      "desc": "Podemos actualizar esta política de privacidad de vez en cuando. Los cambios se publicarán en esta página con una nueva fecha de entrada en vigor. Te recomendamos revisar esta página periódicamente."
     },
     "contact": {
       "title": "Contáctanos",

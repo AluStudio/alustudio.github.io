@@ -417,7 +417,7 @@
   "privacy": {
     "title": "Tietosuojakäytäntö",
     "meta_description": "Näin DingPOS, verkkoyhteydestä riippumaton iPad-kassajärjestelmä, käsittelee tietojasi: liiketoimintatietosi pysyvät laitteellasi, ja valinnaiset varmuuskopiot tallentuvat vain omalle pilvitilillesi.",
-    "effective_date": "Voimassa alkaen: 4. marraskuuta 2026",
+    "effective_date": "Voimassa alkaen: 4. joulukuuta 2026",
     "intro": "ALU Studio (”me”) on kehittänyt DingPOS-sovelluksen (”sovellus”). DingPOS on kassajärjestelmä, jonka lähtökohta on tietosuoja – liiketoimintatietosi kuuluvat sinulle. Tässä tietosuojakäytännössä kerromme, miten käsittelemme tietojasi, kun käytät sovellusta.",
     "local_storage": {
       "title": "Miten tietosi tallennetaan",
@@ -474,6 +474,31 @@
     "children": {
       "title": "Lasten yksityisyys",
       "desc": "DingPOS on kaupalliseen käyttöön tarkoitettu kassajärjestelmä. Sitä ei ole suunniteltu lapsille, eikä se kerää lasten henkilötietoja."
+    },
+    "retention": {
+      "title": "Kuinka kauan säilytämme tietoja",
+      "desc": "Tukiraportin mukana lähetetty tietokantakopio, valokuvat ja video poistetaan 30 päivän kuluttua; raportin teksti säilytetään, kunnes pyydät meitä poistamaan sen. Palvelimellamme olevat sovellustapahtumat säilytetään 180 päivää ja sen jälkeen vain päiväkohtaisina yhteissummina; ostotiedot säilytetään niin kauan kuin tarvitsemme niitä laskutukseen ja kirjanpitoon. Asennustietue ja mainosten attribuutiotunnisteet säilytetään, kunnes pyydät meitä poistamaan ne. Kaatumisraportit poistetaan 90 päivän kuluttua. Firebase Analytics poistaa tapahtumat 14 kuukauden kuluttua ja asennustunnisteeseen liitetyt tiedot 14 kuukauden kuluttua viimeisestä toiminnasta."
+    },
+    "website": {
+      "title": "Tämä verkkosivusto",
+      "desc": "Tämä seloste koskee myös alu-studio.com-sivustoa, jolla tämä sivu on. Sivusto ei aseta evästeitä eikä näytä mainoksia. Joillakin sivuilla näyttövalintasi, kuten kieli, teema tai valuutta, tallennetaan selaimesi paikalliseen tallennustilaan; ne pysyvät laitteellasi, eikä niitä lähetetä meille.",
+      "items": [
+        "Palvelinympäristö: Cloudflare tarjoaa verkkosivuston. Sivujen toimittamiseksi ja sivuston suojaamiseksi hyökkäyksiltä se käsittelee IP-osoitettasi sekä selaimesi pyynnön mukana lähettämiä teknisiä tietoja.",
+        "Tilastot: EU:n ulkopuolella Cloudflare Web Analytics laskee sivunäyttöjä ja mittaa sivujen latausnopeutta. Se ei käytä evästeitä, ei tallenna mitään laitteellesi eikä tunnista sinua kävijänä käynnistä toiseen. Cloudflare säilyttää yksittäiset mittaukset seitsemän päivää ja sen jälkeen vain yhteissummat; näemme viimeisen kuuden kuukauden yhteissummat, kuten sivunäytöt, viittaavat sivustot, maat, selaimet ja latausajat. EU:sta tulevia käyntejä ei mitata.",
+        "Sähköposti: kun kirjoitat meille, saamme sähköpostiosoitteesi ja viestisi emmekä käytä niitä muuhun kuin vastaamiseen. Säilytämme keskustelun vain niin kauan kuin tarvitsemme sitä pyyntösi hoitamiseen. Sähköpostimme toimii Googlen Gmailissa."
+      ]
+    },
+    "gdpr": {
+      "title": "EU:n, ETA:n, Yhdistyneen kuningaskunnan ja Sveitsin käyttäjille",
+      "desc": "Shih Shiang Jih, joka toimii Taiwanissa nimellä ALU Studio, on tässä selosteessa kuvatun käsittelyn rekisterinpitäjä. Yhteystiedot: alustudio14@gmail.com. Poikkeuksen muodostavat tukiraportin sisältämät asiakastiedot: niistä vastaa edelleen kauppa, ja käytämme niitä vain kaupan lukuun ilmoitetun ongelman ratkaisemiseksi.",
+      "items": [
+        "Käsittelyn oikeusperuste: tarkistamme tilauksesi ja vastaamme tukiraportteihisi täyttääksemme kanssasi tekemämme sopimuksen (GDPR 6 artiklan 1 kohdan b alakohta). Kaikki muu perustuu oikeutettuihin etuihimme (GDPR 6 artiklan 1 kohdan f alakohta): verkkosivuston toimittaminen ja suojaaminen, käyntien laskeminen, kaatumisten löytäminen, sovelluksen käytön ymmärtäminen, sen selvittäminen, mitkä mainoksemme tuovat tilaajia, sekä muihin viesteihin vastaaminen. Yhdistyneessä kuningaskunnassa sovelletaan samoja UK GDPR:n säännöksiä ja Sveitsissä Sveitsin tietosuojalakia.",
+        "Siirrot: lähetät tietosi suoraan meille Taiwaniin, jolle EU, Yhdistynyt kuningaskunta tai Sveitsi ei ole antanut riittävyyspäätöstä; luemme viestit ja tukiraportit siellä. Palveluntarjoajamme Cloudflare (verkkosivusto, palvelimemme ja sen tallennustila), Google (Firebase, Gmail) ja Slack (lyhyt ilmoitus, kun tukiraportti saapuu) käsittelevät tietoja Yhdysvalloissa ja muissa maissa, joissa ne toimivat. Ne ovat sertifioituja EU:n ja Yhdysvaltojen välisessä tietosuojakehyksessä (EU–U.S. Data Privacy Framework), sen Yhdistyneen kuningaskunnan laajennuksessa ja Sveitsin ja Yhdysvaltojen välisessä tietosuojakehyksessä (Swiss–U.S. Data Privacy Framework).",
+        "Oikeutesi: voit pyytää pääsyä henkilötietoihisi, niiden oikaisemista tai poistamista, käsittelyn rajoittamista tai kopiota siirrettävässä muodossa. Kirjoita meille; vastaamme lain sallimassa ajassa ja kerromme, jos tarvitsemme enemmän aikaa.",
+        "Vastustamisoikeus: voit milloin tahansa vastustaa käsittelyä, joka perustuu oikeutettuihin etuihimme. Kirjoita meille, niin lopetamme käsittelyn, ellei meillä ole sen jatkamiseen pakottavia syitä.",
+        "Mikään laki ei velvoita sinua antamaan meille tietoja, mutta ilman niitä emme voi tarkistaa tilausta emmekä vastata pyyntöön.",
+        "Valitukset: voit tehdä valituksen meille tai tietosuojaviranomaiselle: ETA-alueella sille, jonka alueella asut, työskentelet tai jonka alueella katsot rikkomuksen tapahtuneen; Yhdistyneessä kuningaskunnassa Information Commissioner's Officelle (ICO); Sveitsissä liittovaltion tietosuoja- ja tiedonsaantivaltuutetulle (FDPIC)."
+      ]
     },
     "changes": {
       "title": "Tämän käytännön muutokset",

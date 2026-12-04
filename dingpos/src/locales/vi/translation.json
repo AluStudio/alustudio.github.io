@@ -417,7 +417,7 @@
   "privacy": {
     "title": "Chính sách quyền riêng tư",
     "meta_description": "Cách DingPOS, ứng dụng bán hàng (POS) trên iPad hoạt động ngoại tuyến, xử lý dữ liệu của bạn: dữ liệu kinh doanh nằm trên thiết bị của bạn, và bản sao lưu tùy chọn chỉ được gửi đến tài khoản đám mây của chính bạn.",
-    "effective_date": "Ngày có hiệu lực: 4 tháng 11 năm 2026",
+    "effective_date": "Ngày có hiệu lực: 4 tháng 12 năm 2026",
     "intro": "ALU Studio (\"chúng tôi\") đã phát triển DingPOS (\"ứng dụng\"). DingPOS là ứng dụng bán hàng được xây dựng với quyền riêng tư làm cốt lõi — dữ liệu kinh doanh thuộc về bạn. Chính sách quyền riêng tư này giải thích cách chúng tôi xử lý thông tin của bạn khi bạn sử dụng ứng dụng.",
     "local_storage": {
       "title": "Dữ liệu của bạn được lưu trữ như thế nào",
@@ -474,6 +474,31 @@
     "children": {
       "title": "Quyền riêng tư của trẻ em",
       "desc": "DingPOS là công cụ bán hàng dùng cho mục đích thương mại. Ứng dụng không được thiết kế cho trẻ em và không thu thập thông tin cá nhân của trẻ em."
+    },
+    "retention": {
+      "title": "Thời gian chúng tôi lưu giữ dữ liệu",
+      "desc": "Bản sao cơ sở dữ liệu, ảnh và video trong báo cáo hỗ trợ sẽ bị xóa sau 30 ngày; nội dung văn bản của báo cáo được giữ cho đến khi bạn yêu cầu chúng tôi xóa. Các sự kiện ứng dụng trên máy chủ của chúng tôi được giữ trong 180 ngày, sau đó chỉ còn lại dưới dạng tổng số theo ngày; hồ sơ mua hàng được giữ chừng nào chúng tôi còn cần cho việc thanh toán và kế toán. Bản ghi cài đặt và các mã định danh ghi nhận nguồn quảng cáo được giữ cho đến khi bạn yêu cầu chúng tôi xóa. Báo cáo sự cố bị xóa sau 90 ngày. Firebase Analytics xóa sự kiện sau 14 tháng và xóa dữ liệu gắn với mã định danh cài đặt sau 14 tháng kể từ lần hoạt động cuối cùng."
+    },
+    "website": {
+      "title": "Trang web này",
+      "desc": "Chính sách này cũng áp dụng cho alu-studio.com, trang web chứa trang bạn đang xem. Trang web không đặt cookie và không hiển thị quảng cáo. Một số trang lưu các lựa chọn hiển thị của bạn, như ngôn ngữ, giao diện hoặc đơn vị tiền tệ, trong bộ nhớ cục bộ của trình duyệt; những lựa chọn này chỉ nằm trên thiết bị của bạn và không được gửi cho chúng tôi.",
+      "items": [
+        "Lưu trữ: Cloudflare phục vụ trang web. Để chuyển từng trang đến bạn và bảo vệ trang web khỏi các cuộc tấn công, Cloudflare xử lý địa chỉ IP của bạn và các thông tin kỹ thuật mà trình duyệt gửi kèm yêu cầu.",
+        "Thống kê: ngoài Liên minh châu Âu (EU), Cloudflare Web Analytics đếm lượt xem trang và đo tốc độ tải trang. Dịch vụ này không dùng cookie, không lưu gì trên thiết bị của bạn và không nhận ra bạn từ lần truy cập này sang lần khác. Cloudflare giữ các số đo riêng lẻ trong bảy ngày, sau đó chỉ giữ số tổng; chúng tôi xem các số tổng như lượt xem trang, các trang web giới thiệu, quốc gia, trình duyệt và thời gian tải trong sáu tháng gần nhất. Các lượt truy cập từ EU không được đo.",
+        "Email: khi bạn viết thư cho chúng tôi, chúng tôi nhận được địa chỉ email và nội dung tin nhắn của bạn và chỉ dùng để trả lời bạn. Chúng tôi chỉ giữ cuộc trao đổi trong thời gian cần thiết để xử lý yêu cầu của bạn. Email của chúng tôi chạy trên Gmail của Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Dành cho người dùng tại EU, EEA, Vương quốc Anh và Thụy Sĩ",
+      "desc": "Shih Shiang Jih, kinh doanh dưới tên ALU Studio tại Đài Loan, là bên kiểm soát dữ liệu đối với việc xử lý được mô tả trong chính sách này. Liên hệ: alustudio14@gmail.com. Hồ sơ khách hàng nằm trong báo cáo hỗ trợ là trường hợp ngoại lệ: cửa hàng vẫn chịu trách nhiệm về những hồ sơ đó, và chúng tôi chỉ dùng chúng thay mặt cửa hàng để giải quyết sự cố được báo cáo.",
+      "items": [
+        "Cơ sở pháp lý: chúng tôi xác minh gói đăng ký của bạn và trả lời các báo cáo hỗ trợ của bạn để thực hiện hợp đồng với bạn (Điều 6(1)(b) GDPR). Mọi việc còn lại dựa trên lợi ích chính đáng của chúng tôi (Điều 6(1)(f) GDPR): vận hành và bảo mật trang web, đếm lượt truy cập, phát hiện sự cố, tìm hiểu cách ứng dụng được sử dụng, biết quảng cáo nào của chúng tôi mang lại người đăng ký, và trả lời các tin nhắn khác. Tại Vương quốc Anh, các quy định tương ứng của UK GDPR được áp dụng, còn tại Thụy Sĩ là Đạo luật Liên bang về Bảo vệ Dữ liệu.",
+        "Chuyển dữ liệu: bạn gửi dữ liệu trực tiếp cho chúng tôi tại Đài Loan, nơi chưa có quyết định về mức độ bảo vệ tương xứng (adequacy decision) từ EU, Vương quốc Anh hay Thụy Sĩ; chúng tôi đọc tin nhắn và báo cáo hỗ trợ tại đó. Các nhà cung cấp của chúng tôi gồm Cloudflare (trang web, máy chủ và bộ lưu trữ của chúng tôi), Google (Firebase, Gmail) và Slack (một thông báo ngắn khi có báo cáo hỗ trợ gửi đến) xử lý dữ liệu tại Hoa Kỳ và các quốc gia khác nơi họ hoạt động. Họ được chứng nhận theo Khung Bảo mật Dữ liệu EU–Hoa Kỳ, Phần mở rộng dành cho Vương quốc Anh và Khung Bảo mật Dữ liệu Thụy Sĩ–Hoa Kỳ.",
+        "Quyền của bạn: bạn có thể yêu cầu truy cập dữ liệu cá nhân của mình, chỉnh sửa hoặc xóa dữ liệu, hạn chế việc xử lý, hoặc nhận một bản sao ở định dạng có thể chuyển sang dịch vụ khác. Hãy viết thư cho chúng tôi; chúng tôi sẽ trả lời trong thời hạn pháp luật cho phép và báo cho bạn nếu cần thêm thời gian.",
+        "Quyền phản đối: bạn có thể phản đối bất cứ lúc nào việc xử lý dựa trên lợi ích chính đáng của chúng tôi. Hãy viết thư cho chúng tôi và chúng tôi sẽ dừng lại, trừ khi có lý do xác đáng để tiếp tục.",
+        "Không có luật nào buộc bạn phải cung cấp dữ liệu cho chúng tôi, nhưng nếu thiếu dữ liệu, chúng tôi không thể xác minh gói đăng ký hay trả lời yêu cầu của bạn.",
+        "Khiếu nại: bạn có thể khiếu nại với chúng tôi hoặc với cơ quan bảo vệ dữ liệu: tại EEA là cơ quan nơi bạn sinh sống, làm việc hoặc cho rằng vi phạm đã xảy ra; tại Vương quốc Anh là Văn phòng Ủy viên Thông tin (ICO); tại Thụy Sĩ là Ủy viên Liên bang về Bảo vệ Dữ liệu và Thông tin (FDPIC)."
+      ]
     },
     "changes": {
       "title": "Thay đổi đối với chính sách này",

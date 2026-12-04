@@ -417,7 +417,7 @@
   "privacy": {
     "title": "Privaatsuspoliitika",
     "meta_description": "Kuidas DingPOS, ilma internetita töötav iPadi kassarakendus, sinu andmeid käsitleb: ärikirjed jäävad sinu seadmesse ja valikuline varundus liigub ainult sinu enda pilvekontole.",
-    "effective_date": "Jõustumiskuupäev: 4. november 2026",
+    "effective_date": "Jõustumiskuupäev: 4. detsember 2026",
     "intro": "ALU Studio („meie“) töötas välja rakenduse DingPOS („rakendus“). DingPOS on kassasüsteem, mille keskmes on privaatsus – sinu äriandmed kuuluvad sinule. See privaatsuspoliitika selgitab, kuidas me sinu teavet rakenduse kasutamisel käsitleme.",
     "local_storage": {
       "title": "Kuidas sinu andmeid salvestatakse",
@@ -474,6 +474,31 @@
     "children": {
       "title": "Laste privaatsus",
       "desc": "DingPOS on ärilisel eesmärgil kasutatav kassatööriist. See ei ole mõeldud lastele ega kogu laste isikuandmeid."
+    },
+    "retention": {
+      "title": "Kui kaua me andmeid säilitame",
+      "desc": "Tugiaruande andmebaasi koopia, fotod ja video kustutatakse 30 päeva pärast; aruande tekst säilib seni, kuni palud selle kustutada. Rakenduse sündmusi säilitame oma serveris 180 päeva ja seejärel ainult päevakokkuvõtetena; ostukirjeid säilitame nii kaua, kui neid on vaja arveldamiseks ja raamatupidamiseks. Paigalduse kirjet ja reklaamiatributsiooni tunnuseid säilitame seni, kuni palud need kustutada. Kokkujooksmisaruanded kustutatakse 90 päeva pärast. Firebase Analytics kustutab sündmused 14 kuu pärast ning paigaldustunnusega seotud andmed 14 kuud pärast selle viimast tegevust."
+    },
+    "website": {
+      "title": "See veebisait",
+      "desc": "See poliitika hõlmab ka veebisaiti alu-studio.com, millel see leht asub. Veebisait ei kasuta küpsiseid ega näita reklaami. Mõni leht jätab sinu kuvavalikud, näiteks keele, kujunduse või valuuta, sinu brauseri kohalikku salvestusruumi; need jäävad sinu seadmesse ja neid ei saadeta meile.",
+      "items": [
+        "Majutus: veebisaiti teenindab Cloudflare. Iga lehe kohaletoimetamiseks ja saidi kaitsmiseks rünnakute eest töötleb ta sinu IP-aadressi ja tehnilisi andmeid, mida sinu brauser päringuga kaasa saadab.",
+        "Statistika: väljaspool ELi loeb Cloudflare Web Analytics lehevaatamisi ja mõõdab lehtede laadimiskiirust. See ei kasuta küpsiseid, ei salvesta sinu seadmesse midagi ega tunne sind ühelt külastuselt teisele ära. Cloudflare säilitab üksikmõõtmisi seitse päeva ja seejärel ainult kokkuvõtteid; meie näeme viimase kuue kuu kokkuvõtteid, näiteks lehevaatamised, suunavad saidid, riigid, brauserid ja laadimisajad. ELi külastusi ei mõõdeta.",
+        "E-post: kui sa meile kirjutad, saame sinu e-posti aadressi ja sõnumi ning kasutame neid ainult sulle vastamiseks. Säilitame kirjavahetust ainult nii kaua, kui seda on vaja sinu päringu lahendamiseks. Meie e-posti teenus töötab Google'i Gmaili platvormil."
+      ]
+    },
+    "gdpr": {
+      "title": "ELi, EMP, Ühendkuningriigi ja Šveitsi kasutajatele",
+      "desc": "Shih Shiang Jih, kes tegutseb Taiwanis nime all ALU Studio, on selles poliitikas kirjeldatud töötlemise vastutav töötleja. Kontakt: alustudio14@gmail.com. Erandiks on tugiaruandes sisalduvad kliendikirjed: nende eest vastutab edasi pood ning me kasutame neid ainult poe nimel, et lahendada teatatud probleem.",
+      "items": [
+        "Õiguslik alus: kontrollime sinu tellimust ja vastame sinu tugiaruannetele, et täita sinuga sõlmitud lepingut (isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt b). Kõik muu põhineb meie õigustatud huvidel (isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt f): veebisaidi kättesaadavaks tegemine ja turvalisuse tagamine, külastuste loendamine, kokkujooksmiste leidmine, rakenduse kasutamise mõistmine, selle väljaselgitamine, millised meie reklaamid toovad tellijaid, ning muudele sõnumitele vastamine. Ühendkuningriigis kohaldatakse samu sätteid Ühendkuningriigi isikuandmete kaitse üldmääruse alusel ja Šveitsis föderaalset andmekaitseseadust.",
+        "Edastamine: saadad oma andmed otse meile Taiwani, mille kohta puudub ELi, Ühendkuningriigi ja Šveitsi piisavusotsus; sõnumeid ja tugiaruandeid loeme seal. Meie teenusepakkujad Cloudflare (veebisait, meie server ja selle salvestusruum), Google (Firebase, Gmail) ja Slack (lühike teade tugiaruande saabumisest) töötlevad andmeid Ameerika Ühendriikides ja teistes riikides, kus nad tegutsevad. Nad on sertifitseeritud ELi ja USA andmekaitseraamistiku, selle Ühendkuningriigi laienduse ning Šveitsi ja USA andmekaitseraamistiku alusel.",
+        "Sinu õigused: võid paluda juurdepääsu oma isikuandmetele, nende parandamist või kustutamist, töötlemise piiramist või koopiat teisaldatavas vormingus. Kirjuta meile; vastame seaduses lubatud aja jooksul ja anname teada, kui vajame rohkem aega.",
+        "Õigus esitada vastuväiteid: võid igal ajal esitada vastuväite töötlemisele, mis põhineb meie õigustatud huvidel. Kirjuta meile ja me lõpetame töötlemise, välja arvatud juhul, kui meil on selle jätkamiseks kaalukad põhjused.",
+        "Ükski seadus ei kohusta sind meile andmeid andma, kuid ilma nendeta ei saa me tellimust kontrollida ega päringule vastata.",
+        "Kaebused: võid esitada kaebuse meile või andmekaitseasutusele: EMPs selle riigi asutusele, kus sa elad, töötad või kus sinu arvates rikkumine toimus; Ühendkuningriigis teabevoliniku büroole (Information Commissioner's Office, ICO); Šveitsis föderaalsele andmekaitse- ja teabevolinikule (FDPIC)."
+      ]
     },
     "changes": {
       "title": "Selle poliitika muudatused",

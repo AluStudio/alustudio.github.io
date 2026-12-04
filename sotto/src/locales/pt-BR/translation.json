@@ -118,7 +118,7 @@
   },
   "privacy": {
     "title": "Política de Privacidade",
-    "effective_date": "Data de vigência: 30 de abril de 2026",
+    "effective_date": "Data de vigência: 4 de dezembro de 2026",
     "intro": "A ALU Studio (\"nós\") desenvolveu o Sotto (o \"App\"). Esta Política de Privacidade explica como lidamos com suas informações. Acreditamos que a privacidade é um direito fundamental, e o Sotto foi projetado desde o início para proteger a sua.",
     "local_storage": {
       "title": "Como seus dados são armazenados",
@@ -134,7 +134,7 @@
       "title": "Informações que não coletamos",
       "desc": "O Sotto não coleta, transmite ou compartilha nenhum conteúdo pessoal:",
       "items": [
-        "Coleta de informações identificáveis",
+        "Solicitação do seu nome, e-mail ou de uma conta",
         "Rastreamento de localização",
         "Uso de SDKs de publicidade",
         "Compartilhamento do seu conteúdo pessoal (contatos, medidas, notas) com terceiros",
@@ -153,30 +153,51 @@
       "title": "Análises e relatórios de falhas",
       "desc": "O Sotto utiliza Firebase Analytics e Firebase Crashlytics, fornecidos pelo Google, para entender como o App é usado e identificar e corrigir falhas. Esses serviços coletam:",
       "items": [
-        "Dados de uso anônimos (ex.: recursos utilizados, duração da sessão)",
+        "Dados de uso (ex.: recursos utilizados, duração da sessão)",
         "Relatórios de falhas (ex.: rastreamento de pilha, modelo do dispositivo, versão do SO)",
         "Informações do dispositivo (ex.: tipo de dispositivo, sistema operacional, versão do app)",
-        "Um identificador de instância gerado aleatoriamente (não vinculado à sua identidade)"
+        "Um identificador de instalação gerado aleatoriamente, não vinculado ao seu nome nem aos seus dados de contato"
       ],
-      "note": "Esses dados são anônimos e não incluem nenhum conteúdo pessoal inserido no App (como contatos, medidas ou notas). Para mais informações, consulte a Política de Privacidade do Google: https://policies.google.com/privacy."
+      "note": "Esses dados não estão vinculados ao seu nome nem aos seus dados de contato e não incluem nenhum conteúdo pessoal inserido no App (como contatos, medidas ou notas). Para mais informações, consulte a Política de Privacidade do Google: https://policies.google.com/privacy."
     },
     "data_deletion": {
       "title": "Exclusão de dados",
       "intro": "Todos os dados pessoais no Sotto — perfis de contatos, medidas, notas, campos personalizados, configurações e tokens OAuth — são armazenados apenas no seu dispositivo. Nossos servidores nunca recebem esses dados.",
       "how_title": "Para excluir todos os seus dados",
       "how_desc": "Desinstale o Sotto ou use “Limpar dados do app” nas configurações do sistema do seu dispositivo. Esta ação é irreversível.",
-      "analytics_title": "Estatísticas anônimas coletadas pelo Firebase Analytics",
-      "analytics_desc": "O install ID é um identificador anônimo gerado aleatoriamente para cada instalação. Ele não está vinculado à sua conta do Google nem a nenhuma informação pessoal. Desinstalar o app invalida esse ID, e uma nova instalação gera um novo. Os eventos registrados anteriormente são excluídos automaticamente pelo Google após 14 meses.",
+      "analytics_title": "Estatísticas coletadas pelo Firebase Analytics",
+      "analytics_desc": "O install ID é gerado aleatoriamente para cada instalação e não está vinculado à sua conta do Google nem a nenhuma informação pessoal. Desinstalar o app invalida esse ID, e uma nova instalação gera um novo. Os eventos registrados anteriormente são excluídos automaticamente pelo Google após 2 meses, e os dados vinculados ao install ID, 14 meses após a última atividade. Os relatórios de falhas do Firebase Crashlytics são excluídos após 90 dias.",
       "backup_title": "Arquivos de backup na nuvem (se você ativou o backup)",
       "backup_desc": "Os arquivos de backup são armazenados na sua própria conta do Google Drive ou Dropbox. Para excluí-los, remova os arquivos diretamente nesse serviço."
     },
     "third_party": {
       "title": "Serviços de terceiros",
-      "desc": "O Sotto integra apenas Firebase Analytics e Firebase Crashlytics do Google para análises anônimas de uso e relatórios de falhas. Nenhum outro serviço de terceiros é utilizado. Todos os recursos principais do App funcionam sem conexão com a internet."
+      "desc": "O Sotto integra o Firebase Analytics e o Firebase Crashlytics, do Google, exclusivamente para análise de uso e relatórios de falhas. Nenhum outro serviço de terceiros é utilizado. Todos os recursos principais do App funcionam sem conexão com a internet."
     },
     "children": {
       "title": "Privacidade infantil",
-      "desc": "O Sotto não coleta informações pessoais de crianças. Os dados analíticos anônimos coletados pelo Firebase não identificam usuários individuais de nenhuma idade."
+      "desc": "O Sotto não coleta informações pessoais de crianças. Os dados de análise coletados pelo Firebase não são vinculados ao nome nem aos dados de contato de ninguém, seja qual for a idade."
+    },
+    "website": {
+      "title": "Este site",
+      "desc": "Esta política também abrange o alu-studio.com, o site em que esta página está. O site não define cookies e não exibe anúncios. Algumas páginas guardam suas escolhas de exibição, como idioma, tema ou moeda, no armazenamento local do seu navegador; elas ficam no seu dispositivo e não são enviadas para nós.",
+      "items": [
+        "Hospedagem: a Cloudflare serve o site. Para entregar cada página e proteger o site contra ataques, ela processa o seu endereço IP e os detalhes técnicos que o seu navegador envia junto com a solicitação.",
+        "Estatísticas: fora da UE, o Cloudflare Web Analytics conta as visualizações de página e mede a velocidade de carregamento. Ele não usa cookies, não armazena nada no seu dispositivo e não reconhece você de uma visita para outra. A Cloudflare mantém as medições individuais por sete dias e depois guarda apenas os totais; nós vemos totais como visualizações de página, sites de referência, países, navegadores e tempos de carregamento dos últimos seis meses. As visitas vindas da UE não são medidas.",
+        "E-mail: quando você nos escreve, recebemos o seu endereço de e-mail e a sua mensagem e os usamos somente para responder a você. Guardamos a conversa apenas pelo tempo necessário para tratar da sua solicitação. Nosso e-mail funciona no Gmail, do Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Para usuários na UE, no EEE, no Reino Unido e na Suíça",
+      "desc": "Shih Shiang Jih, que atua como ALU Studio em Taiwan, é o controlador do tratamento de dados descrito nesta política. Contato: alustudio14@gmail.com.",
+      "items": [
+        "Base legal: contamos com nossos legítimos interesses (art. 6(1)(f) do GDPR): entregar e proteger o site, contar visitas, encontrar falhas, entender como o app é usado e responder às suas mensagens. No Reino Unido aplicam-se as mesmas disposições do UK GDPR e, na Suíça, a Lei Federal de Proteção de Dados.",
+        "Transferências: você envia seus dados diretamente para nós, em Taiwan, que não tem decisão de adequação da UE, do Reino Unido nem da Suíça; é lá que lemos as mensagens. Nossos provedores Cloudflare (o site) e Google (Firebase, Gmail) processam dados nos Estados Unidos e em outros países onde operam. Eles são certificados no EU–U.S. Data Privacy Framework, em sua Extensão para o Reino Unido e no Swiss–U.S. Data Privacy Framework.",
+        "Seus direitos: você pode solicitar acesso aos seus dados pessoais, sua correção ou exclusão, a limitação do tratamento deles ou uma cópia em formato portátil. Escreva para nós; respondemos dentro do prazo que a lei permite e avisamos se precisarmos de mais tempo.",
+        "Direito de oposição: você pode se opor a qualquer momento ao tratamento baseado em nossos legítimos interesses. Escreva para nós e interromperemos o tratamento, a menos que tenhamos motivos legítimos imperiosos para continuar.",
+        "Nenhuma lei ou contrato exige que você nos forneça dados, mas não conseguimos responder a uma solicitação sem eles.",
+        "Reclamações: você pode reclamar para nós ou para uma autoridade de proteção de dados: no EEE, a do lugar onde você mora, trabalha ou acha que a infração ocorreu; no Reino Unido, o Information Commissioner's Office (ICO); na Suíça, o Comissário Federal de Proteção de Dados e Informação (FDPIC)."
+      ]
     },
     "changes": {
       "title": "Alterações",

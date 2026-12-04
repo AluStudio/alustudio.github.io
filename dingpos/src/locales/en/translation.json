@@ -416,7 +416,7 @@
   "privacy": {
     "title": "Privacy Policy",
     "meta_description": "How DingPOS, the offline-first iPad POS, handles your data: business records stay on your device, and optional backups go only to your own cloud account.",
-    "effective_date": "Effective date: November 4, 2026",
+    "effective_date": "Effective date: December 4, 2026",
     "intro": "ALU Studio (\"we\") developed DingPOS (\"the app\"). DingPOS is a point of sale built with privacy at its core — your business data belongs to you. This Privacy Policy explains how we handle your information when you use the app.",
     "local_storage": {
       "title": "How your data is stored",
@@ -473,6 +473,31 @@
     "children": {
       "title": "Children's privacy",
       "desc": "DingPOS is a commercial point-of-sale tool. It is not designed for children and does not collect children's personal information."
+    },
+    "retention": {
+      "title": "How long we keep data",
+      "desc": "The database copy, photos and video in a support report are deleted after 30 days; the text of the report is kept until you ask us to delete it. App events on our server are kept for 180 days and then only as daily totals; purchase records are kept as long as we need them for billing and accounting. The installation record and ad attribution identifiers are kept until you ask us to delete them. Crash reports are deleted after 90 days. Firebase Analytics deletes events after 14 months and the data linked to the installation identifier 14 months after its last activity."
+    },
+    "website": {
+      "title": "This website",
+      "desc": "This policy also covers alu-studio.com, the website this page is on. The website sets no cookies and shows no ads. Some pages keep your display choices, such as language, theme or currency, in your browser's local storage; they stay on your device and are not sent to us.",
+      "items": [
+        "Hosting: Cloudflare serves the website. To deliver each page and protect the site from attacks, it processes your IP address and the technical details your browser sends with the request.",
+        "Statistics: outside the EU, Cloudflare Web Analytics counts page views and measures how fast pages load. It uses no cookies, stores nothing on your device and does not recognise you from one visit to the next. Cloudflare keeps the individual measurements for seven days and then only totals; we see totals such as page views, referring sites, countries, browsers and loading times for the past six months. Visits from the EU are not measured.",
+        "Email: when you write to us, we receive your email address and your message and use them only to answer you. We keep the conversation only as long as we need it to handle your request. Our email runs on Google's Gmail."
+      ]
+    },
+    "gdpr": {
+      "title": "For users in the EU, EEA, UK and Switzerland",
+      "desc": "Shih Shiang Jih, trading as ALU Studio in Taiwan is the controller for the processing this policy describes. Contact: alustudio14@gmail.com. The customer records inside a support report are the exception: the shop remains responsible for them, and we use them only on the shop's behalf to solve the reported problem.",
+      "items": [
+        "Legal basis: we verify your subscription and answer your support reports to perform our contract with you (Art. 6(1)(b) GDPR). Everything else rests on our legitimate interests (Art. 6(1)(f) GDPR): delivering and securing the website, counting visits, finding crashes, understanding how the app is used, learning which of our ads bring subscribers, and answering other messages. In the UK the same provisions of the UK GDPR apply, and in Switzerland the Federal Act on Data Protection.",
+        "Transfers: you send your data directly to us in Taiwan, which has no adequacy decision from the EU, the UK or Switzerland; we read messages and support reports there. Our providers Cloudflare (the website, our server and its storage), Google (Firebase, Gmail) and Slack (a short notice when a support report arrives) process data in the United States and other countries where they operate. They are certified under the EU–U.S. Data Privacy Framework, its UK Extension and the Swiss–U.S. Data Privacy Framework.",
+        "Your rights: you can ask for access to your personal data, its correction or deletion, a restriction of its processing, or a copy in a portable format. Write to us; we answer within the time the law allows and tell you if we need longer.",
+        "Right to object: you can object at any time to processing that rests on our legitimate interests. Write to us and we will stop unless we have compelling reasons to continue.",
+        "No law requires you to give us data, but without it we cannot verify a subscription or answer a request.",
+        "Complaints: you can complain to us, or to a data protection authority: in the EEA, the one where you live, work or think the infringement happened; in the UK, the Information Commissioner's Office (ICO); in Switzerland, the Federal Data Protection and Information Commissioner (FDPIC)."
+      ]
     },
     "changes": {
       "title": "Changes to this policy",

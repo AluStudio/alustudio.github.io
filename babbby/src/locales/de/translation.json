@@ -121,8 +121,8 @@
   "privacy_policy": {
     "title": "Datenschutzerklärung",
     "meta_description": "So geht Babbby mit deinen Daten um: was erfasst wird, wie es gespeichert wird und welche Wahlmöglichkeiten du hast.",
-    "effective_date": "Gültig ab: 10. November 2026",
-    "intro": "Diese Datenschutzerklärung gilt für die Babbby-App für iPhone und iPad („App“), die von Alu Studio („Dienstanbieter“) entwickelt wurde. Dieser Dienst wird „wie besehen“ (AS IS) bereitgestellt. Mit der Nutzung der App erklärst du dich mit der Erhebung und Verwendung von Informationen gemäß dieser Erklärung einverstanden.",
+    "effective_date": "Gültig ab: 4. Dezember 2026",
+    "intro": "Diese Datenschutzerklärung gilt für die Babbby-App für iPhone und iPad („App“), die von Alu Studio („Dienstanbieter“) entwickelt wurde. Dieser Dienst wird „wie besehen“ (AS IS) bereitgestellt.",
     "info_collection": {
       "title": "Erhebung und Verwendung von Informationen",
       "desc": "Die App kann beim Herunterladen und Nutzen über eingebundene Drittanbieter-Dienste automatisch bestimmte Informationen erfassen. Dazu können gehören:",
@@ -162,7 +162,7 @@
     },
     "data_retention": {
       "title": "Aufbewahrung von Daten",
-      "desc": "Aktivitätsdaten, Fotos und App-Einstellungen werden lokal auf deinem Gerät gespeichert und nie an unsere Server übertragen. Daten, die von Drittanbieter-Diensten (Firebase Analytics, Firebase Crashlytics) erfasst werden, werden gemäß deren jeweiligen Richtlinien zur Datenaufbewahrung gespeichert. Wenn du die App löschst, werden ihre Daten endgültig von deinem Gerät gelöscht. Das Startdatum der Testphase bleibt nach dem Löschen im iOS-Schlüsselbund erhalten."
+      "desc": "Aktivitätsdaten, Fotos und App-Einstellungen werden lokal auf deinem Gerät gespeichert und nie an unsere Server übertragen. Absturzberichte in Firebase Crashlytics werden nach 90 Tagen gelöscht. Firebase Analytics löscht Ereignisse nach 2 Monaten und die mit der Installationskennung verknüpften Daten 14 Monate nach der letzten Aktivität. Wenn du die App löschst, werden ihre Daten endgültig von deinem Gerät gelöscht. Das Startdatum der Testphase bleibt nach dem Löschen im iOS-Schlüsselbund erhalten."
     },
     "children": {
       "title": "Datenschutz für Kinder",
@@ -171,14 +171,6 @@
     "rights": {
       "title": "Deine Rechte und Wahlmöglichkeiten",
       "desc": "Je nachdem, wo du dich befindest, hast du möglicherweise bestimmte Rechte in Bezug auf deine personenbezogenen Daten:",
-      "gdpr_title": "Für Nutzer in der EU/im EWR (DSGVO, englisch GDPR)",
-      "gdpr_items": [
-        "Recht auf Auskunft über deine personenbezogenen Daten",
-        "Recht auf Berichtigung unrichtiger personenbezogener Daten",
-        "Recht auf Löschung („Recht auf Vergessenwerden“)",
-        "Recht auf Einschränkung der Verarbeitung und auf Widerspruch gegen die Verarbeitung",
-        "Recht auf Datenübertragbarkeit"
-      ],
       "ccpa_title": "Für Nutzer in Kalifornien (CCPA)",
       "ccpa_desc": "Du hast das Recht zu erfahren, welche personenbezogenen Daten erhoben werden, die Löschung deiner personenbezogenen Daten zu verlangen und dem Verkauf deiner personenbezogenen Daten zu widersprechen. Wir verkaufen deine personenbezogenen Daten nicht.",
       "opt_out_title": "Widerspruchsmöglichkeiten",
@@ -191,9 +183,30 @@
       "title": "Sicherheit",
       "desc": "Uns ist die Sicherheit deiner Informationen wichtig. Alle Nutzerdaten werden lokal auf deinem Gerät gespeichert und durch die in iOS integrierten Sicherheitsmaßnahmen geschützt. Dennoch ist keine Methode der elektronischen Speicherung zu 100 % sicher, und wir können keine absolute Sicherheit garantieren."
     },
+    "website": {
+      "title": "Diese Website",
+      "desc": "Diese Erklärung gilt auch für alu-studio.com, die Website, auf der du dich gerade befindest. Die Website setzt keine Cookies und zeigt keine Werbung. Einige Seiten speichern deine Anzeigeeinstellungen, etwa Sprache, Darstellung oder Währung, im lokalen Speicher deines Browsers; sie bleiben auf deinem Gerät und werden nicht an uns gesendet.",
+      "items": [
+        "Hosting: Cloudflare stellt die Website bereit. Um jede Seite auszuliefern und die Website vor Angriffen zu schützen, verarbeitet Cloudflare deine IP-Adresse und die technischen Angaben, die dein Browser mit der Anfrage sendet.",
+        "Statistik: Außerhalb der EU zählt Cloudflare Web Analytics Seitenaufrufe und misst, wie schnell Seiten laden. Es verwendet keine Cookies, speichert nichts auf deinem Gerät und erkennt dich nicht von einem Besuch zum nächsten wieder. Cloudflare bewahrt die einzelnen Messwerte sieben Tage lang auf und behält danach nur Summen; wir sehen Summen wie Seitenaufrufe, verweisende Websites, Länder, Browser und Ladezeiten für die letzten sechs Monate. Besuche aus der EU werden nicht gemessen.",
+        "E-Mail: Wenn du uns schreibst, erhalten wir deine E-Mail-Adresse und deine Nachricht und verwenden sie nur, um dir zu antworten. Wir bewahren die Unterhaltung nur so lange auf, wie wir sie zur Bearbeitung deiner Anfrage brauchen. Unsere E-Mail läuft über Google Mail (Gmail)."
+      ]
+    },
+    "gdpr": {
+      "title": "Für Nutzer in der EU, im EWR, im Vereinigten Königreich und in der Schweiz",
+      "desc": "Shih Shiang Jih, der in Taiwan unter dem Namen Alu Studio tätig ist, ist der Verantwortliche für die in dieser Erklärung beschriebene Verarbeitung. Kontakt: alustudio14@gmail.com.",
+      "items": [
+        "Rechtsgrundlage: Wir stützen uns auf unsere berechtigten Interessen (Art. 6 Abs. 1 lit. f DSGVO, englisch GDPR): die Bereitstellung und Absicherung der Website, das Zählen von Besuchen, die Erkennung von Abstürzen, das Verständnis dafür, wie die App genutzt wird, und die Beantwortung deiner Nachrichten. Im Vereinigten Königreich gelten dieselben Bestimmungen der UK GDPR, in der Schweiz das Bundesgesetz über den Datenschutz.",
+        "Übermittlungen: Du sendest deine Daten direkt an uns in Taiwan; für Taiwan liegt kein Angemessenheitsbeschluss der EU, des Vereinigten Königreichs oder der Schweiz vor. Wir lesen Nachrichten dort. Unsere Dienstleister Cloudflare (die Website) und Google (Firebase, Gmail) verarbeiten Daten in den USA und in anderen Ländern, in denen sie tätig sind. Sie sind nach dem EU-U.S. Data Privacy Framework, dessen UK-Erweiterung und dem Swiss-U.S. Data Privacy Framework zertifiziert.",
+        "Deine Rechte: Du kannst Auskunft über deine personenbezogenen Daten, deren Berichtigung oder Löschung, eine Einschränkung der Verarbeitung oder eine Kopie in einem übertragbaren Format verlangen. Schreib uns; wir antworten innerhalb der gesetzlich zulässigen Frist und sagen dir Bescheid, wenn wir länger brauchen.",
+        "Widerspruchsrecht: Du kannst der Verarbeitung, die auf unseren berechtigten Interessen beruht, jederzeit widersprechen. Schreib uns, und wir beenden die Verarbeitung, es sei denn, wir haben zwingende Gründe, sie fortzusetzen.",
+        "Kein Gesetz und kein Vertrag verpflichtet dich, uns Daten zu geben, aber ohne sie können wir eine Anfrage nicht beantworten.",
+        "Beschwerden: Du kannst dich bei uns oder bei einer Datenschutzaufsichtsbehörde beschweren: im EWR bei der Behörde an deinem Wohnort, an deinem Arbeitsort oder am Ort des mutmaßlichen Verstoßes; im Vereinigten Königreich beim Information Commissioner's Office (ICO); in der Schweiz beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB)."
+      ]
+    },
     "changes": {
       "title": "Änderungen dieser Datenschutzerklärung",
-      "desc": "Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Änderungen werden auf dieser Seite mit einem aktualisierten Datum des Inkrafttretens veröffentlicht. Wir empfehlen dir, diese Seite regelmäßig zu lesen. Wenn du die App nach Änderungen weiter nutzt, gilt dies als Zustimmung zur aktualisierten Erklärung."
+      "desc": "Wir können diese Datenschutzerklärung von Zeit zu Zeit aktualisieren. Änderungen werden auf dieser Seite mit einem aktualisierten Datum des Inkrafttretens veröffentlicht. Wir empfehlen dir, diese Seite regelmäßig zu lesen."
     },
     "contact": {
       "title": "Kontaktiere uns",

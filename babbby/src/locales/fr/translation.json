@@ -121,8 +121,8 @@
   "privacy_policy": {
     "title": "Politique de confidentialité",
     "meta_description": "Comment Babbby traite vos données : ce qui est collecté, comment c’est stocké et les choix qui vous appartiennent.",
-    "effective_date": "Date d’entrée en vigueur : 10 novembre 2026",
-    "intro": "Cette politique de confidentialité s’applique à l’application Babbby (« Application ») pour iPhone et iPad, créée par Alu Studio (« Prestataire de services »). Ce service est fourni « EN L’ÉTAT ». En utilisant l’Application, vous acceptez la collecte et l’utilisation des informations décrites dans cette politique.",
+    "effective_date": "Date d’entrée en vigueur : 4 décembre 2026",
+    "intro": "Cette politique de confidentialité s’applique à l’application Babbby (« Application ») pour iPhone et iPad, créée par Alu Studio (« Prestataire de services »). Ce service est fourni « EN L’ÉTAT ».",
     "info_collection": {
       "title": "Collecte et utilisation des informations",
       "desc": "Lorsque vous la téléchargez et l’utilisez, l’Application peut collecter automatiquement certaines informations, par l’intermédiaire de services tiers intégrés. Ces informations peuvent comprendre :",
@@ -162,7 +162,7 @@
     },
     "data_retention": {
       "title": "Conservation des données",
-      "desc": "Les données d’activités, les photos et les réglages de l’app sont stockées localement sur votre appareil et ne sont jamais transmises à nos serveurs. Les données collectées par les services tiers (Firebase Analytics, Firebase Crashlytics) sont conservées conformément à leurs politiques de conservation respectives. Supprimer l’Application efface définitivement ses données de votre appareil. La date de début de l’essai reste dans le trousseau iOS après la suppression de l’app."
+      "desc": "Les données d’activités, les photos et les réglages de l’app sont stockées localement sur votre appareil et ne sont jamais transmises à nos serveurs. Les rapports de plantage de Firebase Crashlytics sont supprimés au bout de 90 jours. Firebase Analytics supprime les événements après 2 mois et les données liées à l’identifiant d’installation 14 mois après sa dernière activité. Supprimer l’Application efface définitivement ses données de votre appareil. La date de début de l’essai reste dans le trousseau iOS après la suppression de l’app."
     },
     "children": {
       "title": "Confidentialité des enfants",
@@ -171,14 +171,6 @@
     "rights": {
       "title": "Vos droits et vos choix",
       "desc": "Selon votre lieu de résidence, vous pouvez disposer de certains droits sur vos données personnelles :",
-      "gdpr_title": "Pour les utilisateurs de l’UE/EEE : RGPD (GDPR)",
-      "gdpr_items": [
-        "Droit d’accéder à vos données personnelles",
-        "Droit de faire rectifier des données personnelles inexactes",
-        "Droit à l’effacement (« droit à l’oubli »)",
-        "Droit de limiter le traitement des données ou de s’y opposer",
-        "Droit à la portabilité des données"
-      ],
       "ccpa_title": "Pour les utilisateurs de Californie (CCPA)",
       "ccpa_desc": "Vous avez le droit de savoir quelles informations personnelles sont collectées, de demander la suppression de vos informations personnelles et de vous opposer à leur vente. Nous ne vendons pas vos informations personnelles.",
       "opt_out_title": "Options de refus",
@@ -191,9 +183,30 @@
       "title": "Sécurité",
       "desc": "Nous attachons de l’importance à la sécurité de vos informations. Toutes les données de l’utilisateur sont stockées localement sur votre appareil et protégées par les mesures de sécurité intégrées d’iOS. Cependant, aucune méthode de stockage électronique n’est sûre à 100 % et nous ne pouvons pas garantir une sécurité absolue."
     },
+    "website": {
+      "title": "Ce site web",
+      "desc": "Cette politique couvre également alu-studio.com, le site web sur lequel se trouve cette page. Le site n’utilise aucun cookie et n’affiche aucune publicité. Certaines pages conservent vos choix d’affichage, comme la langue, le thème ou la devise, dans le stockage local de votre navigateur ; ils restent sur votre appareil et ne nous sont pas envoyés.",
+      "items": [
+        "Hébergement : Cloudflare héberge le site web. Pour envoyer chaque page et protéger le site contre les attaques, il traite votre adresse IP et les informations techniques que votre navigateur transmet avec la requête.",
+        "Statistiques : hors de l’UE, Cloudflare Web Analytics compte les pages vues et mesure la vitesse de chargement des pages. Il n’utilise aucun cookie, ne stocke rien sur votre appareil et ne vous reconnaît pas d’une visite à l’autre. Cloudflare conserve les mesures individuelles pendant sept jours, puis uniquement des totaux ; nous voyons des totaux tels que les pages vues, les sites référents, les pays, les navigateurs et les temps de chargement sur les six derniers mois. Les visites depuis l’UE ne sont pas mesurées.",
+        "E-mail : lorsque vous nous écrivez, nous recevons votre adresse e-mail et votre message, et nous les utilisons uniquement pour vous répondre. Nous ne conservons l’échange que le temps nécessaire au traitement de votre demande. Notre messagerie fonctionne avec Gmail, de Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Pour les utilisateurs de l’UE, de l’EEE, du Royaume-Uni et de la Suisse",
+      "desc": "Shih Shiang Jih, exerçant sous le nom d’Alu Studio à Taïwan, est le responsable du traitement décrit dans cette politique. Contact : alustudio14@gmail.com.",
+      "items": [
+        "Base juridique : nous nous appuyons sur nos intérêts légitimes, conformément à l’article 6, paragraphe 1, point f) du RGPD (GDPR) : fournir et sécuriser le site web, compter les visites, détecter les plantages, comprendre comment l’app est utilisée et répondre à vos messages. Au Royaume-Uni, les mêmes dispositions du RGPD britannique s’appliquent, et en Suisse, la loi fédérale sur la protection des données.",
+        "Transferts : vous nous envoyez vos données directement à Taïwan, qui ne bénéficie d’aucune décision d’adéquation de l’UE, du Royaume-Uni ou de la Suisse ; nous y lisons les messages. Nos prestataires Cloudflare (le site web) et Google (Firebase, Gmail) traitent les données aux États-Unis et dans d’autres pays où ils sont présents. Ils sont certifiés au titre du cadre de protection des données UE–États-Unis, de son extension pour le Royaume-Uni et du cadre de protection des données Suisse–États-Unis.",
+        "Vos droits : vous pouvez demander l’accès à vos données personnelles, leur rectification ou leur effacement, la limitation de leur traitement, ou une copie dans un format portable. Écrivez-nous ; nous répondons dans le délai prévu par la loi et vous prévenons si nous avons besoin de plus de temps.",
+        "Droit d’opposition : vous pouvez vous opposer à tout moment à un traitement fondé sur nos intérêts légitimes. Écrivez-nous et nous cesserons ce traitement, sauf si nous avons des motifs impérieux de le poursuivre.",
+        "Aucune loi ni aucun contrat ne vous oblige à nous communiquer des données, mais nous ne pouvons pas répondre à une demande sans elles.",
+        "Réclamations : vous pouvez nous écrire, ou saisir une autorité de protection des données : dans l’EEE, celle du pays où vous vivez, travaillez ou estimez que l’infraction a eu lieu ; au Royaume-Uni, l’Information Commissioner’s Office (ICO) ; en Suisse, le Préposé fédéral à la protection des données et à la transparence (PFPDT)."
+      ]
+    },
     "changes": {
       "title": "Modifications de cette politique de confidentialité",
-      "desc": "Nous pouvons mettre à jour cette politique de confidentialité de temps à autre. Les modifications seront publiées sur cette page, avec une date d’entrée en vigueur mise à jour. Nous vous encourageons à consulter cette page régulièrement. Continuer à utiliser l’Application après des modifications vaut acceptation de la politique mise à jour."
+      "desc": "Nous pouvons mettre à jour cette politique de confidentialité de temps à autre. Les modifications seront publiées sur cette page, avec une date d’entrée en vigueur mise à jour. Nous vous encourageons à consulter cette page régulièrement."
     },
     "contact": {
       "title": "Nous contacter",

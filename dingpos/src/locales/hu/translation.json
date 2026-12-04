@@ -417,7 +417,7 @@
   "privacy": {
     "title": "Adatvédelmi irányelvek",
     "meta_description": "Hogyan kezeli adatait a DingPOS, az internetkapcsolat nélkül is működő iPad-es kassza-alkalmazás: az üzleti adatok az eszközén maradnak, az opcionális biztonsági mentések pedig kizárólag a saját felhőfiókjába kerülnek.",
-    "effective_date": "Hatálybalépés dátuma: 2026. november 4.",
+    "effective_date": "Hatálybalépés dátuma: 2026. december 4.",
     "intro": "Az ALU Studio („mi”) fejlesztette a DingPOS-t („az alkalmazás”). A DingPOS egy olyan kassza-alkalmazás, amelynek középpontjában az adatvédelem áll – az üzleti adatai az Öné. Az Adatvédelmi irányelvek bemutatják, hogyan kezeljük az adatait, amikor az alkalmazást használja.",
     "local_storage": {
       "title": "Hogyan tároljuk az adatait",
@@ -474,6 +474,31 @@
     "children": {
       "title": "Gyermekek adatainak védelme",
       "desc": "A DingPOS üzleti célú kassza-alkalmazás. Nem gyermekeknek készült, és gyermekek személyes adatait nem gyűjti."
+    },
+    "retention": {
+      "title": "Meddig őrizzük az adatokat",
+      "desc": "A támogatási jelentésben szereplő adatbázis-másolatot, fotókat és videót 30 nap után töröljük; a jelentés szövegét addig őrizzük, amíg a törlését nem kéri. A szerverünkön tárolt alkalmazáseseményeket 180 napig őrizzük, utána már csak napi összesítések formájában; a vásárlási adatokat addig tároljuk, amíg a számlázáshoz és a könyveléshez szükségesek. A telepítési rekordot és a hirdetés-attribúciós azonosítókat addig őrizzük, amíg a törlésüket nem kéri. Az összeomlási jelentéseket 90 nap után töröljük. A Firebase Analytics 14 hónap után törli az eseményeket, a telepítési azonosítóhoz kapcsolódó adatokat pedig az utolsó aktivitás után 14 hónappal."
+    },
+    "website": {
+      "title": "Ez a weboldal",
+      "desc": "Ez az irányelv az alu-studio.com weboldalra is vonatkozik, vagyis arra az oldalra, amelyen éppen van. A weboldal nem használ sütiket, és nem jelenít meg hirdetéseket. Egyes oldalak a megjelenítési beállításait, például a nyelvet, a témát vagy a pénznemet a böngésző helyi tárhelyén őrzik; ezek az Ön eszközén maradnak, és nem kerülnek el hozzánk.",
+      "items": [
+        "Tárhely: a weboldalt a Cloudflare szolgálja ki. Az oldalak kézbesítéséhez és a webhely támadások elleni védelméhez kezeli az Ön IP-címét, valamint a böngésző által a kéréssel együtt küldött technikai adatokat.",
+        "Statisztika: az EU-n kívül a Cloudflare Web Analytics megszámolja az oldalmegtekintéseket, és méri az oldalak betöltési sebességét. Nem használ sütiket, nem tárol semmit az Ön eszközén, és egyik látogatásról a másikra nem ismeri fel Önt. A Cloudflare az egyedi mérési adatokat hét napig őrzi, utána már csak összesítéseket; mi az elmúlt hat hónap összesített adatait látjuk, például az oldalmegtekintéseket, a hivatkozó webhelyeket, az országokat, a böngészőket és a betöltési időket. Az EU-ból érkező látogatásokat nem mérjük.",
+        "E-mail: ha ír nekünk, megkapjuk az e-mail-címét és az üzenetét, és kizárólag arra használjuk fel, hogy válaszoljunk Önnek. A levelezést csak addig őrizzük, amíg a kérése kezeléséhez szükséges. Az e-mailjeink a Google Gmail szolgáltatásán futnak."
+      ]
+    },
+    "gdpr": {
+      "title": "Az EU, az EGT, az Egyesült Királyság és Svájc felhasználóinak",
+      "desc": "Az ezen irányelv által leírt adatkezelés adatkezelője Shih Shiang Jih, aki Tajvanon ALU Studio néven működik. Kapcsolat: alustudio14@gmail.com. Kivételt jelentenek a támogatási jelentésben szereplő vevőadatok: ezekért az üzlet marad felelős, mi pedig kizárólag az üzlet megbízásából, a bejelentett probléma megoldása érdekében használjuk fel őket.",
+      "items": [
+        "Jogalap: az előfizetése ellenőrzését és a támogatási jelentéseire adott válaszainkat az Önnel kötött szerződés teljesítése indokolja (GDPR 6. cikk (1) bekezdés b) pont). Minden más jogos érdekünkön alapul (GDPR 6. cikk (1) bekezdés f) pont): a weboldal kiszolgálása és védelme, a látogatások számlálása, az összeomlások felderítése, az alkalmazás használatának megértése, annak megismerése, hogy mely hirdetéseink hoznak előfizetőket, valamint a többi üzenet megválaszolása. Az Egyesült Királyságban ugyanezek a rendelkezések az UK GDPR-ból, Svájcban pedig a szövetségi adatvédelmi törvényből (Federal Act on Data Protection) következnek.",
+        "Adattovábbítás: az adatait közvetlenül nekünk küldi Tajvanra, amelyre sem az EU, sem az Egyesült Királyság, sem Svájc nem hozott megfelelőségi határozatot; az üzeneteket és a támogatási jelentéseket ott olvassuk. A szolgáltatóink, a Cloudflare (a weboldal, a szerverünk és annak tárhelye), a Google (Firebase, Gmail) és a Slack (rövid értesítés a támogatási jelentés beérkezéséről) az Egyesült Államokban és más, működésük szerinti országokban kezelik az adatokat. Tanúsítottak az EU–USA adatvédelmi keretrendszer (EU–U.S. Data Privacy Framework), annak brit kiterjesztése és a svájci–amerikai adatvédelmi keretrendszer (Swiss–U.S. Data Privacy Framework) szerint.",
+        "Az Ön jogai: kérheti a személyes adataihoz való hozzáférést, azok helyesbítését vagy törlését, az adatkezelés korlátozását, illetve az adatok hordozható formátumú másolatát. Írjon nekünk; a jogszabályban megengedett határidőn belül válaszolunk, és jelezzük, ha több időre van szükségünk.",
+        "Tiltakozáshoz való jog: bármikor tiltakozhat a jogos érdekünkön alapuló adatkezelés ellen. Írjon nekünk, és leállítjuk, kivéve ha az adatkezelés folytatására kényszerítő erejű okaink vannak.",
+        "Egyetlen jogszabály sem kötelezi arra, hogy adatokat adjon nekünk, de ezek nélkül nem tudjuk ellenőrizni az előfizetést, és nem tudunk válaszolni a kérésre.",
+        "Panasz: panaszt tehet nálunk, vagy egy adatvédelmi hatóságnál: az EGT-ben annál, amelyik az Ön lakóhelye vagy munkahelye szerint illetékes, vagy ahol a jogsértés megítélése szerint történt; az Egyesült Királyságban az Információs Biztos Hivatalánál (Information Commissioner's Office, ICO); Svájcban a szövetségi adatvédelmi és információs megbízottnál (Federal Data Protection and Information Commissioner, FDPIC)."
+      ]
     },
     "changes": {
       "title": "Az irányelvek módosítása",

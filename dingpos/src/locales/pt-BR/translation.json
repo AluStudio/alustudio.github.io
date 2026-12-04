@@ -417,7 +417,7 @@
   "privacy": {
     "title": "Política de Privacidade",
     "meta_description": "Como o DingPOS, o app de PDV para iPad que funciona offline, trata seus dados: os registros do seu negócio ficam no seu dispositivo, e os backups opcionais vão apenas para a sua própria conta na nuvem.",
-    "effective_date": "Em vigor desde: 4 de novembro de 2026",
+    "effective_date": "Em vigor desde: 4 de dezembro de 2026",
     "intro": "A ALU Studio (\"nós\") desenvolveu o DingPOS (\"o app\"). O DingPOS é um ponto de venda criado com a privacidade em primeiro lugar — os dados do seu negócio pertencem a você. Esta Política de Privacidade explica como tratamos suas informações quando você usa o app.",
     "local_storage": {
       "title": "Como seus dados são armazenados",
@@ -474,6 +474,31 @@
     "children": {
       "title": "Privacidade de crianças",
       "desc": "O DingPOS é uma ferramenta comercial de ponto de venda. Ele não foi feito para crianças e não coleta informações pessoais de crianças."
+    },
+    "retention": {
+      "title": "Por quanto tempo guardamos os dados",
+      "desc": "A cópia do banco de dados, as fotos e os vídeos de um relatório de suporte são excluídos após 30 dias; o texto do relatório é mantido até você pedir que o excluamos. Os eventos do app em nosso servidor são mantidos por 180 dias e, depois disso, apenas como totais diários; os registros de compra são mantidos pelo tempo necessário para cobrança e contabilidade. O registro da instalação e os identificadores de atribuição de anúncios são mantidos até você pedir que os excluamos. Os relatórios de falhas são excluídos após 90 dias. O Firebase Analytics exclui os eventos após 14 meses e os dados vinculados ao identificador da instalação 14 meses após a última atividade."
+    },
+    "website": {
+      "title": "Este site",
+      "desc": "Esta política também abrange o alu-studio.com, o site em que esta página está. O site não define cookies e não exibe anúncios. Algumas páginas guardam suas escolhas de exibição, como idioma, tema ou moeda, no armazenamento local do seu navegador; elas ficam no seu dispositivo e não são enviadas para nós.",
+      "items": [
+        "Hospedagem: a Cloudflare entrega o site. Para exibir cada página e proteger o site contra ataques, ela processa seu endereço IP e os detalhes técnicos que o navegador envia junto com a solicitação.",
+        "Estatísticas: fora da UE, o Cloudflare Web Analytics conta as visualizações de página e mede a velocidade de carregamento. Ele não usa cookies, não armazena nada no seu dispositivo e não reconhece você de uma visita para a outra. A Cloudflare guarda as medições individuais por sete dias e, depois disso, apenas os totais; nós vemos totais como visualizações de página, sites de origem, países, navegadores e tempos de carregamento dos últimos seis meses. As visitas vindas da UE não são medidas.",
+        "E-mail: quando você nos escreve, recebemos seu endereço de e-mail e sua mensagem e os usamos somente para responder a você. Guardamos a conversa apenas pelo tempo necessário para atender à sua solicitação. Nosso e-mail funciona no Gmail, do Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Para usuários na UE, no EEE, no Reino Unido e na Suíça",
+      "desc": "Shih Shiang Jih, que atua como ALU Studio em Taiwan, é o controlador do tratamento descrito nesta política. Contato: alustudio14@gmail.com. Os registros de clientes dentro de um relatório de suporte são a exceção: a responsabilidade por eles continua sendo da loja, e nós os usamos somente em nome da loja, para resolver o problema relatado.",
+      "items": [
+        "Base legal: verificamos sua assinatura e respondemos aos seus relatórios de suporte para cumprir o contrato que temos com você (art. 6(1)(b) do GDPR). Todo o restante se baseia em nossos interesses legítimos (art. 6(1)(f) do GDPR): entregar e proteger o site, contar visitas, identificar falhas, entender como o app é usado, saber quais anúncios nossos trazem assinantes e responder a outras mensagens. No Reino Unido aplicam-se as mesmas disposições do UK GDPR e, na Suíça, a Lei Federal de Proteção de Dados.",
+        "Transferências: você envia seus dados diretamente para nós, em Taiwan, que não tem decisão de adequação da UE, do Reino Unido nem da Suíça; é lá que lemos as mensagens e os relatórios de suporte. Nossos provedores Cloudflare (o site, nosso servidor e seu armazenamento), Google (Firebase, Gmail) e Slack (um aviso curto quando chega um relatório de suporte) tratam dados nos Estados Unidos e em outros países onde operam. Eles são certificados pelo EU–U.S. Data Privacy Framework, por sua Extensão para o Reino Unido e pelo Swiss–U.S. Data Privacy Framework.",
+        "Seus direitos: você pode pedir acesso aos seus dados pessoais, a correção ou a exclusão deles, a limitação do tratamento ou uma cópia em formato portátil. Escreva para nós; respondemos dentro do prazo que a lei permite e avisamos se precisarmos de mais tempo.",
+        "Direito de oposição: você pode se opor, a qualquer momento, ao tratamento baseado em nossos interesses legítimos. Escreva para nós e interromperemos o tratamento, a menos que tenhamos motivos legítimos imperiosos para continuar.",
+        "Nenhuma lei obriga você a nos fornecer dados, mas sem eles não conseguimos verificar uma assinatura nem responder a uma solicitação.",
+        "Reclamações: você pode registrar uma reclamação conosco ou junto a uma autoridade de proteção de dados: no EEE, a do lugar onde você mora, trabalha ou acredita que a infração ocorreu; no Reino Unido, o Information Commissioner's Office (ICO); na Suíça, o Federal Data Protection and Information Commissioner (FDPIC)."
+      ]
     },
     "changes": {
       "title": "Alterações nesta política",

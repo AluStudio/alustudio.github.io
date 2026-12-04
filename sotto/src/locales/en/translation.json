@@ -117,7 +117,7 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "effective_date": "Effective Date: April 30, 2026",
+    "effective_date": "Effective Date: December 4, 2026",
     "intro": "ALU Studio (\"we\", \"our\", or \"us\") developed Sotto (the \"App\"). This Privacy Policy explains how we handle your information when you use our App. We believe privacy is a fundamental right, and Sotto is designed from the ground up to protect yours.",
     "local_storage": {
       "title": "How Your Data Is Stored",
@@ -133,7 +133,7 @@
       "title": "Information We Do Not Collect",
       "desc": "Sotto does not collect, transmit, or share any of your personal content. Specifically, we do not:",
       "items": [
-        "Collect any personally identifiable information",
+        "Ask for your name, email address or an account",
         "Track your location",
         "Use any advertising SDKs",
         "Share your personal content (contacts, measurements, notes) with any third party",
@@ -152,30 +152,51 @@
       "title": "Analytics & Crash Reporting",
       "desc": "Sotto uses Firebase Analytics and Firebase Crashlytics, provided by Google, to help us understand how the App is used and to identify and fix crashes. These services collect:",
       "items": [
-        "Anonymous usage data (e.g., which features are used, session duration)",
+        "Usage data (e.g., which features are used, session duration)",
         "Crash reports (e.g., stack traces, device model, OS version)",
         "Device information (e.g., device type, operating system, app version)",
-        "A randomly generated instance identifier (not linked to your identity)"
+        "A randomly generated installation identifier, not linked to your name or contact details"
       ],
-      "note": "This data is anonymous and does not include any personal content you enter in the App (such as contacts, measurements, or notes). For more information, see Google's Privacy Policy: https://policies.google.com/privacy."
+      "note": "This data is not linked to your name or contact details and does not include any personal content you enter in the App (such as contacts, measurements, or notes). For more information, see Google's Privacy Policy: https://policies.google.com/privacy."
     },
     "data_deletion": {
       "title": "Data Deletion",
       "intro": "All personal data in Sotto — contact profiles, measurements, notes, custom fields, settings, and OAuth tokens — is stored only on your device. Our servers never receive this data.",
       "how_title": "To delete all your data",
       "how_desc": "Uninstall Sotto, or use “Clear app data” in your device’s system settings. This action is irreversible.",
-      "analytics_title": "Anonymous statistics collected by Firebase Analytics",
-      "analytics_desc": "The install ID is an anonymous identifier randomly generated for each installation. It is not linked to your Google account or any personal information. Uninstalling the app invalidates this ID, and a new installation generates a new one. Previously recorded events are automatically deleted by Google after 14 months.",
+      "analytics_title": "Statistics collected by Firebase Analytics",
+      "analytics_desc": "The install ID is randomly generated for each installation and is not linked to your Google account or any personal information. Uninstalling the app invalidates this ID, and a new installation generates a new one. Previously recorded events are automatically deleted by Google after 2 months, and the data linked to the install ID 14 months after its last activity. Crash reports in Firebase Crashlytics are deleted after 90 days.",
       "backup_title": "Cloud backup files (if you enabled backup)",
       "backup_desc": "Backup files are stored in your own Google Drive or Dropbox account. To delete them, remove the files directly in that service."
     },
     "third_party": {
       "title": "Third-Party Services",
-      "desc": "Sotto integrates Firebase Analytics and Firebase Crashlytics by Google solely for anonymous usage analytics and crash reporting. No other third-party services are used. All core features of the App work without an internet connection."
+      "desc": "Sotto integrates Firebase Analytics and Firebase Crashlytics by Google solely for usage analytics and crash reporting. No other third-party services are used. All core features of the App work without an internet connection."
     },
     "children": {
       "title": "Children's Privacy",
-      "desc": "Sotto does not collect personal information from children. The anonymous analytics data collected by Firebase does not identify individual users of any age."
+      "desc": "Sotto does not collect personal information from children. The analytics data collected by Firebase is not linked to anyone's name or contact details, whatever their age."
+    },
+    "website": {
+      "title": "This website",
+      "desc": "This policy also covers alu-studio.com, the website this page is on. The website sets no cookies and shows no ads. Some pages keep your display choices, such as language, theme or currency, in your browser's local storage; they stay on your device and are not sent to us.",
+      "items": [
+        "Hosting: Cloudflare serves the website. To deliver each page and protect the site from attacks, it processes your IP address and the technical details your browser sends with the request.",
+        "Statistics: outside the EU, Cloudflare Web Analytics counts page views and measures how fast pages load. It uses no cookies, stores nothing on your device and does not recognise you from one visit to the next. Cloudflare keeps the individual measurements for seven days and then only totals; we see totals such as page views, referring sites, countries, browsers and loading times for the past six months. Visits from the EU are not measured.",
+        "Email: when you write to us, we receive your email address and your message and use them only to answer you. We keep the conversation only as long as we need it to handle your request. Our email runs on Google's Gmail."
+      ]
+    },
+    "gdpr": {
+      "title": "For users in the EU, EEA, UK and Switzerland",
+      "desc": "Shih Shiang Jih, trading as ALU Studio in Taiwan is the controller for the processing this policy describes. Contact: alustudio14@gmail.com.",
+      "items": [
+        "Legal basis: we rely on our legitimate interests (Art. 6(1)(f) GDPR): delivering and securing the website, counting visits, finding crashes, understanding how the app is used, and answering your messages. In the UK the same provisions of the UK GDPR apply, and in Switzerland the Federal Act on Data Protection.",
+        "Transfers: you send your data directly to us in Taiwan, which has no adequacy decision from the EU, the UK or Switzerland; we read messages there. Our providers Cloudflare (the website) and Google (Firebase, Gmail) process data in the United States and other countries where they operate. They are certified under the EU–U.S. Data Privacy Framework, its UK Extension and the Swiss–U.S. Data Privacy Framework.",
+        "Your rights: you can ask for access to your personal data, its correction or deletion, a restriction of its processing, or a copy in a portable format. Write to us; we answer within the time the law allows and tell you if we need longer.",
+        "Right to object: you can object at any time to processing that rests on our legitimate interests. Write to us and we will stop unless we have compelling reasons to continue.",
+        "No law or contract requires you to give us data, but we cannot answer a request without it.",
+        "Complaints: you can complain to us, or to a data protection authority: in the EEA, the one where you live, work or think the infringement happened; in the UK, the Information Commissioner's Office (ICO); in Switzerland, the Federal Data Protection and Information Commissioner (FDPIC)."
+      ]
     },
     "changes": {
       "title": "Changes to This Policy",

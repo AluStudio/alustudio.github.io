@@ -87,6 +87,31 @@ function PrivacyPage() {
             </section>
 
             <section className="prose legal__section">
+              <h2>{t("privacy.retention.title")}</h2>
+              <p>{t("privacy.retention.desc")}</p>
+            </section>
+
+            <section className="prose legal__section">
+              <h2>{t("privacy.website.title")}</h2>
+              <p>{t("privacy.website.desc")}</p>
+              <ul>
+                {t("privacy.website.items", { returnObjects: true }).map((item, i) => (
+                  <li key={i}>{item}</li>
+                ))}
+              </ul>
+            </section>
+
+            <section className="prose legal__section">
+              <h2>{t("privacy.gdpr.title")}</h2>
+              <p>{t("privacy.gdpr.desc")}</p>
+              <ul>
+                {t("privacy.gdpr.items", { returnObjects: true }).map((item, i) => (
+                  <li key={i}>{item}</li>
+                ))}
+              </ul>
+            </section>
+
+            <section className="prose legal__section">
               <h2>{t("privacy.changes.title")}</h2>
               <p>{t("privacy.changes.desc")}</p>
             </section>
