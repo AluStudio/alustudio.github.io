@@ -117,12 +117,12 @@
     "copyright": "ALU Studio. Todos los derechos reservados."
   },
   "privacy": {
-    "title": "Política de Privacidad",
-    "effective_date": "Fecha de vigencia: 30 de abril de 2026",
-    "intro": "ALU Studio (\"nosotros\") desarrolló Sotto (la \"App\"). Esta Política de Privacidad explica cómo manejamos su información. Creemos que la privacidad es un derecho fundamental, y Sotto está diseñado desde el principio para proteger la suya.",
+    "title": "Política de privacidad",
+    "effective_date": "Fecha de vigencia: 4 de diciembre de 2026",
+    "intro": "ALU Studio (\"nosotros\") desarrolló Sotto (la \"App\"). Esta Política de privacidad explica cómo manejamos tu información cuando usas nuestra app. Creemos que la privacidad es un derecho fundamental, y Sotto está diseñado desde el principio para protegerla.",
     "local_storage": {
-      "title": "Cómo se almacenan sus datos",
-      "desc": "Sotto almacena todos sus datos localmente en su dispositivo. No subimos sus datos a ningún servidor. La información que ingresa incluye:",
+      "title": "Cómo se almacenan tus datos",
+      "desc": "Sotto almacena todos tus datos localmente en tu dispositivo. No subimos tus datos a ningún servidor. La información que introduces en la app incluye:",
       "items": [
         "Nombres, fotos y biografías de contactos",
         "Medidas corporales (altura, peso, pecho, cintura, etc.)",
@@ -134,59 +134,80 @@
       "title": "Información que no recopilamos",
       "desc": "Sotto no recopila, transmite ni comparte ningún contenido personal:",
       "items": [
-        "Recopilación de información identificable",
+        "Pedirte tu nombre, tu correo electrónico o una cuenta",
         "Seguimiento de ubicación",
         "Uso de SDKs de publicidad",
-        "Compartir su contenido personal (contactos, medidas, notas) con terceros",
+        "Compartir tu contenido personal (contactos, medidas, notas) con terceros",
         "Uso de cookies o tecnologías de seguimiento"
       ]
     },
     "biometric": {
       "title": "Autenticación biométrica",
-      "desc": "Sotto ofrece un bloqueo opcional con Face ID o Touch ID. Los datos biométricos son manejados por el framework LocalAuthentication de Apple y almacenados en el enclave seguro de su dispositivo."
+      "desc": "Sotto ofrece el Bloqueo de la app opcional con Face ID o Touch ID. Los datos biométricos los gestiona el framework LocalAuthentication de Apple y se almacenan en el enclave seguro de tu dispositivo. No podemos acceder a ellos, recopilarlos ni almacenarlos."
     },
     "icloud": {
       "title": "Copia de seguridad de iCloud",
-      "desc": "Si tiene activada la copia de seguridad de iCloud, los datos del dispositivo pueden incluirse en las copias de seguridad de Apple. Esto se rige por la política de privacidad de Apple."
+      "desc": "Si tienes activada la copia de seguridad de iCloud, los datos de tu dispositivo pueden incluirse en las copias de seguridad de Apple. Esto se rige por la política de privacidad de Apple, no por la nuestra. Puedes gestionarla en los ajustes de iCloud de tu dispositivo."
     },
     "analytics": {
       "title": "Análisis e informes de fallos",
       "desc": "Sotto utiliza Firebase Analytics y Firebase Crashlytics, proporcionados por Google, para comprender cómo se usa la App e identificar y corregir fallos. Estos servicios recopilan:",
       "items": [
-        "Datos de uso anónimos (ej.: funciones utilizadas, duración de sesión)",
+        "Datos de uso (p. ej., qué funciones se usan, duración de la sesión)",
         "Informes de fallos (ej.: trazas de pila, modelo de dispositivo, versión del SO)",
         "Información del dispositivo (ej.: tipo de dispositivo, sistema operativo, versión de la app)",
-        "Un identificador de instancia generado aleatoriamente (no vinculado a su identidad)"
+        "Un identificador de instalación generado aleatoriamente, que no está vinculado a tu nombre ni a tus datos de contacto"
       ],
-      "note": "Estos datos son anónimos y no incluyen ningún contenido personal ingresado en la App (como contactos, medidas o notas). Para más información, consulte la Política de Privacidad de Google: https://policies.google.com/privacy."
+      "note": "Estos datos no están vinculados a tu nombre ni a tus datos de contacto, y no incluyen ningún contenido personal que introduzcas en la App (como contactos, medidas o notas). Para más información, consulta la Política de privacidad de Google: https://policies.google.com/privacy."
     },
     "data_deletion": {
       "title": "Eliminación de datos",
-      "intro": "Todos los datos personales en Sotto — perfiles de contactos, medidas, notas, campos personalizados, preferencias y tokens de OAuth — se almacenan solo en su dispositivo. Nuestros servidores nunca reciben estos datos.",
-      "how_title": "Para eliminar todos sus datos",
-      "how_desc": "Desinstale Sotto o use “Borrar datos de la app” en la configuración del sistema de su dispositivo. Esta acción es irreversible.",
-      "analytics_title": "Estadísticas anónimas recopiladas por Firebase Analytics",
-      "analytics_desc": "El install ID es un identificador anónimo generado aleatoriamente para cada instalación. No está vinculado a su cuenta de Google ni a ninguna información personal. Desinstalar la app invalida este ID, y una nueva instalación genera uno nuevo. Los eventos registrados anteriormente son eliminados automáticamente por Google después de 14 meses.",
-      "backup_title": "Archivos de copia de seguridad en la nube (si activó la copia de seguridad)",
-      "backup_desc": "Los archivos de copia de seguridad se almacenan en su propia cuenta de Google Drive o Dropbox. Para eliminarlos, borre los archivos directamente en ese servicio."
+      "intro": "Todos los datos personales en Sotto — perfiles de contactos, medidas, notas, campos personalizados, preferencias y tokens de OAuth — se almacenan solo en tu dispositivo. Nuestros servidores nunca reciben estos datos.",
+      "how_title": "Para eliminar todos tus datos",
+      "how_desc": "Desinstala Sotto o usa “Borrar datos de la app” en los ajustes del sistema de tu dispositivo. Esta acción es irreversible.",
+      "analytics_title": "Estadísticas recopiladas por Firebase Analytics",
+      "analytics_desc": "El ID de instalación se genera aleatoriamente para cada instalación y no está vinculado a tu cuenta de Google ni a ninguna información personal. Al desinstalar la app, este ID deja de ser válido, y una nueva instalación genera uno nuevo. Google elimina automáticamente los eventos registrados anteriormente al cabo de 2 meses, y los datos vinculados al ID de instalación, 14 meses después de su última actividad. Los informes de fallos de Firebase Crashlytics se eliminan a los 90 días.",
+      "backup_title": "Archivos de copia de seguridad en la nube (si activaste la copia de seguridad)",
+      "backup_desc": "Los archivos de copia de seguridad se almacenan en tu propia cuenta de Google Drive o Dropbox. Para eliminarlos, borra los archivos directamente en ese servicio."
     },
     "third_party": {
       "title": "Servicios de terceros",
-      "desc": "Sotto integra únicamente Firebase Analytics y Firebase Crashlytics de Google para análisis de uso anónimo e informes de fallos. No se utilizan otros servicios de terceros. Todas las funciones principales de la App funcionan sin conexión a internet."
+      "desc": "Sotto integra Firebase Analytics y Firebase Crashlytics, de Google, únicamente para el análisis de uso y los informes de fallos. No se utilizan otros servicios de terceros. Todas las funciones principales de la App funcionan sin conexión a internet."
     },
     "children": {
       "title": "Privacidad infantil",
-      "desc": "Sotto no recopila información personal de niños. Los datos analíticos anónimos recopilados por Firebase no identifican a usuarios individuales de ninguna edad."
+      "desc": "Sotto no recopila información personal de menores. Los datos de análisis que recopila Firebase no están vinculados al nombre ni a los datos de contacto de nadie, sea cual sea su edad."
+    },
+    "website": {
+      "title": "Este sitio web",
+      "desc": "Esta política también cubre alu-studio.com, el sitio web en el que estás. El sitio web no usa cookies ni muestra anuncios. Algunas páginas guardan tus preferencias de visualización, como el idioma, el tema o la moneda, en el almacenamiento local de tu navegador; se quedan en tu dispositivo y no se nos envían.",
+      "items": [
+        "Alojamiento: Cloudflare sirve el sitio web. Para entregar cada página y proteger el sitio de ataques, trata tu dirección IP y los datos técnicos que tu navegador envía con la solicitud.",
+        "Estadísticas: fuera de la UE, Cloudflare Web Analytics cuenta las visualizaciones de página y mide la velocidad de carga. No usa cookies, no guarda nada en tu dispositivo y no te reconoce de una visita a otra. Cloudflare conserva las mediciones individuales durante siete días y después solo los totales; nosotros vemos totales como las visualizaciones de página, los sitios de referencia, los países, los navegadores y los tiempos de carga de los últimos seis meses. Las visitas desde la UE no se miden.",
+        "Correo electrónico: cuando nos escribes, recibimos tu dirección de correo y tu mensaje, y los usamos solo para responderte. Conservamos la conversación únicamente el tiempo que necesitemos para atender tu solicitud. Nuestro correo funciona con Gmail, de Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Para usuarios de la UE, el EEE, el Reino Unido y Suiza",
+      "desc": "Shih Shiang Jih, que opera como ALU Studio en Taiwán, es el responsable del tratamiento que describe esta política. Contacto: alustudio14@gmail.com.",
+      "items": [
+        "Base jurídica: nos basamos en nuestros intereses legítimos (art. 6.1.f del RGPD): entregar y proteger el sitio web, contar las visitas, detectar fallos, entender cómo se usa la app y responder a tus mensajes. En el Reino Unido se aplican las mismas disposiciones del RGPD del Reino Unido, y en Suiza, la Ley federal de protección de datos.",
+        "Transferencias: envías tus datos directamente a nosotros, en Taiwán, que no cuenta con una decisión de adecuación de la UE, el Reino Unido ni Suiza; allí leemos los mensajes. Nuestros proveedores Cloudflare (el sitio web) y Google (Firebase, Gmail) tratan datos en Estados Unidos y en otros países donde operan. Están certificados en el Marco de Privacidad de Datos UE-EE. UU., su Extensión para el Reino Unido y el Marco de Privacidad de Datos Suiza-EE. UU.",
+        "Tus derechos: puedes pedir el acceso a tus datos personales, su rectificación o supresión, la limitación de su tratamiento o una copia en un formato portable. Escríbenos; respondemos dentro del plazo que permite la ley y te avisamos si necesitamos más tiempo.",
+        "Derecho de oposición: puedes oponerte en cualquier momento al tratamiento basado en nuestros intereses legítimos. Escríbenos y dejaremos de tratarlos, salvo que tengamos motivos imperiosos para continuar.",
+        "Ninguna ley ni contrato te obliga a facilitarnos datos, pero sin ellos no podemos responder a una solicitud.",
+        "Reclamaciones: puedes reclamar ante nosotros o ante una autoridad de protección de datos: en el EEE, la del lugar donde vives, trabajas o crees que se produjo la infracción; en el Reino Unido, la Information Commissioner's Office (ICO); en Suiza, el Comisionado Federal de Protección de Datos e Información (FDPIC)."
+      ]
     },
     "changes": {
       "title": "Cambios en esta política",
-      "desc": "Si realizamos cambios importantes, le notificaremos a través de una actualización de la app."
+      "desc": "Si realizamos cambios importantes en esta Política de privacidad, te avisaremos a través de una actualización de la app. Te recomendamos revisar esta política periódicamente."
     },
     "contact": {
       "title": "Contacto",
-      "desc": "Si tiene preguntas sobre esta Política de Privacidad, contáctenos en:"
+      "desc": "Si tienes preguntas o sugerencias sobre esta Política de privacidad, contáctanos en:"
     },
-    "meta_description": "Cómo trata Sotto sus datos: qué se recopila, cómo se almacenan y qué opciones tiene."
+    "meta_description": "Cómo trata Sotto tus datos: qué se recopila, cómo se almacena y qué opciones tienes."
   },
   "terms": {
     "title": "Términos de Uso",

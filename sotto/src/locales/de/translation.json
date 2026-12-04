@@ -117,12 +117,12 @@
     "copyright": "ALU Studio. Alle Rechte vorbehalten."
   },
   "privacy": {
-    "title": "Datenschutzerklärung",
-    "effective_date": "Gültig ab: 30. April 2026",
-    "intro": "ALU Studio (\"wir\") hat Sotto (die \"App\") entwickelt. Diese Datenschutzerklärung erklärt, wie wir mit Ihren Informationen umgehen. Wir glauben, dass Datenschutz ein Grundrecht ist, und Sotto wurde von Grund auf zum Schutz Ihrer Privatsphäre entwickelt.",
+    "title": "Datenschutzrichtlinie",
+    "effective_date": "Gültig ab: 4. Dezember 2026",
+    "intro": "ALU Studio (\"wir\", \"unser\" oder \"uns\") hat Sotto (die \"App\") entwickelt. Diese Datenschutzrichtlinie erklärt, wie wir mit deinen Informationen umgehen, wenn du unsere App nutzt. Wir glauben, dass Datenschutz ein Grundrecht ist, und Sotto wurde von Grund auf zum Schutz deiner Privatsphäre entwickelt.",
     "local_storage": {
-      "title": "Wie Ihre Daten gespeichert werden",
-      "desc": "Sotto speichert alle Ihre Daten lokal auf Ihrem Gerät. Wir laden Ihre Daten nicht auf Server hoch. Informationen, die Sie in der App eingeben:",
+      "title": "Wie deine Daten gespeichert werden",
+      "desc": "Sotto speichert alle deine Daten lokal auf deinem Gerät. Wir laden deine Daten nicht auf Server hoch. Informationen, die du in der App eingibst:",
       "items": [
         "Kontaktnamen, Fotos und Beschreibungen",
         "Körpermaße (Größe, Gewicht, Brust, Taille usw.)",
@@ -132,61 +132,82 @@
     },
     "no_collection": {
       "title": "Informationen, die wir nicht erheben",
-      "desc": "Sotto erhebt, überträgt oder teilt keine Ihrer persönlichen Inhalte:",
+      "desc": "Sotto erhebt, überträgt oder teilt keine deiner persönlichen Inhalte:",
       "items": [
-        "Erhebung personenbezogener Daten",
+        "Nach deinem Namen, deiner E-Mail-Adresse oder einem Konto fragen",
         "Standortverfolgung",
         "Verwendung von Werbe-SDKs",
-        "Weitergabe Ihrer persönlichen Inhalte (Kontakte, Messdaten, Notizen) an Dritte",
+        "Weitergabe deiner persönlichen Inhalte (Kontakte, Messdaten, Notizen) an Dritte",
         "Verwendung von Cookies oder Tracking-Technologien"
       ]
     },
     "biometric": {
       "title": "Biometrische Authentifizierung",
-      "desc": "Sotto bietet eine optionale App-Sperre mit Face ID oder Touch ID. Biometrische Daten werden ausschließlich von Apples LocalAuthentication-Framework verarbeitet und in der Secure Enclave Ihres Geräts gespeichert."
+      "desc": "Sotto bietet eine optionale App-Sperre mit Face ID oder Touch ID. Biometrische Daten werden ausschließlich von Apples LocalAuthentication-Framework verarbeitet und in der Secure Enclave deines Geräts gespeichert. Wir können auf biometrische Daten weder zugreifen noch sie erheben oder speichern."
     },
     "icloud": {
       "title": "iCloud-Backup",
-      "desc": "Bei aktiviertem iCloud-Backup können Ihre Gerätedaten in Apples iCloud-Backups enthalten sein. Dies unterliegt Apples Datenschutzrichtlinie."
+      "desc": "Bei aktiviertem iCloud-Backup können deine Gerätedaten in Apples iCloud-Backups enthalten sein. Dies unterliegt Apples Datenschutzrichtlinie. Du kannst das in den iCloud-Einstellungen deines Geräts verwalten."
     },
     "analytics": {
       "title": "Analyse & Absturzmeldungen",
       "desc": "Sotto verwendet Firebase Analytics und Firebase Crashlytics von Google, um die App-Nutzung zu verstehen und Abstürze zu identifizieren und zu beheben. Diese Dienste erheben:",
       "items": [
-        "Anonyme Nutzungsdaten (z.B. verwendete Funktionen, Sitzungsdauer)",
+        "Nutzungsdaten (z. B. verwendete Funktionen, Sitzungsdauer)",
         "Absturzberichte (z.B. Stack-Traces, Gerätemodell, OS-Version)",
         "Geräteinformationen (z.B. Gerätetyp, Betriebssystem, App-Version)",
-        "Eine zufällig generierte Instanz-ID (nicht mit Ihrer Identität verknüpft)"
+        "Eine zufällig generierte Installations-ID, die weder mit deinem Namen noch mit deinen Kontaktdaten verknüpft ist"
       ],
-      "note": "Diese Daten sind anonym und enthalten keine persönlichen Inhalte, die Sie in der App eingeben (wie Kontakte, Messdaten oder Notizen). Weitere Informationen finden Sie in der Datenschutzrichtlinie von Google: https://policies.google.com/privacy."
+      "note": "Diese Daten sind weder mit deinem Namen noch mit deinen Kontaktdaten verknüpft und enthalten keine persönlichen Inhalte, die du in der App eingibst (wie Kontakte, Messdaten oder Notizen). Weitere Informationen findest du in der Datenschutzrichtlinie von Google: https://policies.google.com/privacy."
     },
     "data_deletion": {
       "title": "Datenlöschung",
-      "intro": "Alle persönlichen Daten in Sotto – Kontaktprofile, Messdaten, Notizen, benutzerdefinierte Felder, Einstellungen und OAuth-Tokens – werden ausschließlich auf Ihrem Gerät gespeichert. Unsere Server erhalten diese Daten zu keinem Zeitpunkt.",
-      "how_title": "So löschen Sie alle Ihre Daten",
-      "how_desc": "Deinstallieren Sie Sotto oder verwenden Sie \"App-Daten löschen\" in den Systemeinstellungen Ihres Geräts. Diese Aktion ist unwiderruflich.",
-      "analytics_title": "Von Firebase Analytics erhobene anonyme Statistiken",
-      "analytics_desc": "Die Install-ID ist eine anonyme Kennung, die bei jeder Installation zufällig generiert wird. Sie ist weder mit Ihrem Google-Konto noch mit persönlichen Informationen verknüpft. Durch die Deinstallation der App wird diese ID ungültig; bei einer Neuinstallation wird eine neue generiert. Zuvor erfasste Ereignisse werden von Google nach 14 Monaten automatisch gelöscht.",
-      "backup_title": "Cloud-Backup-Dateien (falls Sie Backups aktiviert haben)",
-      "backup_desc": "Backup-Dateien werden in Ihrem eigenen Google Drive- oder Dropbox-Konto gespeichert. Um sie zu löschen, entfernen Sie die Dateien direkt im jeweiligen Dienst."
+      "intro": "Alle persönlichen Daten in Sotto – Kontaktprofile, Messdaten, Notizen, benutzerdefinierte Felder, Einstellungen und OAuth-Tokens – werden ausschließlich auf deinem Gerät gespeichert. Unsere Server erhalten diese Daten zu keinem Zeitpunkt.",
+      "how_title": "So löschst du alle deine Daten",
+      "how_desc": "Deinstalliere Sotto oder verwende \"App-Daten löschen\" in den Systemeinstellungen deines Geräts. Diese Aktion ist unwiderruflich.",
+      "analytics_title": "Von Firebase Analytics erhobene Statistiken",
+      "analytics_desc": "Die Installations-ID wird bei jeder Installation zufällig generiert und ist weder mit deinem Google-Konto noch mit persönlichen Informationen verknüpft. Durch die Deinstallation der App wird diese ID ungültig; bei einer Neuinstallation wird eine neue generiert. Zuvor erfasste Ereignisse werden von Google nach 2 Monaten automatisch gelöscht, die mit der Installations-ID verknüpften Daten 14 Monate nach der letzten Aktivität. Absturzberichte in Firebase Crashlytics werden nach 90 Tagen gelöscht.",
+      "backup_title": "Cloud-Backup-Dateien (falls du Backups aktiviert hast)",
+      "backup_desc": "Backup-Dateien werden in deinem eigenen Google Drive- oder Dropbox-Konto gespeichert. Um sie zu löschen, entferne die Dateien direkt im jeweiligen Dienst."
     },
     "third_party": {
       "title": "Drittanbieterdienste",
-      "desc": "Sotto integriert ausschließlich Firebase Analytics und Firebase Crashlytics von Google für anonyme Nutzungsanalysen und Absturzmeldungen. Keine weiteren Drittanbieterdienste werden verwendet. Alle Kernfunktionen der App funktionieren ohne Internetverbindung."
+      "desc": "Sotto integriert ausschließlich Firebase Analytics und Firebase Crashlytics von Google für Nutzungsanalysen und Absturzmeldungen. Es werden keine weiteren Drittanbieterdienste verwendet. Alle Kernfunktionen der App funktionieren ohne Internetverbindung."
     },
     "children": {
       "title": "Datenschutz für Kinder",
-      "desc": "Sotto erhebt keine persönlichen Daten von Kindern. Die von Firebase erhobenen anonymen Analysedaten identifizieren keine einzelnen Nutzer gleich welchen Alters."
+      "desc": "Sotto erhebt keine persönlichen Daten von Kindern. Die von Firebase erhobenen Analysedaten sind mit dem Namen und den Kontaktdaten niemandes verknüpft, gleich welchen Alters."
+    },
+    "website": {
+      "title": "Diese Website",
+      "desc": "Diese Richtlinie gilt auch für alu-studio.com, die Website, auf der du dich gerade befindest. Die Website setzt keine Cookies und zeigt keine Werbung. Einige Seiten speichern deine Anzeigeeinstellungen, etwa Sprache, Design oder Währung, im lokalen Speicher deines Browsers; sie bleiben auf deinem Gerät und werden nicht an uns gesendet.",
+      "items": [
+        "Hosting: Cloudflare liefert die Website aus. Um jede Seite auszuliefern und die Website vor Angriffen zu schützen, verarbeitet Cloudflare deine IP-Adresse und die technischen Angaben, die dein Browser mit der Anfrage sendet.",
+        "Statistik: Außerhalb der EU zählt Cloudflare Web Analytics Seitenaufrufe und misst, wie schnell Seiten laden. Dabei werden keine Cookies verwendet, nichts auf deinem Gerät gespeichert und du wirst von einem Besuch zum nächsten nicht wiedererkannt. Cloudflare bewahrt die einzelnen Messwerte sieben Tage lang auf und danach nur noch Summen; wir sehen Summen wie Seitenaufrufe, verweisende Websites, Länder, Browser und Ladezeiten der letzten sechs Monate. Besuche aus der EU werden nicht gemessen.",
+        "E-Mail: Wenn du uns schreibst, erhalten wir deine E-Mail-Adresse und deine Nachricht und verwenden sie nur, um dir zu antworten. Wir bewahren die Unterhaltung nur so lange auf, wie wir sie zur Bearbeitung deiner Anfrage brauchen. Unsere E-Mails laufen über Gmail von Google."
+      ]
+    },
+    "gdpr": {
+      "title": "Für Nutzerinnen und Nutzer in der EU, im EWR, im Vereinigten Königreich und in der Schweiz",
+      "desc": "Verantwortlich für die in dieser Richtlinie beschriebene Verarbeitung ist Shih Shiang Jih, der in Taiwan unter dem Namen ALU Studio tätig ist. Kontakt: alustudio14@gmail.com.",
+      "items": [
+        "Rechtsgrundlage: Wir stützen uns auf unsere berechtigten Interessen (Art. 6 Abs. 1 lit. f DSGVO): die Website bereitzustellen und abzusichern, Besuche zu zählen, Abstürze zu finden, zu verstehen, wie die App genutzt wird, und deine Nachrichten zu beantworten. Im Vereinigten Königreich gelten dieselben Bestimmungen der UK GDPR, in der Schweiz das Bundesgesetz über den Datenschutz.",
+        "Übermittlungen: Du sendest deine Daten direkt an uns in Taiwan; für Taiwan liegt kein Angemessenheitsbeschluss der EU, des Vereinigten Königreichs oder der Schweiz vor. Wir lesen Nachrichten dort. Unsere Dienstleister Cloudflare (die Website) und Google (Firebase, Gmail) verarbeiten Daten in den USA und in anderen Ländern, in denen sie tätig sind. Sie sind unter dem EU-U.S. Data Privacy Framework, dessen UK-Erweiterung und dem Swiss-U.S. Data Privacy Framework zertifiziert.",
+        "Deine Rechte: Du kannst Auskunft über deine personenbezogenen Daten verlangen, ihre Berichtigung oder Löschung, eine Einschränkung der Verarbeitung oder eine Kopie in einem übertragbaren Format. Schreib uns; wir antworten innerhalb der gesetzlich zulässigen Frist und sagen dir Bescheid, falls wir länger brauchen.",
+        "Widerspruchsrecht: Du kannst jederzeit der Verarbeitung widersprechen, die auf unseren berechtigten Interessen beruht. Schreib uns, und wir hören damit auf, es sei denn, wir haben zwingende Gründe, sie fortzusetzen.",
+        "Kein Gesetz und kein Vertrag verpflichtet dich, uns Daten zu geben, aber ohne sie können wir eine Anfrage nicht beantworten.",
+        "Beschwerden: Du kannst dich bei uns oder bei einer Datenschutzbehörde beschweren: im EWR bei der Behörde an deinem Wohn- oder Arbeitsort oder dem Ort, an dem der Verstoß deiner Meinung nach stattgefunden hat; im Vereinigten Königreich beim Information Commissioner's Office (ICO); in der Schweiz beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB)."
+      ]
     },
     "changes": {
       "title": "Änderungen",
-      "desc": "Bei wesentlichen Änderungen dieser Datenschutzerklärung werden wir Sie über ein App-Update informieren."
+      "desc": "Bei wesentlichen Änderungen dieser Datenschutzrichtlinie werden wir dich über ein App-Update informieren. Wir empfehlen dir, diese Richtlinie regelmäßig zu lesen."
     },
     "contact": {
       "title": "Kontakt",
-      "desc": "Bei Fragen zu dieser Datenschutzerklärung kontaktieren Sie uns unter:"
+      "desc": "Bei Fragen oder Vorschlägen zu dieser Datenschutzrichtlinie erreichst du uns unter:"
     },
-    "meta_description": "Wie Sotto mit Ihren Daten umgeht: was erhoben wird, wie die Daten gespeichert werden und welche Wahlmöglichkeiten Sie haben."
+    "meta_description": "Wie Sotto mit deinen Daten umgeht: was erhoben wird, wie die Daten gespeichert werden und welche Wahlmöglichkeiten du hast."
   },
   "terms": {
     "title": "Nutzungsbedingungen",
