@@ -212,14 +212,14 @@
   "terms": {
     "title": "Nutzungsbedingungen",
     "effective_date": "Gültig ab: 30. April 2026",
-    "intro": "Willkommen bei Sotto. Bitte lesen Sie diese Nutzungsbedingungen sorgfältig. Durch Herunterladen, Installieren oder Nutzen von Sotto stimmen Sie diesen Bedingungen zu.",
+    "intro": "Willkommen bei Sotto. Bitte lies diese Nutzungsbedingungen sorgfältig durch, bevor du die App nutzt. Durch das Herunterladen, Installieren oder Nutzen von Sotto erklärst du dich mit diesen Bedingungen einverstanden.",
     "license": {
       "title": "Nutzungslizenz",
-      "desc": "ALU Studio gewährt Ihnen eine eingeschränkte, nicht-exklusive, nicht übertragbare Lizenz zur Nutzung von Sotto auf Ihrem persönlichen Gerät. Nur für persönliche, nicht-kommerzielle Nutzung."
+      "desc": "ALU Studio gewährt dir eine eingeschränkte, nicht-exklusive, nicht übertragbare Lizenz, Sotto auf deinem persönlichen Gerät zu nutzen. Diese Lizenz gilt ausschließlich für die persönliche, nicht-kommerzielle Nutzung."
     },
     "restrictions": {
       "title": "Einschränkungen",
-      "desc": "Sie stimmen zu, Folgendes nicht zu tun:",
+      "desc": "Wenn du die App nutzt, erklärst du dich damit einverstanden, Folgendes nicht zu tun:",
       "items": [
         "Reverse Engineering, Dekompilierung oder Disassemblierung der App",
         "Änderung, Übersetzung oder Erstellung abgeleiteter Werke",
@@ -228,28 +228,28 @@
       ]
     },
     "user_data": {
-      "title": "Ihre Daten",
-      "desc": "Alle persönlichen Inhalte, die Sie in Sotto eingeben (Kontakte, Messdaten, Notizen), werden nur auf Ihrem Gerät gespeichert und liegen in Ihrer Verantwortung. Bei Löschung der App gehen alle Daten unwiderruflich verloren, sofern kein iCloud-Backup vorhanden ist. Anonyme Nutzungsanalysen und Absturzberichte werden zur Verbesserung der App an Firebase-Server gesendet."
+      "title": "Deine Daten",
+      "desc": "Alle persönlichen Inhalte, die du in Sotto eingibst (Kontakte, Messdaten, Notizen), werden nur auf deinem Gerät gespeichert und liegen in deiner alleinigen Verantwortung. Wenn du die App löschst oder ihre Daten löschst, gehen alle gespeicherten Informationen unwiderruflich verloren, sofern du kein iCloud-Backup hast. Wir können keine Daten für dich wiederherstellen. Anonyme Nutzungsanalysen und Absturzberichte werden an Firebase-Server gesendet, damit wir die App verbessern können."
     },
     "updates": {
       "title": "App-Updates",
-      "desc": "Wir können von Zeit zu Zeit Updates bereitstellen, um Funktionen zu verbessern, Fehler zu beheben oder die Sicherheit zu erhöhen."
+      "desc": "Wir können von Zeit zu Zeit Updates bereitstellen, um Funktionen zu verbessern, Fehler zu beheben oder die Sicherheit zu erhöhen. Für das beste Nutzungserlebnis empfehlen wir dir, die App auf dem neuesten Stand zu halten."
     },
     "disclaimer": {
       "title": "Haftungsausschluss",
-      "desc": "Sotto wird \"wie besehen\" ohne jegliche Gewährleistung bereitgestellt. Wir garantieren keinen unterbrechungsfreien oder fehlerfreien Betrieb."
+      "desc": "Sotto wird „wie besehen“ ohne jegliche ausdrückliche oder stillschweigende Gewährleistung bereitgestellt. Wir garantieren nicht, dass die App ununterbrochen oder fehlerfrei funktioniert. Soweit gesetzlich zulässig, haften wir nicht für direkte, indirekte, zufällige oder Folgeschäden, die aus der Nutzung der App entstehen."
     },
     "liability": {
       "title": "Haftungsbeschränkung",
-      "desc": "Die Haftung von ALU Studio für Schäden aus der Nutzung der App ist auf den von Ihnen für die App gezahlten Betrag beschränkt."
+      "desc": "Die Haftung von ALU Studio für Schäden, die aus der Nutzung der App oder der Unfähigkeit, sie zu nutzen, entstehen, übersteigt in keinem Fall den Betrag, den du für die App bezahlt hast. Dazu zählen unter anderem Datenverlust, Schäden an deinem Gerät oder sonstige Verluste."
     },
     "changes": {
       "title": "Änderungen",
-      "desc": "Wir behalten uns das Recht vor, diese Nutzungsbedingungen jederzeit zu ändern. Geänderte Bedingungen treten mit Veröffentlichung auf dieser Seite sofort in Kraft."
+      "desc": "Wir behalten uns das Recht vor, diese Nutzungsbedingungen jederzeit zu ändern. Geänderte Bedingungen treten mit Veröffentlichung auf dieser Seite sofort in Kraft. Wenn du die App weiterhin nutzt, akzeptierst du damit die überarbeiteten Bedingungen."
     },
     "contact": {
       "title": "Kontakt",
-      "desc": "Bei Fragen zu diesen Nutzungsbedingungen kontaktieren Sie uns unter:"
+      "desc": "Wenn du Fragen zu diesen Nutzungsbedingungen hast, kontaktiere uns unter:"
     },
     "meta_description": "Nutzungsbedingungen für Sotto, die App für Notizen zu Menschen von Alu Studio."
   },

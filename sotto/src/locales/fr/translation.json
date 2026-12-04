@@ -117,12 +117,12 @@
     "copyright": "ALU Studio. Tous droits réservés."
   },
   "privacy": {
-    "title": "Politique de Confidentialité",
+    "title": "Politique de confidentialité",
     "effective_date": "Date d’effet : 4 décembre 2026",
-    "intro": "ALU Studio (« nous ») a développé Sotto (l'« App »). Cette Politique de Confidentialité explique comment nous traitons vos informations. Nous croyons que la vie privée est un droit fondamental, et Sotto est conçu dès l'origine pour protéger la vôtre.",
+    "intro": "ALU Studio (« nous ») a développé Sotto (l’« App »). Cette politique de confidentialité explique comment nous traitons vos informations lorsque vous utilisez notre app. Nous croyons que la vie privée est un droit fondamental, et Sotto est conçu dès l’origine pour protéger la vôtre.",
     "local_storage": {
       "title": "Comment vos données sont stockées",
-      "desc": "Sotto stocke toutes vos données localement sur votre appareil. Nous ne téléchargeons rien sur aucun serveur. Les informations saisies incluent :",
+      "desc": "Sotto stocke toutes vos données localement sur votre appareil. Nous ne téléchargeons vos données sur aucun serveur. Les informations que vous saisissez dans l’app incluent :",
       "items": [
         "Noms, photos et descriptions des contacts",
         "Mensurations (taille, poids, tour de poitrine, etc.)",
@@ -143,11 +143,11 @@
     },
     "biometric": {
       "title": "Authentification biométrique",
-      "desc": "Sotto propose un verrouillage optionnel via Face ID ou Touch ID. Les données biométriques sont gérées par le framework LocalAuthentication d'Apple et stockées dans l'enclave sécurisée de votre appareil."
+      "desc": "Sotto propose une fonction de verrouillage de l’app facultative utilisant Face ID ou Touch ID. Les données biométriques sont entièrement gérées par le framework LocalAuthentication d’Apple et stockées dans l’enclave sécurisée de votre appareil. Nous ne pouvons accéder à aucune donnée biométrique, ni la collecter ou la stocker."
     },
     "icloud": {
       "title": "Sauvegarde iCloud",
-      "desc": "Si la sauvegarde iCloud est activée, les données de votre appareil peuvent être incluses dans les sauvegardes Apple. Ceci est régi par la politique de confidentialité d'Apple."
+      "desc": "Si la sauvegarde iCloud est activée, les données de votre appareil peuvent être incluses dans les sauvegardes iCloud d’Apple. Cela relève de la politique de confidentialité d’Apple, et non de celle de notre app. Vous pouvez gérer ce réglage dans les réglages iCloud de votre appareil."
     },
     "analytics": {
       "title": "Analyse et rapports de plantage",
@@ -201,11 +201,11 @@
     },
     "changes": {
       "title": "Modifications",
-      "desc": "En cas de modifications importantes, nous vous informerons via une mise à jour de l'app."
+      "desc": "En cas de modifications importantes de cette politique de confidentialité, nous vous en informerons via une mise à jour de l’app. Nous vous encourageons à consulter régulièrement cette politique."
     },
     "contact": {
       "title": "Contact",
-      "desc": "Pour toute question concernant cette Politique de Confidentialité, contactez-nous à :"
+      "desc": "Pour toute question ou suggestion concernant cette politique de confidentialité, contactez-nous à :"
     },
     "meta_description": "Comment Sotto traite vos données : ce qui est collecté, comment c'est stocké et les choix qui vous appartiennent."
   },
