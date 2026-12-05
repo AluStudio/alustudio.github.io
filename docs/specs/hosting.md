@@ -23,7 +23,7 @@ read_when:
 1. `http` 或 `www` → 單一 301 到 `https://alu-studio.com`，保留 path + query。兩件事合成一跳，因為舊網域 301 落地在 `http://`（見下節），分兩跳會多一次 redirect。
 2. `/` → 301 到 `/home/`。
 3. 已退役且被索引過的頁面 → 301 到取代它的頁面（`MOVED_PATHS`）。移除任何已索引的 slug 都要在這裡加一筆。
-4. 其餘交給 `env.ASSETS.fetch()`。
+4. 其餘交給 `env.ASSETS.fetch()`。assets binding 對少了結尾斜線的 route 回 307 補上斜線（`html_handling` 預設的 auto-trailing-slash），Worker 把它改成 301，保留 query：307 是暫時性的，Google 會讓無斜線的來源 URL 留在索引裡跟 canonical 分曝光（2026-12 的 GSC 有 60 個無斜線 URL 出現在搜尋結果）。
 5. Asset 404 → 回 `404.html` 的 body + 真正的 404 status。不做 SPA fallback：每個合法 route 都有實體 `index.html`，fallback 只會產生空白的 200 汙染索引。
 6. 每個回應補 headers：hashed asset `immutable` 一年、HTML `no-cache`、`nosniff` / `Referrer-Policy` / `X-Frame-Options: DENY`。
 

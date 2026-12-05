@@ -8,7 +8,8 @@
  *      preserved (upgrades http, and folds www into the apex host).
  *   2. / -> /home/, 301 (root landing redirect), and retired page URLs ->
  *      their replacement page, 301 (MOVED_PATHS).
- *   3. Everything else -> served from the ASSETS binding (the `_site/` build).
+ *   3. Everything else -> served from the ASSETS binding (the `_site/` build);
+ *      its 307 that adds a missing trailing slash becomes a 301.
  *   4. Asset 404 -> real 404.html body, real 404 status (no client-side
  *      redirect script — replaces the old GitHub Pages 404.html SPA-fallback
  *      hack, which is no longer needed now that every route has a real
@@ -79,6 +80,16 @@ export default {
 
     // 3. static assets
     const assetResponse = await env.ASSETS.fetch(request);
+
+    // The binding adds a missing trailing slash with a 307, and Google keeps
+    // the slashless source URL in its index behind a temporary redirect.
+    if (assetResponse.status === 307) {
+      const location = new URL(assetResponse.headers.get("location"), url);
+      if (location.pathname === `${url.pathname}/`) {
+        url.pathname = location.pathname;
+        return Response.redirect(url.toString(), 301);
+      }
+    }
 
     // 4. true 404 (assets binding returns 404 with no useful body for
     //    unmatched paths; not_found_handling is intentionally left unset

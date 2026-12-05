@@ -18,6 +18,11 @@ function mockEnv() {
     ASSETS: {
       async fetch(reqOrUrl) {
         const url = new URL(typeof reqOrUrl === "string" || reqOrUrl instanceof URL ? reqOrUrl : reqOrUrl.url);
+        // The assets binding's default auto-trailing-slash answers a directory
+        // path without its slash with a 307 to the slash form.
+        if (url.pathname === "/home") {
+          return new Response(null, { status: 307, headers: { location: "/home/" } });
+        }
         if (url.pathname === "/home/") {
           return new Response("<html>home</html>", { status: 200, headers: { "content-type": "text/html" } });
         }
@@ -120,6 +125,13 @@ test("withdrawn German guide -> German home 301", async () => {
   const res = await worker.fetch(req, mockEnv(), {});
   assert.equal(res.status, 301);
   assert.equal(res.headers.get("location"), "https://alu-studio.com/dingpos/de/");
+});
+
+test("route without trailing slash -> slash form 301, not the assets binding's 307", async () => {
+  const req = new Request("https://alu-studio.com/home?x=1");
+  const res = await worker.fetch(req, mockEnv(), {});
+  assert.equal(res.status, 301);
+  assert.equal(res.headers.get("location"), "https://alu-studio.com/home/?x=1");
 });
 
 test("known route served with HTML no-cache header", async () => {
