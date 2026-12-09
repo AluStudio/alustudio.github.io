@@ -1,8 +1,8 @@
 // Babbby guides — English content pack, the source every translated language
-// is generated from (`npm run l10n -- babbby apply <code>`). Every language's
+// is generated from (`l10n babbby apply <code>`). Every language's
 // pack lists the same slugs in the same order (checked by
 // scripts/copy-spa-pages.js); zh-Hant is written by the owner and zh-Hans is
-// generated from it (scripts/gen-zh-hans.mjs).
+// generated from it (`l10n zh-hans`).
 //
 // Article: { slug, title, summary, content, related }
 //   title    — the page h1 and <title>, phrased the way parents search in that language

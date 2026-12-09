@@ -24,7 +24,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { homedir } from "node:os";
 import { fileURLToPath } from "node:url";
-import { parseStrings } from "../../scripts/l10n.mjs";
+import { parseStrings } from "../../scripts/strings.mjs";
 import {
   AGE_RANGES,
   LIBRARY_CELLS,

@@ -475,7 +475,7 @@ validateGuideLinks();
 // Two pages introducing themselves identically are a duplicate-content signal,
 // even across languages. zh-Hans is generated from zh-Hant, so a zh-Hant title
 // with no character that converts comes out identical — give that entry a
-// mainland wording in OVERRIDES (scripts/gen-zh-hans.mjs).
+// mainland wording in `overrides` (l10n/zh-hans/dingpos.json).
 function validateUniqueMeta() {
   const errors = [];
   for (const field of ["title", "description"]) {

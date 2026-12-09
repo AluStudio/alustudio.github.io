@@ -18,7 +18,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { homedir } from "node:os";
 import { fileURLToPath } from "node:url";
-import { parseStrings } from "../../scripts/l10n.mjs";
+import { parseStrings } from "../../scripts/strings.mjs";
 import { SCENE_PROMPT_IDS, SCENE_STRING_KEYS, placeholders } from "../src/data/scenes/keys.js";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));

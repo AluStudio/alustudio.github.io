@@ -50,8 +50,8 @@ jobs:
           path: ~/.cache/puppeteer
           key: puppeteer-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
 
-      # Root deps: the shared-script tests need opencc-js, the prerender needs
-      # puppeteer.
+      # Root deps: the prerender needs puppeteer. The l10n gates (`l10n check`,
+      # `l10n zh-hans --check`) run locally only: the engine lives in ~/.pi.
       - name: Install root deps
         run: npm ci
 
