@@ -1,6 +1,6 @@
 // Sotto guides — English content pack. Every language's pack lists the same
 // slugs in the same order (checked by scripts/copy-spa-pages.js); zh-Hans is
-// generated from zh-Hant (scripts/gen-zh-hans.mjs).
+// generated from zh-Hant (`l10n zh-hans`).
 //
 // Article: { slug, title, summary, content, related }
 //   title    — the page h1 and <title>, phrased the way people search in that language

@@ -248,7 +248,7 @@ const pages = LOCALES.flatMap((locale) =>
 // Two pages introducing themselves identically are a duplicate-content signal,
 // even across languages. zh-Hans is generated from zh-Hant, so a zh-Hant title
 // with no character that converts comes out identical — give that entry a
-// mainland wording in the Sotto overrides of scripts/gen-zh-hans.mjs.
+// mainland wording in `overrides` (l10n/zh-hans/sotto.json).
 // Every description is hand-written, so one over the limit is a copy error to
 // fix at the source, not a string to cut here.
 function validatePageMeta() {

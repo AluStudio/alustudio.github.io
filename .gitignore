@@ -34,5 +34,5 @@ dist-ssr
 .pi/skills/seo*/
 .pi/agents/seo-*.md
 
-# zh-Hans review packets (scripts/gen-zh-hans.mjs)
+# Scratch output: l10n packets and outputs, zh-Hans review packets, guide drafts
 .logs/

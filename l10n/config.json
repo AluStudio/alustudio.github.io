@@ -1,0 +1,333 @@
+{
+  "version": 1,
+  "surfaces": {
+    "dingpos": {
+      "sourceLang": "en",
+      "registry": "dingpos/l10n/languages.json",
+      "contract": ".pi/l10n/dingpos.md",
+      "manifest": {
+        "path": "dingpos/l10n/manifest/{code}.json",
+        "layout": "flat",
+        "doc": "Per translation unit, the hash of the en text the {code} translation was made from. Written by `npm run l10n -- dingpos apply {code}`; do not edit."
+      },
+      "generatedNote": "Generated from en and the {code} translations by scripts/l10n.mjs. Do not edit: translate through `npm run l10n -- dingpos sync {code}`, then `npm run l10n -- dingpos apply {code}`.",
+      "logs": ".logs/l10n/dingpos",
+      "appRepo": {
+        "name": "DingPOS",
+        "path": "~/Developer/alustudio/DingPOS",
+        "strings": "DesignSystem/Sources/Resources/Strings/{code}.lproj/Localizable.strings",
+        "glossary": "l10n/glossary/{code}.md"
+      },
+      "glossary": {
+        "path": "dingpos/l10n/glossary/{code}.md",
+        "template": "dingpos/l10n/glossary/_template.md",
+        "rewrites": [
+          {
+            "pattern": "^# Site glossary template",
+            "replacement": "# Site glossary — {label} ({code})"
+          },
+          {
+            "pattern": "^`npm run l10n -- [a-z]+ new <code>` copies this file.*$",
+            "flags": "m",
+            "replacement": "Copied from `_template.md`. The {code} translator fills it before translating any packet, and the reviewer holds every {code} value to it."
+          },
+          {
+            "literal": "<code>",
+            "replacement": "{code}"
+          }
+        ]
+      },
+      "bundle": {
+        "maxUnits": 5,
+        "tables": [
+          "ui"
+        ]
+      },
+      "progress": {
+        "env": "ALUSTUDIO_SITE_L10N_STATE",
+        "dir": "~/.local/state/alustudio-site-l10n",
+        "path": "{surface}/progress.json",
+        "reports": "{surface}/reports/{code}.md"
+      },
+      "tables": [
+        {
+          "adapter": "i18next-json",
+          "path": "dingpos/src/locales/{code}/translation.json",
+          "segments": {
+            "standalone": [
+              "pricing",
+              "privacy",
+              "terms"
+            ],
+            "prefix": "ui-",
+            "other": "ui-site"
+          },
+          "mayBeEmpty": "_(before|after)$"
+        },
+        {
+          "adapter": "js-pack",
+          "path": "dingpos/src/data/faq/articles.{code}.js",
+          "textFields": [
+            "label",
+            "question",
+            "keywords",
+            "text",
+            "items",
+            "alt",
+            "caption"
+          ],
+          "freeLengthFields": [
+            "keywords"
+          ],
+          "lists": [
+            {
+              "name": "categories",
+              "kind": "cat",
+              "key": "key",
+              "segment": "faq-{key}"
+            },
+            {
+              "name": "articles",
+              "kind": "faq",
+              "key": "slug",
+              "segment": "faq-{category}"
+            }
+          ]
+        }
+      ],
+      "zhHans": {
+        "from": "zh-Hant",
+        "to": "zh-Hans",
+        "opencc": {
+          "from": "twp",
+          "to": "cn"
+        },
+        "data": "l10n/zh-hans/dingpos.json",
+        "note": "Generated from zh-Hant by scripts/gen-zh-hans.mjs. Do not edit: change the zh-Hant source or the script, then run `npm run zh-hans`.",
+        "packIds": {
+          "articles": "faq:{key}",
+          "categories": "faq:category:{key}"
+        },
+        "review": {
+          "path": ".logs/zh-hans-review-{surface}.json",
+          "base": "origin/main"
+        }
+      }
+    },
+    "sotto": {
+      "sourceLang": "en",
+      "registry": "sotto/l10n/languages.json",
+      "contract": ".pi/l10n/sotto.md",
+      "manifest": {
+        "path": "sotto/l10n/manifest/{code}.json",
+        "layout": "flat",
+        "doc": "Per translation unit, the hash of the en text the {code} translation was made from. Written by `npm run l10n -- sotto apply {code}`; do not edit."
+      },
+      "generatedNote": "Generated from en and the {code} translations by scripts/l10n.mjs. Do not edit: translate through `npm run l10n -- sotto sync {code}`, then `npm run l10n -- sotto apply {code}`.",
+      "logs": ".logs/l10n/sotto",
+      "appRepo": {
+        "name": "Sotto",
+        "path": "~/Developer/alustudio/sotto",
+        "strings": "sotto-ios/Targets/Sotto/Resources/{code}.lproj/Localizable.strings",
+        "glossary": null
+      },
+      "glossary": {
+        "path": "sotto/l10n/glossary/{code}.md",
+        "template": "sotto/l10n/glossary/_template.md",
+        "rewrites": [
+          {
+            "pattern": "^# Site glossary template",
+            "replacement": "# Site glossary — {label} ({code})"
+          },
+          {
+            "pattern": "^`npm run l10n -- [a-z]+ new <code>` copies this file.*$",
+            "flags": "m",
+            "replacement": "Copied from `_template.md`. The {code} translator fills it before translating any packet, and the reviewer holds every {code} value to it."
+          },
+          {
+            "literal": "<code>",
+            "replacement": "{code}"
+          }
+        ]
+      },
+      "bundle": {
+        "maxUnits": 5,
+        "tables": [
+          "ui"
+        ]
+      },
+      "progress": {
+        "env": "ALUSTUDIO_SITE_L10N_STATE",
+        "dir": "~/.local/state/alustudio-site-l10n",
+        "path": "{surface}/progress.json",
+        "reports": "{surface}/reports/{code}.md"
+      },
+      "tables": [
+        {
+          "adapter": "i18next-json",
+          "path": "sotto/src/locales/{code}/translation.json",
+          "segments": {
+            "standalone": [
+              "privacy",
+              "terms"
+            ],
+            "prefix": "ui-",
+            "other": "ui-site"
+          }
+        },
+        {
+          "adapter": "js-pack",
+          "path": "sotto/src/data/guides/guides.{code}.js",
+          "textFields": [
+            "title",
+            "summary",
+            "text",
+            "items",
+            "head",
+            "rows",
+            "alt",
+            "caption"
+          ],
+          "maxLength": {
+            "summary": 160
+          },
+          "lists": [
+            {
+              "name": "articles",
+              "kind": "guide",
+              "key": "slug",
+              "segment": "guide-{slug}"
+            }
+          ],
+          "shared": {
+            "file": "sotto/src/data/guides/ring-sizes.js",
+            "exports": [
+              "RING_SIZE_ROWS"
+            ]
+          }
+        }
+      ],
+      "zhHans": {
+        "from": "zh-Hant",
+        "to": "zh-Hans",
+        "opencc": {
+          "from": "twp",
+          "to": "cn"
+        },
+        "data": "l10n/zh-hans/sotto.json",
+        "note": "Generated from zh-Hant by scripts/gen-zh-hans.mjs. Do not edit: change the zh-Hant source or the script, then run `npm run zh-hans`.",
+        "packIds": {
+          "articles": "guide:{key}"
+        },
+        "review": {
+          "path": ".logs/zh-hans-review-{surface}.json",
+          "base": "origin/main"
+        }
+      }
+    },
+    "babbby": {
+      "sourceLang": "en",
+      "registry": "babbby/l10n/languages.json",
+      "contract": ".pi/l10n/babbby.md",
+      "manifest": {
+        "path": "babbby/l10n/manifest/{code}.json",
+        "layout": "flat",
+        "doc": "Per translation unit, the hash of the en text the {code} translation was made from. Written by `npm run l10n -- babbby apply {code}`; do not edit."
+      },
+      "generatedNote": "Generated from en and the {code} translations by scripts/l10n.mjs. Do not edit: translate through `npm run l10n -- babbby sync {code}`, then `npm run l10n -- babbby apply {code}`.",
+      "logs": ".logs/l10n/babbby",
+      "appRepo": {
+        "name": "Babbby",
+        "path": "~/Developer/alustudio/babbby-ios",
+        "strings": "babbby/Babbby/Resources/{code}.lproj/Localizable.strings",
+        "glossary": "l10n/glossary/{code}.md"
+      },
+      "glossary": {
+        "path": "babbby/l10n/glossary/{code}.md",
+        "template": "babbby/l10n/glossary/_template.md",
+        "rewrites": [
+          {
+            "pattern": "^# Site glossary template",
+            "replacement": "# Site glossary — {label} ({code})"
+          },
+          {
+            "pattern": "^`npm run l10n -- [a-z]+ new <code>` copies this file.*$",
+            "flags": "m",
+            "replacement": "Copied from `_template.md`. The {code} translator fills it before translating any packet, and the reviewer holds every {code} value to it."
+          },
+          {
+            "literal": "<code>",
+            "replacement": "{code}"
+          }
+        ]
+      },
+      "bundle": {
+        "maxUnits": 5,
+        "tables": [
+          "ui"
+        ]
+      },
+      "progress": {
+        "env": "ALUSTUDIO_SITE_L10N_STATE",
+        "dir": "~/.local/state/alustudio-site-l10n",
+        "path": "{surface}/progress.json",
+        "reports": "{surface}/reports/{code}.md"
+      },
+      "tables": [
+        {
+          "adapter": "i18next-json",
+          "path": "babbby/src/locales/{code}/translation.json",
+          "segments": {
+            "standalone": [
+              "privacy_policy",
+              "terms",
+              "faq"
+            ],
+            "prefix": "ui-",
+            "other": "ui-site"
+          }
+        },
+        {
+          "adapter": "js-pack",
+          "path": "babbby/src/data/guides/guides.{code}.js",
+          "textFields": [
+            "title",
+            "summary",
+            "text",
+            "items",
+            "alt",
+            "caption"
+          ],
+          "maxLength": {
+            "summary": 160
+          },
+          "lists": [
+            {
+              "name": "articles",
+              "kind": "guide",
+              "key": "slug",
+              "segment": "guide-{slug}"
+            }
+          ]
+        }
+      ],
+      "zhHans": {
+        "from": "zh-Hant",
+        "to": "zh-Hans",
+        "opencc": {
+          "from": "twp",
+          "to": "cn"
+        },
+        "data": "l10n/zh-hans/babbby.json",
+        "note": "Generated from zh-Hant by scripts/gen-zh-hans.mjs. Do not edit: change the zh-Hant source or the script, then run `npm run zh-hans`.",
+        "packIds": {
+          "articles": "guide:{key}"
+        },
+        "review": {
+          "path": ".logs/zh-hans-review-{surface}.json",
+          "base": "origin/main"
+        }
+      }
+    }
+  }
+}
