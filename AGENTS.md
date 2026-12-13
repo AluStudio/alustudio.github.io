@@ -135,8 +135,4 @@ Three globally installed skills are off in this repo only, since it has no iOS o
 
 ## Linear
 
-Tickets for this repo: label `fe` on team `OH`. Narrow to one sub-site by adding its product label (`--label pikgeon` / `babbby` / `sotto`; repeated `--label` is ANDed).
-
-```bash
-LINEAR_API_KEY="$(cat ~/.config/linear/api_key)" linear issue query --team OH --label fe
-```
+Label `fe`; add the sub-site's product label (`pikgeon` / `babbby` / `sotto`) to narrow.
