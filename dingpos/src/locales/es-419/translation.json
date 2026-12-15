@@ -416,12 +416,12 @@
   },
   "privacy": {
     "title": "Política de privacidad",
-    "meta_description": "Cómo trata tus datos DingPOS, el POS para iPad que funciona sin conexión: los registros de tu negocio se quedan en tu dispositivo y los respaldos opcionales van solo a tu propia cuenta en la nube.",
+    "meta_description": "Cómo trata tus datos DingPOS, el POS para iPad que funciona sin conexión: los registros de tu negocio se quedan en tu dispositivo, los respaldos opcionales van solo a tu propia cuenta en la nube y el Asistente de IA opcional envía a su proveedor de IA únicamente lo que tú eliges.",
     "effective_date": "Fecha de entrada en vigor: 4 de diciembre de 2026",
     "intro": "ALU Studio («nosotros») desarrolló DingPOS («la app»). DingPOS es un punto de venta creado con la privacidad como base: los datos de tu negocio te pertenecen. Esta Política de privacidad explica cómo tratamos tu información cuando usas la app.",
     "local_storage": {
       "title": "Cómo se almacenan tus datos",
-      "desc": "DingPOS guarda todos los datos de tu negocio localmente en tu dispositivo. A menos que actives el respaldo en la nube o nos envíes un informe de soporte, estos datos nunca salen de tu dispositivo. Los datos que creas en la app incluyen:",
+      "desc": "DingPOS guarda todos los datos de tu negocio localmente en tu dispositivo. A menos que actives el respaldo en la nube, nos envíes un informe de soporte o uses el Asistente de IA, estos datos nunca salen de tu dispositivo. Los datos que creas en la app incluyen:",
       "items": [
         "Ajustes de la tienda (nombre, moneda, tasa de impuesto, logotipo)",
         "Datos de productos (nombre, precio, costo, código de barras, foto, categoría, variantes, stock)",
@@ -436,17 +436,30 @@
     },
     "no_collection": {
       "title": "Lo que no recopilamos",
-      "desc": "El contenido de tu negocio se queda en tu dispositivo. Aparte de un informe de soporte que decidas enviar (ver más abajo), no hacemos lo siguiente:",
+      "desc": "El contenido de tu negocio se queda en tu dispositivo. Aparte de un informe de soporte que decidas enviar y de las tareas del Asistente de IA que decidas ejecutar (ver más abajo), no hacemos lo siguiente:",
       "items": [
         "Recopilar tus datos de productos, pedidos, clientes o membresías",
         "Intervenir en ningún flujo de pago ni manejar información de tarjetas de crédito (la app no procesa pagos reales con tarjeta)",
         "Rastrear tu ubicación ni rastrearte en las apps y los sitios web de otras empresas",
-        "Vender tus datos ni compartir los datos de tu negocio con ningún tercero"
+        "Vender tus datos ni compartir los datos de tu negocio con ningún tercero, salvo el proveedor de IA que lee los documentos que envías a través del Asistente de IA"
       ]
     },
     "camera": {
       "title": "Cámara y fotos",
-      "desc": "DingPOS solicita acceso a la cámara solo cuando usas de forma activa «escanear código de barras» o «tomar foto del producto». El reconocimiento de códigos de barras y las fotos se procesan localmente en tu dispositivo y nunca se suben a nuestros servidores. Las fotos de productos solo se escriben en tu propia cuenta en la nube como parte de un respaldo, si activas el respaldo en la nube."
+      "desc": "DingPOS solicita acceso a la cámara solo cuando usas de forma activa «escanear código de barras», «tomar foto del producto» o el escaneo de documentos del Asistente de IA. El reconocimiento de códigos de barras y las fotos de productos se procesan localmente en tu dispositivo y nunca se suben a nuestros servidores; las fotos de productos solo se escriben en tu propia cuenta en la nube como parte de un respaldo, si lo activas. Las fotos de documentos que envías al Asistente de IA se tratan como se describe en «Asistente de IA (opcional)»."
+    },
+    "ai_assistant": {
+      "title": "Asistente de IA (opcional)",
+      "desc": "El Asistente de IA convierte fotos de la nota de entrega o la factura de un proveedor en un borrador de orden de compra para que lo revises. Permanece desactivado en cada iPad hasta que aceptes en Ajustes › Asistente de IA, y no se envía nada antes de que aceptes, si rechazas o después de que retires tu consentimiento.",
+      "sends": "Cuando ejecutas una tarea, la app envía lo siguiente, a través de nuestro servidor, a Anthropic, el proveedor de IA que lee los documentos:",
+      "items": [
+        "Las fotos de documentos que eliges (hasta cinco por tarea), sin la ubicación ni ningún otro metadato de la foto",
+        "El texto que escribes para la tarea",
+        "Los datos de la tienda que la IA consulta para hacer coincidir el documento: nombres e identificadores fiscales de proveedores, nombres de productos, códigos de barras, opciones y costos, y lo que compraste recientemente a ese proveedor"
+      ],
+      "not_sent": "Nunca se envían clientes, pedidos, registros de miembros ni datos de pago. La IA solo puede leer; no se guarda nada en tu tienda hasta que revises el borrador y lo guardes tú mismo.",
+      "server": "Nuestro servidor solo transmite las fotos y el texto, y no los conserva. Registra únicamente datos de uso —qué instalación o suscripción ejecutó una tarea, el número de pasos, la cantidad de procesamiento de IA utilizada, su costo, los tiempos y los códigos de error— para contar los créditos de IA y mantener el servicio dentro del presupuesto. Para asegurar que los créditos de IA solo los use la app genuina de DingPOS, la app utiliza App Attest de Apple; nuestro servidor guarda el identificador de clave resultante junto con el registro de la instalación.",
+      "deletion": "La app solicita a Anthropic que elimine las fotos de una tarea cuando guardas el borrador, abandonas o eliminas la tarea, o retiras tu consentimiento; las fotos que no alcancen a eliminarse con esa solicitud ya no se pueden usar después de 7 días. Anthropic trata los datos que recibe conforme a sus términos comerciales, que no permiten entrenar sus modelos con ellos; consulta https://www.anthropic.com/legal/commercial-terms. Las tareas sin terminar se conservan solo en el iPad, no forman parte de los respaldos en la nube y se eliminan después de 7 días o cuando se restaura un respaldo."
     },
     "subscription": {
       "title": "Suscripción y compras",
@@ -477,7 +490,7 @@
     },
     "retention": {
       "title": "Cuánto tiempo conservamos los datos",
-      "desc": "La copia de la base de datos, las fotos y los videos de un informe de soporte se eliminan a los 30 días; el texto del informe se conserva hasta que nos pidas eliminarlo. Los eventos de la app en nuestro servidor se conservan durante 180 días y después solo como totales diarios; los registros de compra se conservan mientras los necesitemos para la facturación y la contabilidad. El registro de la instalación y los identificadores de atribución de anuncios se conservan hasta que nos pidas eliminarlos. Los informes de fallos se eliminan a los 90 días. Firebase Analytics elimina los eventos a los 14 meses y los datos vinculados al identificador de la instalación 14 meses después de su última actividad."
+      "desc": "La copia de la base de datos, las fotos y los videos de un informe de soporte se eliminan a los 30 días; el texto del informe se conserva hasta que nos pidas eliminarlo. Los eventos de la app en nuestro servidor se conservan durante 180 días y después solo como totales diarios; los registros de compra se conservan mientras los necesitemos para la facturación y la contabilidad. El registro de la instalación y los identificadores de atribución de anuncios se conservan hasta que nos pidas eliminarlos. Los informes de fallos se eliminan a los 90 días. Firebase Analytics elimina los eventos a los 14 meses y los datos vinculados al identificador de la instalación 14 meses después de su última actividad. Los registros de uso del Asistente de IA se conservan mientras los necesitemos para los créditos, la facturación y la contabilidad; no contienen fotos ni texto."
     },
     "website": {
       "title": "Este sitio web",
@@ -492,8 +505,8 @@
       "title": "Para usuarios de la UE, el EEE, el Reino Unido y Suiza",
       "desc": "Shih Shiang Jih, que opera como ALU Studio en Taiwán, es el responsable del tratamiento que describe esta política. Contacto: alustudio14@gmail.com. Los registros de clientes incluidos en un informe de soporte son la excepción: la tienda sigue siendo responsable de ellos, y nosotros los usamos únicamente por cuenta de la tienda para resolver el problema reportado.",
       "items": [
-        "Base jurídica: verificamos tu suscripción y respondemos a tus informes de soporte para cumplir nuestro contrato contigo (art. 6, apartado 1, letra b del RGPD). Todo lo demás se basa en nuestros intereses legítimos (art. 6, apartado 1, letra f del RGPD): entregar y proteger el sitio web, contar las visitas, detectar fallos, entender cómo se usa la app, saber qué anuncios nos traen suscriptores y responder otros mensajes. En el Reino Unido se aplican las mismas disposiciones del RGPD del Reino Unido, y en Suiza, la Ley Federal de Protección de Datos.",
-        "Transferencias: tú nos envías tus datos directamente a Taiwán, que no cuenta con una decisión de adecuación de la UE, del Reino Unido ni de Suiza; allí leemos los mensajes y los informes de soporte. Nuestros proveedores Cloudflare (el sitio web, nuestro servidor y su almacenamiento), Google (Firebase, Gmail) y Slack (un aviso breve cuando llega un informe de soporte) procesan datos en Estados Unidos y en otros países donde operan. Están certificados en el Marco de Privacidad de Datos UE-EE. UU., su Extensión para el Reino Unido y el Marco de Privacidad de Datos Suiza-EE. UU.",
+        "Base jurídica: verificamos tu suscripción y respondemos a tus informes de soporte para cumplir nuestro contrato contigo (art. 6, apartado 1, letra b del RGPD). Lo que envías a través del Asistente de IA se procesa con tu consentimiento (art. 6, apartado 1, letra a del RGPD), que puedes retirar en cualquier momento en Ajustes › Asistente de IA; retirarlo no afecta a las tareas ya ejecutadas. Todo lo demás se basa en nuestros intereses legítimos (art. 6, apartado 1, letra f del RGPD): entregar y proteger el sitio web, contar las visitas, detectar fallos, entender cómo se usa la app, saber qué anuncios nos traen suscriptores y responder otros mensajes. En el Reino Unido se aplican las mismas disposiciones del RGPD del Reino Unido, y en Suiza, la Ley Federal de Protección de Datos.",
+        "Transferencias: tú nos envías tus datos directamente a Taiwán, que no cuenta con una decisión de adecuación de la UE, del Reino Unido ni de Suiza; allí leemos los mensajes y los informes de soporte. Nuestros proveedores Cloudflare (el sitio web, nuestro servidor y su almacenamiento), Google (Firebase, Gmail) y Slack (un aviso breve cuando llega un informe de soporte) procesan datos en Estados Unidos y en otros países donde operan. Están certificados en el Marco de Privacidad de Datos UE-EE. UU., su Extensión para el Reino Unido y el Marco de Privacidad de Datos Suiza-EE. UU. Cuando usas el Asistente de IA, Anthropic procesa los datos en Estados Unidos como nuestro encargado del tratamiento. Anthropic no está certificado en estos marcos, por lo que nuestro contrato con esa empresa usa las cláusulas contractuales tipo de la UE, con los anexos para el Reino Unido y Suiza.",
         "Tus derechos: puedes solicitar el acceso a tus datos personales, su rectificación o supresión, la limitación de su tratamiento o una copia en un formato portátil. Escríbenos; respondemos dentro del plazo que permite la ley y te avisamos si necesitamos más tiempo.",
         "Derecho de oposición: puedes oponerte en cualquier momento al tratamiento basado en nuestros intereses legítimos. Escríbenos y dejaremos de tratarlos, salvo que tengamos motivos legítimos imperiosos para continuar.",
         "Ninguna ley te obliga a darnos datos, pero sin ellos no podemos verificar una suscripción ni responder a una solicitud.",
