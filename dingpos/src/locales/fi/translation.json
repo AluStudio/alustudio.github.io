@@ -421,7 +421,7 @@
     "intro": "ALU Studio (”me”) on kehittänyt DingPOS-sovelluksen (”sovellus”). DingPOS on kassajärjestelmä, jonka lähtökohta on tietosuoja – liiketoimintatietosi kuuluvat sinulle. Tässä tietosuojakäytännössä kerromme, miten käsittelemme tietojasi, kun käytät sovellusta.",
     "local_storage": {
       "title": "Miten tietosi tallennetaan",
-      "desc": "DingPOS tallentaa kaikki liiketoimintatietosi paikallisesti laitteellesi. Ellet ota pilvivarmuuskopiointia käyttöön, lähetä meille ongelmailmoitusta tai käytä tekoälyavustajaa, nämä tiedot eivät koskaan poistu laitteeltasi. Sovelluksessa luomiasi tietoja ovat:",
+      "desc": "DingPOS tallentaa kaikki liiketoimintatietosi paikallisesti laitteellesi. Ellet ota pilvivarmuuskopiointia käyttöön, lähetä meille tukiraporttia tai käytä tekoälyavustajaa, nämä tiedot eivät koskaan poistu laitteeltasi. Sovelluksessa luomiasi tietoja ovat:",
       "items": [
         "Myymälän asetukset (myymälän nimi, valuutta, veroprosentti, logo)",
         "Tuotetiedot (nimi, hinta, omakustannushinta, viivakoodi, kuva, luokka, variantit, varasto)",
@@ -436,7 +436,7 @@
     },
     "no_collection": {
       "title": "Mitä emme kerää",
-      "desc": "Liiketoimintasisältösi pysyy laitteellasi. Lukuun ottamatta ongelmailmoitusta, jonka itse päätät lähettää, ja tekoälyavustajan tehtäviä, jotka itse päätät ajaa (katso alla), emme:",
+      "desc": "Liiketoimintasisältösi pysyy laitteellasi. Lukuun ottamatta tukiraporttia, jonka itse päätät lähettää, ja tekoälyavustajan tehtäviä, jotka itse päätät suorittaa (katso alla), emme:",
       "items": [
         "Kerää tuote-, tilaus-, asiakas- tai kanta-asiakastietojasi",
         "Käsittele maksuliikennettä tai luottokorttitietoja (sovellus ei käsittele varsinaisia korttimaksuja)",
@@ -450,7 +450,7 @@
     },
     "ai_assistant": {
       "title": "Tekoälyavustaja (valinnainen)",
-      "desc": "Tekoälyavustaja muuttaa toimittajan lähetysluettelon tai laskun valokuvat ostotilausluonnokseksi, jonka tarkistat. Se pysyy pois päältä jokaisella iPadilla, kunnes annat suostumuksesi siellä kohdassa Asetukset › Tekoälyavustaja. Mitään ei lähetetä ennen suostumustasi, jos kieltäydyt tai kun peruutat suostumuksen.",
+      "desc": "Tekoälyavustaja muuttaa toimittajan lähetteen tai laskun valokuvat ostotilausluonnokseksi, jonka tarkistat. Se pysyy pois päältä jokaisella iPadilla, kunnes annat suostumuksesi siellä kohdassa Asetukset › Tekoälyavustaja. Mitään ei lähetetä ennen suostumustasi, jos kieltäydyt tai kun peruutat suostumuksen.",
       "sends": "Kun ajat tehtävän, sovellus lähettää palvelimemme kautta Anthropicille, asiakirjat lukevalle tekoälypalveluntarjoajalle, seuraavat tiedot:",
       "items": [
         "Valitsemasi asiakirjakuvat (enintään viisi tehtävää kohden), joista on poistettu sijainti ja kaikki muut valokuvan metatiedot",

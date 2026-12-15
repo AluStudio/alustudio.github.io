@@ -436,7 +436,7 @@
     },
     "no_collection": {
       "title": "Ce que nous ne collectons pas",
-      "desc": "Le contenu de votre commerce reste sur votre appareil. À l’exception d’un rapport d’assistance que vous choisissez d’envoyer et des tâches de l’assistant IA que vous choisissez de lancer (voir ci-dessous), nous ne faisons pas ceci :",
+      "desc": "Le contenu de votre commerce reste sur votre appareil. À l’exception d’un rapport d’assistance que vous choisissez d’envoyer et des tâches de l’assistant IA que vous choisissez de lancer (voir ci-dessous), nous ne faisons rien de ce qui suit :",
       "items": [
         "Collecter vos données de produits, de commandes, de clients ou de fidélité",
         "Intervenir dans un flux de paiement ou accéder à des informations de carte bancaire (l’application ne traite pas les paiements par carte)",

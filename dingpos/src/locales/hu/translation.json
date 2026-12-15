@@ -455,7 +455,7 @@
       "items": [
         "az Ön által kiválasztott dokumentumfotók (feladatonként legfeljebb öt), a helyadatok és minden más fotó-metaadat eltávolításával",
         "a feladathoz Ön által beírt szöveg",
-        "az üzlet azon adatai, amelyeket az AI a dokumentum egyeztetéséhez lekérdez: a beszállítók nevei és adószámai, a termékek nevei, vonalkódjai, változatai és költségei, valamint az, amit legutóbb ettől a beszállítótól vásárolt"
+        "az üzlet azon adatai, amelyeket az AI a dokumentum egyeztetéséhez lekérdez: a beszállítók nevei és adószámai, a termékek nevei, vonalkódjai, változatjellemzői és költségei, valamint az, amit legutóbb ettől a beszállítótól vásárolt"
       ],
       "not_sent": "A vevők, a rendelések, a tagi adatok és a fizetési adatok soha nem kerülnek elküldésre. Az AI csak olvasni tud; semmi sem kerül mentésre az üzletében, amíg Ön át nem nézi a tervezetet, és saját maga el nem menti.",
       "server": "A szerverünk továbbítja a fotókat és a szöveget, de nem őrzi meg őket. Kizárólag használati adatokat rögzít – hogy melyik telepítés vagy előfizetés futtatott feladatot, a lépések számát, a felhasznált AI-feldolgozás mennyiségét, annak költségét, az időzítést és a hibakódokat –, hogy az AI-kreditek elszámolhatók legyenek, és a szolgáltatás a költségkereten belül maradjon. Annak biztosítására, hogy az AI-krediteket csak a valódi DingPOS alkalmazás használja, az alkalmazás az Apple App Attest szolgáltatását használja; a szerverünk az ebből származó kulcsazonosítót a telepítési rekorddal együtt tárolja.",

@@ -446,7 +446,7 @@
     },
     "camera": {
       "title": "Fotocamera e foto",
-      "desc": "DingPOS richiede l'accesso alla fotocamera solo quando usi attivamente «scansiona codice a barre», «scatta foto del prodotto» o la scansione dei documenti dell'Assistente IA. Il riconoscimento dei codici a barre e le foto dei prodotti vengono elaborati in locale sul tuo dispositivo e non vengono mai caricati sui nostri server; le foto dei prodotti vengono scritte nel tuo account cloud solo come parte di un backup, se lo attivi. Le foto dei documenti che invii all'Assistente IA vengono gestite come descritto in «Assistente IA (facoltativo)»."
+      "desc": "DingPOS richiede l'accesso alla fotocamera solo quando usi attivamente «scansiona codice a barre», «scatta foto del prodotto» o la scansione dei documenti dell'Assistente IA. Il riconoscimento dei codici a barre e le foto dei prodotti vengono elaborati in locale sul tuo dispositivo e non vengono mai caricati sui nostri server; le foto dei prodotti vengono salvate nel tuo account cloud solo come parte di un backup, se lo attivi. Le foto dei documenti che invii all'Assistente IA vengono gestite come descritto in «Assistente IA (facoltativo)»."
     },
     "ai_assistant": {
       "title": "Assistente IA (facoltativo)",
@@ -457,7 +457,7 @@
         "Il testo che scrivi per l'attività",
         "I dati del negozio che l'IA consulta per abbinarli al documento: nomi e partite IVA dei fornitori, nomi dei prodotti, codici a barre, opzioni e costi, e ciò che hai acquistato di recente da quel fornitore"
       ],
-      "not_sent": "Clienti, ordini, schede dei clienti fedeltà e dati di pagamento non vengono mai inviati. L'IA può solo leggere; nulla viene salvato nel tuo negozio finché non controlli la bozza e la salvi tu stesso.",
+      "not_sent": "Clienti, ordini, schede dei clienti iscritti al programma fedeltà e dati di pagamento non vengono mai inviati. L'IA può solo leggere; nulla viene salvato nel tuo negozio finché non controlli la bozza e la salvi tu stesso.",
       "server": "Il nostro server fa solo da tramite per foto e testo e non li conserva. Registra soltanto i dati di utilizzo — quale installazione o abbonamento ha eseguito un'attività, il numero di passaggi, la quantità di elaborazione IA usata, il relativo costo, i tempi e i codici di errore — per conteggiare i crediti IA e mantenere il servizio entro il budget. Per assicurarci che i crediti IA siano usati solo dalla vera app DingPOS, l'app usa App Attest di Apple; il nostro server conserva l'identificatore della chiave risultante insieme al record dell'installazione.",
       "deletion": "L'app chiede ad Anthropic di eliminare le foto di un'attività quando salvi la bozza, abbandoni o elimini l'attività oppure revochi il consenso; le foto che sfuggono a questa richiesta non possono più essere usate dopo 7 giorni. Anthropic tratta i dati che riceve secondo i propri termini commerciali, che non consentono di usarli per addestrare i suoi modelli; vedi https://www.anthropic.com/legal/commercial-terms. Le attività non completate restano solo sull'iPad, non fanno parte dei backup nel cloud e vengono eliminate dopo 7 giorni o quando viene ripristinato un backup."
     },

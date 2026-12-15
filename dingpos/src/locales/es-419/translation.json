@@ -446,7 +446,7 @@
     },
     "camera": {
       "title": "Cámara y fotos",
-      "desc": "DingPOS solicita acceso a la cámara solo cuando usas de forma activa «escanear código de barras», «tomar foto del producto» o el escaneo de documentos del Asistente de IA. El reconocimiento de códigos de barras y las fotos de productos se procesan localmente en tu dispositivo y nunca se suben a nuestros servidores; las fotos de productos solo se escriben en tu propia cuenta en la nube como parte de un respaldo, si lo activas. Las fotos de documentos que envías al Asistente de IA se tratan como se describe en «Asistente de IA (opcional)»."
+      "desc": "DingPOS solicita acceso a la cámara solo cuando usas de forma activa «escanear código de barras», «tomar foto del producto» o el escaneo de documentos del Asistente de IA. El reconocimiento de códigos de barras y las fotos de productos se procesan localmente en tu dispositivo y nunca se suben a nuestros servidores; las fotos de productos solo se guardan en tu propia cuenta en la nube como parte de un respaldo, si lo activas. Las fotos de documentos que envías al Asistente de IA se tratan como se describe en «Asistente de IA (opcional)»."
     },
     "ai_assistant": {
       "title": "Asistente de IA (opcional)",
