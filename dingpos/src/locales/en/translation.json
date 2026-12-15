@@ -415,12 +415,12 @@
   },
   "privacy": {
     "title": "Privacy Policy",
-    "meta_description": "How DingPOS, the offline-first iPad POS, handles your data: business records stay on your device, and optional backups go only to your own cloud account.",
+    "meta_description": "How DingPOS, the offline-first iPad POS, handles your data: business records stay on your device, optional backups go only to your own cloud account, and the optional AI Assistant sends only what you choose to its AI provider.",
     "effective_date": "Effective date: December 4, 2026",
     "intro": "ALU Studio (\"we\") developed DingPOS (\"the app\"). DingPOS is a point of sale built with privacy at its core — your business data belongs to you. This Privacy Policy explains how we handle your information when you use the app.",
     "local_storage": {
       "title": "How your data is stored",
-      "desc": "DingPOS stores all of your business data locally on your device. Unless you enable cloud backup or send us a support report, this data never leaves your device. The data you create in the app includes:",
+      "desc": "DingPOS stores all of your business data locally on your device. Unless you enable cloud backup, send us a support report, or use the AI Assistant, this data never leaves your device. The data you create in the app includes:",
       "items": [
         "Store settings (store name, currency, tax rate, logo)",
         "Product data (name, price, cost, barcode, photo, category, variants, stock)",
@@ -435,17 +435,30 @@
     },
     "no_collection": {
       "title": "What we do not collect",
-      "desc": "Your business content stays on your device. Apart from a support report you choose to send (see below), we do not:",
+      "desc": "Your business content stays on your device. Apart from a support report you choose to send and the AI Assistant tasks you choose to run (see below), we do not:",
       "items": [
         "Collect your product, order, customer, or membership data",
         "Touch any payment flow or credit card information (the app does not process actual card payments)",
         "Track your location, or track you across other companies' apps and websites",
-        "Sell your data, or share your business data with any third party"
+        "Sell your data, or share your business data with any third party other than the AI provider that reads the documents you send through the AI Assistant"
       ]
     },
     "camera": {
       "title": "Camera & photos",
-      "desc": "DingPOS requests camera access only when you actively use \"scan barcode\" or \"take a product photo\". Barcode recognition and photos are processed locally on your device and are never uploaded to our servers. Product photos are only written to your own cloud account as part of a backup, if you enable cloud backup."
+      "desc": "DingPOS requests camera access only when you actively use \"scan barcode\", \"take a product photo\", or the AI Assistant's document scan. Barcode recognition and product photos are processed locally on your device and are never uploaded to our servers; product photos are only written to your own cloud account as part of a backup, if you enable it. Document photos you send to the AI Assistant are handled as described in \"AI Assistant (optional)\"."
+    },
+    "ai_assistant": {
+      "title": "AI Assistant (optional)",
+      "desc": "The AI Assistant turns photos of a supplier's delivery note or invoice into a purchase order draft for you to check. It stays off on each iPad until you agree there in Settings › AI Assistant, and nothing is sent before you agree, if you decline, or after you withdraw.",
+      "sends": "When you run a task, the app sends the following through our server to Anthropic, the AI provider that reads the documents:",
+      "items": [
+        "The document photos you choose (up to five per task), with location and all other photo metadata removed",
+        "The text you type for the task",
+        "The store data the AI looks up to match the document: supplier names and tax IDs, product names, barcodes, options and costs, and what you recently bought from that supplier"
+      ],
+      "not_sent": "Customers, orders, member records and payment details are never sent. The AI can only read; nothing is saved to your store until you review the draft and save it yourself.",
+      "server": "Our server passes the photos and text through and does not keep them. It records only usage data — which installation or subscription ran a task, the number of steps, the amount of AI processing used, its cost, timing and error codes — to count AI credits and keep the service within budget. To make sure AI credits are used only by the genuine DingPOS app, the app uses Apple's App Attest; our server keeps the resulting key identifier with the installation record.",
+      "deletion": "The app asks Anthropic to delete a task's photos when you save the draft, abandon or delete the task, or withdraw your consent; photos that miss that request can no longer be used after 7 days. Anthropic handles the data it receives under its commercial terms, which do not allow training its models on it; see https://www.anthropic.com/legal/commercial-terms. Unfinished tasks are kept only on the iPad, are not part of cloud backups, and are deleted after 7 days or when a backup is restored."
     },
     "subscription": {
       "title": "Subscription & purchases",
@@ -476,7 +489,7 @@
     },
     "retention": {
       "title": "How long we keep data",
-      "desc": "The database copy, photos and video in a support report are deleted after 30 days; the text of the report is kept until you ask us to delete it. App events on our server are kept for 180 days and then only as daily totals; purchase records are kept as long as we need them for billing and accounting. The installation record and ad attribution identifiers are kept until you ask us to delete them. Crash reports are deleted after 90 days. Firebase Analytics deletes events after 14 months and the data linked to the installation identifier 14 months after its last activity."
+      "desc": "The database copy, photos and video in a support report are deleted after 30 days; the text of the report is kept until you ask us to delete it. App events on our server are kept for 180 days and then only as daily totals; purchase records are kept as long as we need them for billing and accounting. The installation record and ad attribution identifiers are kept until you ask us to delete them. Crash reports are deleted after 90 days. Firebase Analytics deletes events after 14 months and the data linked to the installation identifier 14 months after its last activity. AI Assistant usage records are kept as long as we need them for credits, billing and accounting; they contain no photos or text."
     },
     "website": {
       "title": "This website",
@@ -491,8 +504,8 @@
       "title": "For users in the EU, EEA, UK and Switzerland",
       "desc": "Shih Shiang Jih, trading as ALU Studio in Taiwan, is the controller for the processing this policy describes. Contact: alustudio14@gmail.com. The customer records inside a support report are the exception: the shop remains responsible for them, and we use them only on the shop's behalf to solve the reported problem.",
       "items": [
-        "Legal basis: we verify your subscription and answer your support reports to perform our contract with you (Art. 6(1)(b) GDPR). Everything else rests on our legitimate interests (Art. 6(1)(f) GDPR): delivering and securing the website, counting visits, finding crashes, understanding how the app is used, learning which of our ads bring subscribers, and answering other messages. In the UK the same provisions of the UK GDPR apply, and in Switzerland the Federal Act on Data Protection.",
-        "Transfers: you send your data directly to us in Taiwan, which has no adequacy decision from the EU, the UK or Switzerland; we read messages and support reports there. Our providers Cloudflare (the website, our server and its storage), Google (Firebase, Gmail) and Slack (a short notice when a support report arrives) process data in the United States and other countries where they operate. They are certified under the EU–U.S. Data Privacy Framework, its UK Extension and the Swiss–U.S. Data Privacy Framework.",
+        "Legal basis: we verify your subscription and answer your support reports to perform our contract with you (Art. 6(1)(b) GDPR). What you send through the AI Assistant is processed on your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time in Settings › AI Assistant; withdrawing does not affect tasks already run. Everything else rests on our legitimate interests (Art. 6(1)(f) GDPR): delivering and securing the website, counting visits, finding crashes, understanding how the app is used, learning which of our ads bring subscribers, and answering other messages. In the UK the same provisions of the UK GDPR apply, and in Switzerland the Federal Act on Data Protection.",
+        "Transfers: you send your data directly to us in Taiwan, which has no adequacy decision from the EU, the UK or Switzerland; we read messages and support reports there. Our providers Cloudflare (the website, our server and its storage), Google (Firebase, Gmail) and Slack (a short notice when a support report arrives) process data in the United States and other countries where they operate. They are certified under the EU–U.S. Data Privacy Framework, its UK Extension and the Swiss–U.S. Data Privacy Framework. When you use the AI Assistant, Anthropic processes the data in the United States as our processor. Anthropic is not certified under these frameworks, so our contract with it uses the EU standard contractual clauses, with the UK and Swiss addenda.",
         "Your rights: you can ask for access to your personal data, its correction or deletion, a restriction of its processing, or a copy in a portable format. Write to us; we answer within the time the law allows and tell you if we need longer.",
         "Right to object: you can object at any time to processing that rests on our legitimate interests. Write to us and we will stop unless we have compelling reasons to continue.",
         "No law requires you to give us data, but without it we cannot verify a subscription or answer a request.",
