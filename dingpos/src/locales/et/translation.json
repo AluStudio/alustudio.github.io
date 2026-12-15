@@ -416,12 +416,12 @@
   },
   "privacy": {
     "title": "Privaatsuspoliitika",
-    "meta_description": "Kuidas DingPOS, ilma internetita töötav iPadi kassarakendus, sinu andmeid käsitleb: ärikirjed jäävad sinu seadmesse ja valikuline varundus liigub ainult sinu enda pilvekontole.",
+    "meta_description": "Kuidas DingPOS, ilma internetita töötav iPadi kassarakendus, sinu andmeid käsitleb: ärikirjed jäävad sinu seadmesse, valikuline varundus liigub ainult sinu enda pilvekontole ja valikuline tehisintellekti assistent saadab oma tehisintellekti pakkujale ainult selle, mille sa ise valid.",
     "effective_date": "Jõustumiskuupäev: 4. detsember 2026",
     "intro": "ALU Studio („meie“) töötas välja rakenduse DingPOS („rakendus“). DingPOS on kassasüsteem, mille keskmes on privaatsus – sinu äriandmed kuuluvad sinule. See privaatsuspoliitika selgitab, kuidas me sinu teavet rakenduse kasutamisel käsitleme.",
     "local_storage": {
       "title": "Kuidas sinu andmeid salvestatakse",
-      "desc": "DingPOS salvestab kõik sinu äriandmed kohalikult sinu seadmesse. Kui sa pilvevarundust ise sisse ei lülita ega meile tugiaruannet ei saada, need andmed seadmest ei lahku. Rakenduses loodud andmed hõlmavad järgmist:",
+      "desc": "DingPOS salvestab kõik sinu äriandmed kohalikult sinu seadmesse. Kui sa pilvevarundust ise sisse ei lülita, meile tugiaruannet ei saada ega tehisintellekti assistenti ei kasuta, need andmed seadmest ei lahku. Rakenduses loodud andmed hõlmavad järgmist:",
       "items": [
         "Poe seaded (poe nimi, valuuta, maksumäär, logo)",
         "Tootandmed (nimi, hind, omahind, vöötkood, foto, kategooria, variandid, laoseis)",
@@ -436,17 +436,30 @@
     },
     "no_collection": {
       "title": "Mida me ei kogu",
-      "desc": "Sinu äriandmed jäävad sinu seadmesse. Peale tugiaruande, mille sa ise saata otsustad (vt allpool), me:",
+      "desc": "Sinu äriandmed jäävad sinu seadmesse. Peale tugiaruande, mille sa ise saata otsustad, ja tehisintellekti assistendi ülesannete, mille sa ise käivitad (vt allpool), me:",
       "items": [
         "ei kogu sinu toote-, müügi-, kliendi- ega liikmeandmeid;",
         "ei puutu kokku makseprotsesside ega krediitkaardiandmetega (rakendus ei töötle tegelikke kaardimakseid);",
         "ei jälgi sinu asukohta ega jälgi sind teiste ettevõtete rakendustes ja veebisaitidel;",
-        "ei müü sinu andmeid ega jaga sinu äriandmeid ühegi kolmanda osapoolega."
+        "ei müü sinu andmeid ega jaga sinu äriandmeid ühegi kolmanda osapoolega peale tehisintellekti pakkuja, kes loeb dokumente, mille sa tehisintellekti assistendi kaudu saadad."
       ]
     },
     "camera": {
       "title": "Kaamera ja fotod",
-      "desc": "DingPOS küsib kaamera juurdepääsu ainult siis, kui sa ise kasutad funktsiooni „skaneeri vöötkood“ või „tee tootefoto“. Vöötkoodi tuvastamine ja fotod töödeldakse kohalikult sinu seadmes ning neid ei laadita kunagi meie serveritesse. Tootefotod kirjutatakse sinu enda pilvekontole ainult osana varukoopiast, kui sa pilvevarunduse sisse lülitad."
+      "desc": "DingPOS küsib kaamera juurdepääsu ainult siis, kui sa ise kasutad funktsiooni „skaneeri vöötkood“, „tee tootefoto“ või tehisintellekti assistendi dokumendiskannimist. Vöötkoodi tuvastamine ja tootefotod töödeldakse kohalikult sinu seadmes ning neid ei laadita kunagi meie serveritesse; tootefotod kirjutatakse sinu enda pilvekontole ainult osana varukoopiast, kui sa pilvevarunduse sisse lülitad. Dokumendifotosid, mille saadad tehisintellekti assistendile, käsitletakse nii, nagu on kirjeldatud jaotises „Tehisintellekti assistent (valikuline)“."
+    },
+    "ai_assistant": {
+      "title": "Tehisintellekti assistent (valikuline)",
+      "desc": "Tehisintellekti assistent muudab tarnija saatelehe või arve fotod ostutellimuse mustandiks, mille sa üle vaatad. See on igas iPadis väljas, kuni nõustud sellega seal valikus Seaded › Tehisintellekti assistent, ja midagi ei saadeta enne nõustumist, keeldumise korral ega pärast nõusoleku tagasivõtmist.",
+      "sends": "Kui käivitad ülesande, saadab rakendus meie serveri kaudu Anthropicule, tehisintellekti pakkujale, kes dokumente loeb, järgmise:",
+      "items": [
+        "dokumendifotod, mille sa valid (kuni viis ülesande kohta), kust on eemaldatud asukoht ja kõik muud fotode metaandmed",
+        "tekst, mille sa ülesande jaoks kirjutad",
+        "poeandmed, mida tehisintellekt dokumendi sobitamiseks järele vaatab: tarnijate nimed ja maksukoodid, toodete nimed, vöötkoodid, valikud ja omahinnad ning see, mida oled sellelt tarnijalt hiljuti ostnud"
+      ],
+      "not_sent": "Kliente, müüke, liikmekirjeid ega maksete üksikasju ei saadeta kunagi. Tehisintellekt saab ainult lugeda; midagi ei salvestata sinu poodi enne, kui oled mustandi üle vaadanud ja selle ise salvestanud.",
+      "server": "Meie server edastab fotod ja teksti ega säilita neid. Ta salvestab ainult kasutusandmeid: milline paigaldus või tellimus ülesande käivitas, sammude arvu, kasutatud tehisintellekti töötluse hulga, selle kulu, ajastuse ja veakoodid. Neid on vaja tehisintellekti krediitide arvestamiseks ja teenuse hoidmiseks eelarve piires. Et tehisintellekti krediite kasutaks ainult ehtne DingPOSi rakendus, kasutab rakendus Apple’i App Attesti; meie server säilitab sellest saadud võtmetunnuse koos paigalduse kirjega.",
+      "deletion": "Rakendus palub Anthropicul ülesande fotod kustutada, kui salvestad mustandi, loobud ülesandest või kustutad selle või võtad nõusoleku tagasi; fotosid, mis sellest palvest mööda lähevad, ei saa pärast 7 päeva enam kasutada. Anthropic käsitleb saadud andmeid oma ärilepingu tingimuste alusel, mis ei luba nende põhjal oma mudeleid treenida; vt https://www.anthropic.com/legal/commercial-terms. Pooleli ülesandeid hoitakse ainult iPadis, need ei kuulu pilvevarukoopiate hulka ning kustutatakse 7 päeva pärast või siis, kui varukoopia taastatakse."
     },
     "subscription": {
       "title": "Tellimus ja ostud",
@@ -477,7 +490,7 @@
     },
     "retention": {
       "title": "Kui kaua me andmeid säilitame",
-      "desc": "Tugiaruande andmebaasi koopia, fotod ja video kustutatakse 30 päeva pärast; aruande tekst säilib seni, kuni palud selle kustutada. Rakenduse sündmusi säilitame oma serveris 180 päeva ja seejärel ainult päevakokkuvõtetena; ostukirjeid säilitame nii kaua, kui neid on vaja arveldamiseks ja raamatupidamiseks. Paigalduse kirjet ja reklaamiatributsiooni tunnuseid säilitame seni, kuni palud need kustutada. Kokkujooksmisaruanded kustutatakse 90 päeva pärast. Firebase Analytics kustutab sündmused 14 kuu pärast ning paigaldustunnusega seotud andmed 14 kuud pärast selle viimast tegevust."
+      "desc": "Tugiaruande andmebaasi koopia, fotod ja video kustutatakse 30 päeva pärast; aruande tekst säilib seni, kuni palud selle kustutada. Rakenduse sündmusi säilitame oma serveris 180 päeva ja seejärel ainult päevakokkuvõtetena; ostukirjeid säilitame nii kaua, kui neid on vaja arveldamiseks ja raamatupidamiseks. Paigalduse kirjet ja reklaamiatributsiooni tunnuseid säilitame seni, kuni palud need kustutada. Kokkujooksmisaruanded kustutatakse 90 päeva pärast. Firebase Analytics kustutab sündmused 14 kuu pärast ning paigaldustunnusega seotud andmed 14 kuud pärast selle viimast tegevust. Tehisintellekti assistendi kasutuskirjeid säilitame nii kaua, kui neid on vaja krediitide arvestamiseks, arveldamiseks ja raamatupidamiseks; neis pole fotosid ega teksti."
     },
     "website": {
       "title": "See veebisait",
@@ -492,8 +505,8 @@
       "title": "ELi, EMP, Ühendkuningriigi ja Šveitsi kasutajatele",
       "desc": "Shih Shiang Jih, kes tegutseb Taiwanis nime all ALU Studio, on selles poliitikas kirjeldatud töötlemise vastutav töötleja. Kontakt: alustudio14@gmail.com. Erandiks on tugiaruandes sisalduvad kliendikirjed: nende eest vastutab edasi pood ning me kasutame neid ainult poe nimel, et lahendada teatatud probleem.",
       "items": [
-        "Õiguslik alus: kontrollime sinu tellimust ja vastame sinu tugiaruannetele, et täita sinuga sõlmitud lepingut (isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt b). Kõik muu põhineb meie õigustatud huvidel (isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt f): veebisaidi kättesaadavaks tegemine ja turvalisuse tagamine, külastuste loendamine, kokkujooksmiste leidmine, rakenduse kasutamise mõistmine, selle väljaselgitamine, millised meie reklaamid toovad tellijaid, ning muudele sõnumitele vastamine. Ühendkuningriigis kohaldatakse samu sätteid Ühendkuningriigi isikuandmete kaitse üldmääruse alusel ja Šveitsis föderaalset andmekaitseseadust.",
-        "Edastamine: saadad oma andmed otse meile Taiwani, mille kohta puudub ELi, Ühendkuningriigi ja Šveitsi piisavusotsus; sõnumeid ja tugiaruandeid loeme seal. Meie teenusepakkujad Cloudflare (veebisait, meie server ja selle salvestusruum), Google (Firebase, Gmail) ja Slack (lühike teade tugiaruande saabumisest) töötlevad andmeid Ameerika Ühendriikides ja teistes riikides, kus nad tegutsevad. Nad on sertifitseeritud ELi ja USA andmekaitseraamistiku, selle Ühendkuningriigi laienduse ning Šveitsi ja USA andmekaitseraamistiku alusel.",
+        "Õiguslik alus: kontrollime sinu tellimust ja vastame sinu tugiaruannetele, et täita sinuga sõlmitud lepingut (isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt b). Seda, mida saadad tehisintellekti assistendi kaudu, töödeldakse sinu nõusoleku alusel (isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt a); selle saad igal ajal tagasi võtta valikus Seaded › Tehisintellekti assistent, kuid tagasivõtmine ei mõjuta juba tehtud ülesandeid. Kõik muu põhineb meie õigustatud huvidel (isikuandmete kaitse üldmääruse artikli 6 lõike 1 punkt f): veebisaidi kättesaadavaks tegemine ja turvalisuse tagamine, külastuste loendamine, kokkujooksmiste leidmine, rakenduse kasutamise mõistmine, selle väljaselgitamine, millised meie reklaamid toovad tellijaid, ning muudele sõnumitele vastamine. Ühendkuningriigis kohaldatakse samu sätteid Ühendkuningriigi isikuandmete kaitse üldmääruse alusel ja Šveitsis föderaalset andmekaitseseadust.",
+        "Edastamine: saadad oma andmed otse meile Taiwani, mille kohta puudub ELi, Ühendkuningriigi ja Šveitsi piisavusotsus; sõnumeid ja tugiaruandeid loeme seal. Meie teenusepakkujad Cloudflare (veebisait, meie server ja selle salvestusruum), Google (Firebase, Gmail) ja Slack (lühike teade tugiaruande saabumisest) töötlevad andmeid Ameerika Ühendriikides ja teistes riikides, kus nad tegutsevad. Nad on sertifitseeritud ELi ja USA andmekaitseraamistiku, selle Ühendkuningriigi laienduse ning Šveitsi ja USA andmekaitseraamistiku alusel. Kui kasutad tehisintellekti assistenti, töötleb Anthropic andmeid Ameerika Ühendriikides meie volitatud töötlejana. Anthropic pole nende raamistike alusel sertifitseeritud, seetõttu kasutatakse meie lepingus temaga ELi tüüplepingutingimusi koos Ühendkuningriigi ja Šveitsi lisadega.",
         "Sinu õigused: võid paluda juurdepääsu oma isikuandmetele, nende parandamist või kustutamist, töötlemise piiramist või koopiat teisaldatavas vormingus. Kirjuta meile; vastame seaduses lubatud aja jooksul ja anname teada, kui vajame rohkem aega.",
         "Õigus esitada vastuväiteid: võid igal ajal esitada vastuväite töötlemisele, mis põhineb meie õigustatud huvidel. Kirjuta meile ja me lõpetame töötlemise, välja arvatud juhul, kui meil on selle jätkamiseks kaalukad põhjused.",
         "Ükski seadus ei kohusta sind meile andmeid andma, kuid ilma nendeta ei saa me tellimust kontrollida ega päringule vastata.",

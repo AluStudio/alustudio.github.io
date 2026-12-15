@@ -416,12 +416,12 @@
   },
   "privacy": {
     "title": "Integritetspolicy",
-    "meta_description": "Så hanterar DingPOS, ett kassasystem för iPad som fungerar utan internet, dina uppgifter: affärsdata stannar på enheten och valfria säkerhetskopior lagras bara i ditt eget molnkonto.",
+    "meta_description": "Så hanterar DingPOS, ett kassasystem för iPad som fungerar utan internet, dina uppgifter: affärsdata stannar på enheten, valfria säkerhetskopior lagras bara i ditt eget molnkonto och den valfria AI-assistenten skickar bara det du väljer till sin AI-leverantör.",
     "effective_date": "Gäller från: 4 december 2026",
     "intro": "ALU Studio (”vi”) har utvecklat DingPOS (”appen”). DingPOS är ett kassasystem byggt med integritet i fokus – din affärsdata tillhör dig. Den här integritetspolicyn förklarar hur vi hanterar dina uppgifter när du använder appen.",
     "local_storage": {
       "title": "Så lagras dina uppgifter",
-      "desc": "DingPOS lagrar all affärsdata lokalt på din enhet. Om du inte aktiverar säkerhetskopiering i molnet eller skickar en supportrapport till oss lämnar uppgifterna aldrig enheten. Uppgifterna du skapar i appen omfattar:",
+      "desc": "DingPOS lagrar all affärsdata lokalt på din enhet. Om du inte aktiverar säkerhetskopiering i molnet, skickar en supportrapport till oss eller använder AI-assistenten lämnar uppgifterna aldrig enheten. Uppgifterna du skapar i appen omfattar:",
       "items": [
         "Butiksinställningar (butikens namn, valuta, momssats, logotyp)",
         "Produktdata (namn, pris, inköpspris, streckkod, foto, kategori, varianter, lager)",
@@ -436,17 +436,30 @@
     },
     "no_collection": {
       "title": "Vad vi inte samlar in",
-      "desc": "Ditt affärsinnehåll stannar på din enhet. Bortsett från en supportrapport som du själv väljer att skicka (se nedan) gör vi inte följande:",
+      "desc": "Ditt affärsinnehåll stannar på din enhet. Bortsett från en supportrapport som du själv väljer att skicka och de AI-assistentuppgifter som du själv väljer att köra (se nedan) gör vi inte följande:",
       "items": [
         "Samlar in dina produkt-, order-, kund- eller medlemsuppgifter",
         "Kommer åt några betalflöden eller kortuppgifter (appen hanterar inga riktiga kortbetalningar)",
         "Spårar din position eller spårar dig i andra företags appar och webbplatser",
-        "Säljer dina uppgifter eller delar din affärsdata med någon tredje part"
+        "Säljer dina uppgifter eller delar din affärsdata med någon tredje part, bortsett från den AI-leverantör som läser de dokument du skickar via AI-assistenten"
       ]
     },
     "camera": {
       "title": "Kamera och foton",
-      "desc": "DingPOS ber om kameraåtkomst först när du aktivt använder ”skanna streckkod” eller ”ta produktfoto”. Streckkodsigenkänning och foton bearbetas lokalt på din enhet och laddas aldrig upp till våra servrar. Produktfoton skrivs till ditt eget molnkonto endast som en del av en säkerhetskopia, om du aktiverar molnbackup."
+      "desc": "DingPOS ber om kameraåtkomst först när du aktivt använder ”skanna streckkod”, ”ta produktfoto” eller AI-assistentens dokumentskanning. Streckkodsigenkänning och produktfoton bearbetas lokalt på din enhet och laddas aldrig upp till våra servrar. Produktfoton skrivs till ditt eget molnkonto endast som en del av en säkerhetskopia, om du aktiverar den. Dokumentfoton som du skickar till AI-assistenten hanteras enligt beskrivningen under ”AI-assistent (valfri)”."
+    },
+    "ai_assistant": {
+      "title": "AI-assistent (valfri)",
+      "desc": "AI-assistenten gör om foton av en leverantörs följesedel eller faktura till ett utkast till inköpsorder som du kan kontrollera. Den är avstängd på varje iPad tills du godkänner den under Inställningar › AI-assistent, och ingenting skickas innan du godkänner, om du tackar nej eller efter att du har återkallat ditt samtycke.",
+      "sends": "När du kör en uppgift skickar appen följande via vår server till Anthropic, den AI-leverantör som läser dokumenten:",
+      "items": [
+        "De dokumentfoton du väljer (högst fem per uppgift), med plats och alla andra fotometadata borttagna",
+        "Texten du skriver för uppgiften",
+        "Butiksdata som AI:n slår upp för att matcha dokumentet: leverantörsnamn och skatte-ID, produktnamn, streckkoder, alternativ och inköpspriser samt vad du nyligen har köpt från den leverantören"
+      ],
+      "not_sent": "Kunder, ordrar, medlemsuppgifter och betalningsuppgifter skickas aldrig. AI:n kan bara läsa; ingenting sparas i din butik förrän du har granskat utkastet och sparat det själv.",
+      "server": "Vår server för bara vidare foton och text och sparar dem inte. Den registrerar endast användningsdata – vilken installation eller prenumeration som körde en uppgift, antal steg, hur mycket AI-bearbetning som användes, kostnaden, tidpunkt och felkoder – för att räkna AI-krediter och hålla tjänsten inom budget. För att säkerställa att AI-krediter bara används av den äkta DingPOS-appen använder appen Apples App Attest; vår server sparar det resulterande nyckel-ID:t tillsammans med installationsposten.",
+      "deletion": "Appen ber Anthropic radera en uppgifts foton när du sparar utkastet, överger eller raderar uppgiften eller återkallar ditt samtycke; foton som inte omfattas av den begäran kan inte längre användas efter 7 dagar. Anthropic hanterar de uppgifter bolaget tar emot enligt sina kommersiella villkor, som inte tillåter att uppgifterna används för att träna bolagets modeller; se https://www.anthropic.com/legal/commercial-terms. Ofärdiga uppgifter sparas bara på iPad, ingår inte i säkerhetskopior i molnet och raderas efter 7 dagar eller när en säkerhetskopia återställs."
     },
     "subscription": {
       "title": "Prenumeration och köp",
@@ -477,7 +490,7 @@
     },
     "retention": {
       "title": "Hur länge vi sparar uppgifter",
-      "desc": "Databaskopian, fotona och videon i en supportrapport raderas efter 30 dagar; rapportens text sparas tills du ber oss radera den. Apphändelser på vår server sparas i 180 dagar och därefter bara som dagliga summor; köpuppgifter sparas så länge vi behöver dem för fakturering och bokföring. Installationsposten och identifierarna för annonsattribuering sparas tills du ber oss radera dem. Kraschrapporter raderas efter 90 dagar. Firebase Analytics raderar händelser efter 14 månader och de data som är kopplade till installationsidentifieraren 14 månader efter dess senaste aktivitet."
+      "desc": "Databaskopian, fotona och videon i en supportrapport raderas efter 30 dagar; rapportens text sparas tills du ber oss radera den. Apphändelser på vår server sparas i 180 dagar och därefter bara som dagliga summor; köpuppgifter sparas så länge vi behöver dem för fakturering och bokföring. Installationsposten och identifierarna för annonsattribuering sparas tills du ber oss radera dem. Kraschrapporter raderas efter 90 dagar. Firebase Analytics raderar händelser efter 14 månader och de data som är kopplade till installationsidentifieraren 14 månader efter dess senaste aktivitet. Användningsposter för AI-assistenten sparas så länge vi behöver dem för krediter, fakturering och bokföring; de innehåller inga foton eller texter."
     },
     "website": {
       "title": "Den här webbplatsen",
@@ -492,8 +505,8 @@
       "title": "För användare i EU, EES, Storbritannien och Schweiz",
       "desc": "Shih Shiang Jih, som driver verksamhet under namnet ALU Studio i Taiwan, är personuppgiftsansvarig för den behandling som den här policyn beskriver. Kontakt: alustudio14@gmail.com. Undantaget är kunduppgifterna i en supportrapport: för dem är det butiken som fortsatt ansvarar, och vi använder dem bara på butikens uppdrag för att lösa det rapporterade problemet.",
       "items": [
-        "Rättslig grund: vi verifierar din prenumeration och besvarar dina supportrapporter för att fullgöra vårt avtal med dig (artikel 6.1 b GDPR). Allt annat grundar sig på våra berättigade intressen (artikel 6.1 f GDPR): att leverera och skydda webbplatsen, räkna besök, hitta krascher, förstå hur appen används, ta reda på vilka av våra annonser som ger prenumeranter och besvara andra meddelanden. I Storbritannien gäller motsvarande bestämmelser i brittiska GDPR, och i Schweiz den schweiziska dataskyddslagen.",
-        "Överföringar: du skickar dina uppgifter direkt till oss i Taiwan, som saknar beslut om adekvat skyddsnivå från EU, Storbritannien och Schweiz; det är där vi läser meddelanden och supportrapporter. Våra leverantörer Cloudflare (webbplatsen, vår server och dess lagring), Google (Firebase, Gmail) och Slack (ett kort meddelande när en supportrapport kommer in) behandlar uppgifter i USA och i andra länder där de är verksamma. De är certifierade enligt EU–USA-ramverket för dataskydd (Data Privacy Framework), dess brittiska tillägg och det schweiziska–amerikanska ramverket för dataskydd.",
+        "Rättslig grund: vi verifierar din prenumeration och besvarar dina supportrapporter för att fullgöra vårt avtal med dig (artikel 6.1 b GDPR). Det du skickar via AI-assistenten behandlas med ditt samtycke (artikel 6.1 a GDPR), som du när som helst kan återkalla under Inställningar › AI-assistent; ett återkallande påverkar inte uppgifter som redan har körts. Allt annat grundar sig på våra berättigade intressen (artikel 6.1 f GDPR): att leverera och skydda webbplatsen, räkna besök, hitta krascher, förstå hur appen används, ta reda på vilka av våra annonser som ger prenumeranter och besvara andra meddelanden. I Storbritannien gäller motsvarande bestämmelser i brittiska GDPR, och i Schweiz den schweiziska dataskyddslagen.",
+        "Överföringar: du skickar dina uppgifter direkt till oss i Taiwan, som saknar beslut om adekvat skyddsnivå från EU, Storbritannien och Schweiz; det är där vi läser meddelanden och supportrapporter. Våra leverantörer Cloudflare (webbplatsen, vår server och dess lagring), Google (Firebase, Gmail) och Slack (ett kort meddelande när en supportrapport kommer in) behandlar uppgifter i USA och i andra länder där de är verksamma. De är certifierade enligt EU–USA-ramverket för dataskydd (Data Privacy Framework), dess brittiska tillägg och det schweiziska–amerikanska ramverket för dataskydd. När du använder AI-assistenten behandlar Anthropic uppgifterna i USA som vårt personuppgiftsbiträde. Anthropic är inte certifierat enligt dessa ramverk, så vårt avtal med bolaget använder EU:s standardavtalsklausuler, med brittiska och schweiziska tillägg.",
         "Dina rättigheter: du kan begära tillgång till dina personuppgifter, rättelse eller radering av dem, begränsning av behandlingen eller en kopia i ett portabelt format. Skriv till oss; vi svarar inom den tid lagen tillåter och meddelar dig om vi behöver längre tid.",
         "Rätt att invända: du kan när som helst invända mot behandling som grundar sig på våra berättigade intressen. Skriv till oss, så avslutar vi behandlingen om vi inte har tvingande skäl att fortsätta.",
         "Ingen lag kräver att du lämnar uppgifter till oss, men utan dem kan vi inte verifiera en prenumeration eller besvara en förfrågan.",

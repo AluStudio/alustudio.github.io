@@ -416,12 +416,12 @@
   },
   "privacy": {
     "title": "Privacybeleid",
-    "meta_description": "Zo gaat DingPOS, de kassa-app voor iPad die ook offline werkt, met je gegevens om: je bedrijfsgegevens blijven op je apparaat en optionele back-ups gaan alleen naar je eigen cloudaccount.",
+    "meta_description": "Zo gaat DingPOS, de kassa-app voor iPad die ook offline werkt, met je gegevens om: je bedrijfsgegevens blijven op je apparaat, optionele back-ups gaan alleen naar je eigen cloudaccount en de optionele AI-assistent stuurt alleen door wat jij kiest naar zijn AI-aanbieder.",
     "effective_date": "Ingangsdatum: 4 december 2026",
     "intro": "ALU Studio (‘wij’) heeft DingPOS (‘de app’) ontwikkeld. DingPOS is een kassa-app waarin privacy centraal staat: je bedrijfsgegevens zijn en blijven van jou. In dit privacybeleid leggen we uit hoe we omgaan met je gegevens wanneer je de app gebruikt.",
     "local_storage": {
       "title": "Hoe je gegevens worden opgeslagen",
-      "desc": "DingPOS bewaart al je bedrijfsgegevens lokaal op je apparaat. Tenzij je zelf de cloud-back-up inschakelt of ons een supportrapport stuurt, verlaten deze gegevens je apparaat nooit. Dit zijn de gegevens die je in de app aanmaakt:",
+      "desc": "DingPOS bewaart al je bedrijfsgegevens lokaal op je apparaat. Tenzij je zelf de cloud-back-up inschakelt, ons een supportrapport stuurt of de AI-assistent gebruikt, verlaten deze gegevens je apparaat nooit. Dit zijn de gegevens die je in de app aanmaakt:",
       "items": [
         "Winkelinstellingen (winkelnaam, valuta, btw-tarief, logo)",
         "Productgegevens (naam, prijs, kostprijs, barcode, foto, categorie, varianten, voorraad)",
@@ -436,17 +436,30 @@
     },
     "no_collection": {
       "title": "Wat we niet verzamelen",
-      "desc": "Je bedrijfsinhoud blijft op je apparaat. Behalve een supportrapport dat je zelf besluit te versturen (zie hieronder), doen we het volgende niet:",
+      "desc": "Je bedrijfsinhoud blijft op je apparaat. Behalve een supportrapport dat je zelf besluit te versturen en de taken van de AI-assistent die je zelf uitvoert (zie hieronder), doen we het volgende niet:",
       "items": [
         "Je product-, bestel-, klant- of lidmaatschapsgegevens verzamelen",
         "Betalingen afhandelen of creditcardgegevens verwerken (de app verwerkt geen echte kaartbetalingen)",
         "Je locatie volgen, of jou volgen in de apps en websites van andere bedrijven",
-        "Je gegevens verkopen, of je bedrijfsgegevens delen met derden"
+        "Je gegevens verkopen, of je bedrijfsgegevens delen met derden, behalve de AI-aanbieder die de documenten leest die je via de AI-assistent verstuurt"
       ]
     },
     "camera": {
       "title": "Camera en foto’s",
-      "desc": "DingPOS vraagt alleen om toegang tot de camera wanneer je zelf ‘barcode scannen’ of ‘productfoto maken’ gebruikt. Barcodeherkenning en foto’s worden lokaal op je apparaat verwerkt en nooit naar onze servers geüpload. Productfoto’s worden alleen als onderdeel van een back-up naar je eigen cloudaccount geschreven, als je de cloud-back-up inschakelt."
+      "desc": "DingPOS vraagt alleen om toegang tot de camera wanneer je zelf ‘barcode scannen’, ‘productfoto maken’ of de documentscan van de AI-assistent gebruikt. Barcodeherkenning en productfoto’s worden lokaal op je apparaat verwerkt en nooit naar onze servers geüpload; productfoto’s worden alleen als onderdeel van een back-up naar je eigen cloudaccount geschreven, als je die inschakelt. Documentfoto’s die je naar de AI-assistent stuurt, worden behandeld zoals beschreven onder ‘AI-assistent (optioneel)’."
+    },
+    "ai_assistant": {
+      "title": "AI-assistent (optioneel)",
+      "desc": "De AI-assistent zet foto’s van de leverbon of factuur van een leverancier om in een concept-inkooporder die je kunt controleren. Hij blijft op elke iPad uitgeschakeld tot je daar akkoord geeft via Instellingen › AI-assistent. Er wordt niets verstuurd voordat je akkoord geeft, als je weigert of nadat je je toestemming intrekt.",
+      "sends": "Wanneer je een taak uitvoert, stuurt de app het volgende via onze server naar Anthropic, de AI-aanbieder die de documenten leest:",
+      "items": [
+        "De documentfoto’s die je kiest (maximaal vijf per taak), zonder locatie en alle andere fotometagegevens",
+        "De tekst die je voor de taak invoert",
+        "De winkelgegevens die de AI opzoekt om het document te koppelen: namen en btw-nummers van leveranciers, productnamen, barcodes, opties en kostprijzen, en wat je onlangs bij die leverancier hebt gekocht"
+      ],
+      "not_sent": "Klanten, bestellingen, ledengegevens en betaalgegevens worden nooit verstuurd. De AI kan alleen lezen; er wordt niets in je winkel bewaard tot je het concept hebt gecontroleerd en zelf bewaart.",
+      "server": "Onze server geeft de foto’s en tekst alleen door en bewaart ze niet. Hij legt alleen gebruiksgegevens vast — welke installatie of welk abonnement een taak heeft uitgevoerd, het aantal stappen, de hoeveelheid AI-verwerking, de kosten, de timing en foutcodes — om AI-credits te tellen en de dienst binnen het budget te houden. Om te zorgen dat AI-credits alleen door de echte DingPOS-app worden gebruikt, gebruikt de app Apple App Attest; onze server bewaart de resulterende sleutel-ID bij de installatieregistratie.",
+      "deletion": "De app vraagt Anthropic om de foto’s van een taak te verwijderen wanneer je het concept bewaart, de taak afbreekt of verwijdert, of je toestemming intrekt; foto’s die dat verzoek missen, kunnen na 7 dagen niet meer worden gebruikt. Anthropic verwerkt de gegevens die het ontvangt onder zijn commerciële voorwaarden, die het trainen van zijn modellen daarop niet toestaan; zie https://www.anthropic.com/legal/commercial-terms. Onafgeronde taken blijven alleen op de iPad, maken geen deel uit van cloud-back-ups en worden na 7 dagen of bij het herstellen van een back-up verwijderd."
     },
     "subscription": {
       "title": "Abonnement en aankopen",
@@ -477,7 +490,7 @@
     },
     "retention": {
       "title": "Hoe lang we gegevens bewaren",
-      "desc": "De databasekopie, foto’s en video’s in een supportrapport worden na 30 dagen verwijderd; de tekst van het rapport bewaren we tot je ons vraagt die te verwijderen. Appgebeurtenissen op onze server bewaren we 180 dagen en daarna alleen nog als dagtotalen; aankoopgegevens bewaren we zolang we ze nodig hebben voor facturatie en boekhouding. De installatieregistratie en de ID’s voor advertentie-attributie bewaren we tot je ons vraagt ze te verwijderen. Crashrapporten worden na 90 dagen verwijderd. Firebase Analytics verwijdert gebeurtenissen na 14 maanden, en de gegevens die aan de installatie-ID zijn gekoppeld 14 maanden na de laatste activiteit."
+      "desc": "De databasekopie, foto’s en video’s in een supportrapport worden na 30 dagen verwijderd; de tekst van het rapport bewaren we tot je ons vraagt die te verwijderen. Appgebeurtenissen op onze server bewaren we 180 dagen en daarna alleen nog als dagtotalen; aankoopgegevens bewaren we zolang we ze nodig hebben voor facturatie en boekhouding. De installatieregistratie en de ID’s voor advertentie-attributie bewaren we tot je ons vraagt ze te verwijderen. Crashrapporten worden na 90 dagen verwijderd. Firebase Analytics verwijdert gebeurtenissen na 14 maanden, en de gegevens die aan de installatie-ID zijn gekoppeld 14 maanden na de laatste activiteit. Gebruiksgegevens van de AI-assistent bewaren we zolang we ze nodig hebben voor credits, facturatie en boekhouding; ze bevatten geen foto’s of tekst."
     },
     "website": {
       "title": "Deze website",
@@ -492,8 +505,8 @@
       "title": "Voor gebruikers in de EU, de EER, het VK en Zwitserland",
       "desc": "Shih Shiang Jih, handelend onder de naam ALU Studio in Taiwan, is de verwerkingsverantwoordelijke voor de verwerking die dit beleid beschrijft. Contact: alustudio14@gmail.com. De klantgegevens in een supportrapport vormen de uitzondering: daarvoor blijft de winkel verantwoordelijk, en wij gebruiken ze alleen namens de winkel om het gemelde probleem op te lossen.",
       "items": [
-        "Rechtsgrond: we controleren je abonnement en beantwoorden je supportrapporten om onze overeenkomst met je uit te voeren (art. 6, lid 1, onder b, AVG). Al het andere berust op onze gerechtvaardigde belangen (art. 6, lid 1, onder f, AVG): de website leveren en beveiligen, bezoeken tellen, crashes opsporen, begrijpen hoe de app wordt gebruikt, ontdekken welke van onze advertenties abonnees opleveren en andere berichten beantwoorden. In het VK gelden dezelfde bepalingen van de UK GDPR en in Zwitserland de Federale wet op de gegevensbescherming.",
-        "Doorgifte: je stuurt je gegevens rechtstreeks naar ons in Taiwan, waarvoor de EU, het VK en Zwitserland geen adequaatheidsbesluit hebben genomen; we lezen berichten en supportrapporten daar. Onze dienstverleners Cloudflare (de website, onze server en de opslag ervan), Google (Firebase, Gmail) en Slack (een kort bericht wanneer een supportrapport binnenkomt) verwerken gegevens in de Verenigde Staten en in andere landen waar ze actief zijn. Ze zijn gecertificeerd onder het EU-VS-gegevensprivacykader (EU–U.S. Data Privacy Framework), de VK-uitbreiding daarvan en het Zwitsers-Amerikaanse gegevensprivacykader (Swiss–U.S. Data Privacy Framework).",
+        "Rechtsgrond: we controleren je abonnement en beantwoorden je supportrapporten om onze overeenkomst met je uit te voeren (art. 6, lid 1, onder b, AVG). Wat je via de AI-assistent verstuurt, verwerken we op basis van je toestemming (art. 6, lid 1, onder a, AVG), die je op elk moment kunt intrekken via Instellingen › AI-assistent; intrekking heeft geen gevolgen voor taken die al zijn uitgevoerd. Al het andere berust op onze gerechtvaardigde belangen (art. 6, lid 1, onder f, AVG): de website leveren en beveiligen, bezoeken tellen, crashes opsporen, begrijpen hoe de app wordt gebruikt, ontdekken welke van onze advertenties abonnees opleveren en andere berichten beantwoorden. In het VK gelden dezelfde bepalingen van de UK GDPR en in Zwitserland de Federale wet op de gegevensbescherming.",
+        "Doorgifte: je stuurt je gegevens rechtstreeks naar ons in Taiwan, waarvoor de EU, het VK en Zwitserland geen adequaatheidsbesluit hebben genomen; we lezen berichten en supportrapporten daar. Onze dienstverleners Cloudflare (de website, onze server en de opslag ervan), Google (Firebase, Gmail) en Slack (een kort bericht wanneer een supportrapport binnenkomt) verwerken gegevens in de Verenigde Staten en in andere landen waar ze actief zijn. Ze zijn gecertificeerd onder het EU-VS-gegevensprivacykader (EU–U.S. Data Privacy Framework), de VK-uitbreiding daarvan en het Zwitsers-Amerikaanse gegevensprivacykader (Swiss–U.S. Data Privacy Framework). Wanneer je de AI-assistent gebruikt, verwerkt Anthropic de gegevens in de Verenigde Staten als onze verwerker. Anthropic is onder deze kaders niet gecertificeerd, dus ons contract met Anthropic gebruikt de standaardcontractbepalingen van de EU, met de aanvullingen voor het VK en Zwitserland.",
         "Je rechten: je kunt vragen om inzage in je persoonsgegevens, om correctie of verwijdering ervan, om beperking van de verwerking of om een kopie in een overdraagbaar formaat. Schrijf ons; we antwoorden binnen de wettelijke termijn en laten het je weten als we meer tijd nodig hebben.",
         "Recht van bezwaar: je kunt op elk moment bezwaar maken tegen verwerking die berust op onze gerechtvaardigde belangen. Schrijf ons en we stoppen, tenzij we dwingende redenen hebben om door te gaan.",
         "Geen enkele wet verplicht je ons gegevens te geven, maar zonder gegevens kunnen we geen abonnement controleren en geen verzoek beantwoorden.",

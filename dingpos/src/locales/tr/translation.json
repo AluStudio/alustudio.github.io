@@ -416,12 +416,12 @@
   },
   "privacy": {
     "title": "Gizlilik Politikası",
-    "meta_description": "İnternetsiz çalışan iPad POS uygulaması DingPOS verilerinizi nasıl işler: işletme kayıtlarınız cihazınızda kalır, isteğe bağlı yedekler yalnızca kendi bulut hesabınıza gider.",
+    "meta_description": "İnternetsiz çalışan iPad POS uygulaması DingPOS verilerinizi nasıl işler: işletme kayıtlarınız cihazınızda kalır, isteğe bağlı yedekler yalnızca kendi bulut hesabınıza gider, isteğe bağlı Yapay Zekâ Asistanı ise yapay zekâ sağlayıcısına yalnızca sizin seçtiklerinizi gönderir.",
     "effective_date": "Yürürlük tarihi: 4 Aralık 2026",
     "intro": "ALU Studio (\"biz\"), DingPOS'u (\"uygulama\") geliştirdi. DingPOS, gizliliği temele alan bir satış noktası uygulamasıdır; işletme verileriniz size aittir. Bu Gizlilik Politikası, uygulamayı kullandığınızda bilgilerinizi nasıl işlediğimizi açıklar.",
     "local_storage": {
       "title": "Verileriniz nasıl saklanır",
-      "desc": "DingPOS tüm işletme verilerinizi cihazınızda yerel olarak saklar. Bulut yedeklemeyi kendiniz açmadığınız veya bize bir destek raporu göndermediğiniz sürece bu veriler cihazınızdan çıkmaz. Uygulamada oluşturduğunuz veriler şunlardır:",
+      "desc": "DingPOS tüm işletme verilerinizi cihazınızda yerel olarak saklar. Bulut yedeklemeyi kendiniz açmadığınız, bize bir destek raporu göndermediğiniz veya Yapay Zekâ Asistanı'nı kullanmadığınız sürece bu veriler cihazınızdan çıkmaz. Uygulamada oluşturduğunuz veriler şunlardır:",
       "items": [
         "Mağaza ayarları (mağaza adı, para birimi, vergi oranı, logo)",
         "Ürün verileri (ad, fiyat, maliyet, barkod, fotoğraf, kategori, varyantlar, stok)",
@@ -436,17 +436,30 @@
     },
     "no_collection": {
       "title": "Toplamadığımız veriler",
-      "desc": "İşletme içeriğiniz cihazınızda kalır. Göndermeyi seçtiğiniz bir destek raporu dışında (aşağıya bakın) şunları yapmayız:",
+      "desc": "İşletme içeriğiniz cihazınızda kalır. Göndermeyi seçtiğiniz bir destek raporu ve çalıştırmayı seçtiğiniz Yapay Zekâ Asistanı görevleri dışında (aşağıya bakın) şunları yapmayız:",
       "items": [
         "Ürün, sipariş, müşteri veya üyelik verilerinizi toplamayız",
         "Herhangi bir ödeme sürecine dahil olmayız ve kredi kartı bilgilerine erişmeyiz (uygulama gerçek kart ödemelerini işlemez)",
         "Konumunuzu izlemeyiz; sizi diğer şirketlerin uygulamaları ve web siteleri genelinde de izlemeyiz",
-        "Verilerinizi satmayız; işletme verilerinizi herhangi bir üçüncü tarafla paylaşmayız"
+        "Verilerinizi satmayız; işletme verilerinizi, Yapay Zekâ Asistanı ile gönderdiğiniz belgeleri okuyan yapay zekâ sağlayıcısı dışında herhangi bir üçüncü tarafla paylaşmayız"
       ]
     },
     "camera": {
       "title": "Kamera ve fotoğraflar",
-      "desc": "DingPOS kamera erişimini yalnızca siz \"barkod tara\" veya \"ürün fotoğrafı çek\" özelliğini kullandığınızda ister. Barkod tanıma ve fotoğraflar cihazınızda yerel olarak işlenir ve sunucularımıza hiçbir zaman yüklenmez. Ürün fotoğrafları, yalnızca bulut yedeklemeyi açarsanız yedeğin bir parçası olarak kendi bulut hesabınıza yazılır."
+      "desc": "DingPOS kamera erişimini yalnızca siz \"barkod tara\", \"ürün fotoğrafı çek\" veya Yapay Zekâ Asistanı'nın belge tarama özelliğini kullandığınızda ister. Barkod tanıma ve ürün fotoğrafları cihazınızda yerel olarak işlenir ve sunucularımıza hiçbir zaman yüklenmez; ürün fotoğrafları, yalnızca bulut yedeklemeyi açarsanız yedeğin bir parçası olarak kendi bulut hesabınıza yazılır. Yapay Zekâ Asistanı'na gönderdiğiniz belge fotoğrafları \"Yapay Zekâ Asistanı (isteğe bağlı)\" bölümünde anlatıldığı şekilde işlenir."
+    },
+    "ai_assistant": {
+      "title": "Yapay Zekâ Asistanı (isteğe bağlı)",
+      "desc": "Yapay Zekâ Asistanı, bir tedarikçinin irsaliyesinin veya faturasının fotoğraflarını, sizin kontrol edeceğiniz bir satın alma siparişi taslağına dönüştürür. Her iPad'de, orada Ayarlar › Yapay Zekâ Asistanı bölümünden onay vermediğiniz sürece kapalı kalır; onay vermeden önce, onayı reddederseniz veya geri çekerseniz hiçbir şey gönderilmez.",
+      "sends": "Bir görev çalıştırdığınızda uygulama, belgeleri okuyan yapay zekâ sağlayıcısı Anthropic'e sunucumuz üzerinden şunları gönderir:",
+      "items": [
+        "Seçtiğiniz belge fotoğrafları (görev başına en fazla beş); konum ve diğer tüm fotoğraf üst verileri kaldırılmış olarak",
+        "Görev için yazdığınız metin",
+        "Yapay zekânın belgeyle eşleştirmek için baktığı mağaza verileri: tedarikçi adları ve vergi numaraları, ürün adları, barkodlar, seçenekler ve maliyetler ile o tedarikçiden son zamanlarda aldıklarınız"
+      ],
+      "not_sent": "Müşteriler, siparişler, üye kayıtları ve ödeme bilgileri hiçbir zaman gönderilmez. Yapay zekâ yalnızca okuyabilir; siz taslağı inceleyip kendiniz kaydedene kadar mağazanıza hiçbir şey kaydedilmez.",
+      "server": "Sunucumuz fotoğrafları ve metni yalnızca iletir, saklamaz. Yalnızca kullanım verilerini kaydeder: bir görevi hangi kurulumun veya aboneliğin çalıştırdığı, adım sayısı, kullanılan yapay zekâ işlem miktarı, maliyeti, süresi ve hata kodları. Bunları yapay zekâ kredilerini saymak ve hizmeti bütçe içinde tutmak için kullanırız. Yapay zekâ kredilerinin yalnızca gerçek DingPOS uygulaması tarafından kullanıldığından emin olmak için uygulama Apple'ın App Attest özelliğini kullanır; sunucumuz bunun sonucunda oluşan anahtar tanımlayıcısını kurulum kaydıyla birlikte saklar.",
+      "deletion": "Uygulama, taslağı kaydettiğinizde, görevi bıraktığınızda veya sildiğinizde ya da onayınızı geri çektiğinizde Anthropic'ten o görevin fotoğraflarını silmesini ister; bu isteğin ulaşmadığı fotoğraflar 7 gün sonra artık kullanılamaz. Anthropic, aldığı verileri modellerini eğitmek için kullanmaya izin vermeyen ticari şartları kapsamında işler; bkz. https://www.anthropic.com/legal/commercial-terms. Tamamlanmamış görevler yalnızca iPad'de tutulur, bulut yedeklerine dahil edilmez ve 7 gün sonra ya da bir yedek geri yüklendiğinde silinir."
     },
     "subscription": {
       "title": "Abonelik ve satın alımlar",
@@ -477,7 +490,7 @@
     },
     "retention": {
       "title": "Verileri ne kadar süre saklarız",
-      "desc": "Bir destek raporundaki veritabanı kopyası, fotoğraflar ve videolar 30 gün sonra silinir; raporun metni, silmemizi isteyene kadar saklanır. Sunucumuzdaki uygulama olayları 180 gün saklanır, ardından yalnızca günlük toplamlar olarak tutulur; satın alma kayıtları faturalandırma ve muhasebe için gerektiği sürece saklanır. Kurulum kaydı ve reklam ilişkilendirme tanımlayıcıları, silmemizi isteyene kadar saklanır. Çökme raporları 90 gün sonra silinir. Firebase Analytics olayları 14 ay sonra, kurulum tanımlayıcısına bağlı verileri ise son etkinlikten 14 ay sonra siler."
+      "desc": "Bir destek raporundaki veritabanı kopyası, fotoğraflar ve videolar 30 gün sonra silinir; raporun metni, silmemizi isteyene kadar saklanır. Sunucumuzdaki uygulama olayları 180 gün saklanır, ardından yalnızca günlük toplamlar olarak tutulur; satın alma kayıtları faturalandırma ve muhasebe için gerektiği sürece saklanır. Kurulum kaydı ve reklam ilişkilendirme tanımlayıcıları, silmemizi isteyene kadar saklanır. Çökme raporları 90 gün sonra silinir. Firebase Analytics olayları 14 ay sonra, kurulum tanımlayıcısına bağlı verileri ise son etkinlikten 14 ay sonra siler. Yapay Zekâ Asistanı kullanım kayıtları kredi, faturalandırma ve muhasebe için gerektiği sürece saklanır; fotoğraf veya metin içermez."
     },
     "website": {
       "title": "Bu web sitesi",
@@ -492,8 +505,8 @@
       "title": "AB, AEA, Birleşik Krallık ve İsviçre'deki kullanıcılar için",
       "desc": "Tayvan'da ALU Studio adıyla faaliyet gösteren Shih Shiang Jih, bu politikada açıklanan işlemenin veri sorumlusudur. İletişim: alustudio14@gmail.com. Bir destek raporundaki müşteri kayıtları bunun dışındadır: bu kayıtlardan işletme sorumlu kalır; biz onları yalnızca işletme adına, bildirilen sorunu çözmek için kullanırız.",
       "items": [
-        "Hukuki dayanak: Aboneliğinizi doğrulamamız ve destek raporlarınızı yanıtlamamız, sizinle olan sözleşmemizin ifası içindir (GDPR md. 6(1)(b)). Geri kalan her şey meşru menfaatlerimize dayanır (GDPR md. 6(1)(f)): web sitesini sunmak ve güvence altına almak, ziyaretleri saymak, çökmeleri bulmak, uygulamanın nasıl kullanıldığını anlamak, hangi reklamlarımızın abone getirdiğini öğrenmek ve diğer mesajları yanıtlamak. Birleşik Krallık'ta UK GDPR'nin aynı hükümleri, İsviçre'de ise Federal Veri Koruma Yasası uygulanır.",
-        "Aktarımlar: Verilerinizi doğrudan Tayvan'daki tarafımıza gönderirsiniz; Tayvan için AB, Birleşik Krallık veya İsviçre tarafından verilmiş bir yeterlilik kararı yoktur; mesajları ve destek raporlarını orada okuruz. Hizmet sağlayıcılarımız Cloudflare (web sitesi, sunucumuz ve depolaması), Google (Firebase, Gmail) ve Slack (bir destek raporu geldiğinde kısa bir bildirim) verileri Amerika Birleşik Devletleri'nde ve faaliyet gösterdikleri diğer ülkelerde işler. Bunlar AB–ABD Veri Gizliliği Çerçevesi, onun Birleşik Krallık Uzantısı ve İsviçre–ABD Veri Gizliliği Çerçevesi kapsamında sertifikalıdır.",
+        "Hukuki dayanak: Aboneliğinizi doğrulamamız ve destek raporlarınızı yanıtlamamız, sizinle olan sözleşmemizin ifası içindir (GDPR md. 6(1)(b)). Yapay Zekâ Asistanı ile gönderdikleriniz, Ayarlar › Yapay Zekâ Asistanı bölümünden istediğiniz zaman geri çekebileceğiniz açık rızanıza dayanarak işlenir (GDPR md. 6(1)(a)); rızanın geri çekilmesi, daha önce çalıştırılmış görevleri etkilemez. Geri kalan her şey meşru menfaatlerimize dayanır (GDPR md. 6(1)(f)): web sitesini sunmak ve güvence altına almak, ziyaretleri saymak, çökmeleri bulmak, uygulamanın nasıl kullanıldığını anlamak, hangi reklamlarımızın abone getirdiğini öğrenmek ve diğer mesajları yanıtlamak. Birleşik Krallık'ta UK GDPR'nin aynı hükümleri, İsviçre'de ise Federal Veri Koruma Yasası uygulanır.",
+        "Aktarımlar: Verilerinizi doğrudan Tayvan'daki tarafımıza gönderirsiniz; Tayvan için AB, Birleşik Krallık veya İsviçre tarafından verilmiş bir yeterlilik kararı yoktur; mesajları ve destek raporlarını orada okuruz. Hizmet sağlayıcılarımız Cloudflare (web sitesi, sunucumuz ve depolaması), Google (Firebase, Gmail) ve Slack (bir destek raporu geldiğinde kısa bir bildirim) verileri Amerika Birleşik Devletleri'nde ve faaliyet gösterdikleri diğer ülkelerde işler. Bunlar AB–ABD Veri Gizliliği Çerçevesi, onun Birleşik Krallık Uzantısı ve İsviçre–ABD Veri Gizliliği Çerçevesi kapsamında sertifikalıdır. Yapay Zekâ Asistanı'nı kullandığınızda Anthropic, veri işleyenimiz olarak verileri Amerika Birleşik Devletleri'nde işler. Anthropic bu çerçeveler kapsamında sertifikalı olmadığından onunla yaptığımız sözleşme, Birleşik Krallık ve İsviçre eklerini içeren AB standart sözleşme maddelerini kullanır.",
         "Haklarınız: Kişisel verilerinize erişim, verilerinizin düzeltilmesi veya silinmesi, işlenmesinin kısıtlanması ya da taşınabilir biçimde bir kopyasının verilmesini talep edebilirsiniz. Bize yazın; yasanın izin verdiği süre içinde yanıt veririz, daha uzun süreye ihtiyaç duyarsak size bildiririz.",
         "İtiraz hakkı: Meşru menfaatlerimize dayanan işlemeye istediğiniz zaman itiraz edebilirsiniz. Bize yazın; devam etmek için zorlayıcı nedenlerimiz yoksa işlemeyi durdururuz.",
         "Hiçbir yasa bize veri vermenizi zorunlu kılmaz, ancak veri olmadan bir aboneliği doğrulayamayız veya bir talebi yanıtlayamayız.",
