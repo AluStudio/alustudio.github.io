@@ -417,7 +417,7 @@
   "privacy": {
     "title": "Adatvédelmi irányelvek",
     "meta_description": "Hogyan kezeli adatait a DingPOS, az internetkapcsolat nélkül is működő iPad-es kassza-alkalmazás: az üzleti adatok az eszközén maradnak, az opcionális biztonsági mentések kizárólag a saját felhőfiókjába kerülnek, az opcionális AI-asszisztens pedig csak azt küldi el az AI-szolgáltatójának, amit Ön kiválaszt.",
-    "effective_date": "Hatálybalépés dátuma: 2026. december 4.",
+    "effective_date": "Hatálybalépés dátuma: 2027. január 1.",
     "intro": "Az ALU Studio („mi”) fejlesztette a DingPOS-t („az alkalmazás”). A DingPOS egy olyan kassza-alkalmazás, amelynek középpontjában az adatvédelem áll – az üzleti adatai az Öné. Az Adatvédelmi irányelvek bemutatják, hogyan kezeljük az adatait, amikor az alkalmazást használja.",
     "local_storage": {
       "title": "Hogyan tároljuk az adatait",
