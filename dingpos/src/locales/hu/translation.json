@@ -416,12 +416,12 @@
   },
   "privacy": {
     "title": "Adatvédelmi irányelvek",
-    "meta_description": "Hogyan kezeli adatait a DingPOS, az internetkapcsolat nélkül is működő iPad-es kassza-alkalmazás: az üzleti adatok az eszközén maradnak, az opcionális biztonsági mentések pedig kizárólag a saját felhőfiókjába kerülnek.",
-    "effective_date": "Hatálybalépés dátuma: 2026. december 4.",
+    "meta_description": "Hogyan kezeli adatait a DingPOS, az internetkapcsolat nélkül is működő iPad-es kassza-alkalmazás: az üzleti adatok az eszközén maradnak, az opcionális biztonsági mentések kizárólag a saját felhőfiókjába kerülnek, az opcionális AI-asszisztens pedig csak azt küldi el az AI-szolgáltatójának, amit Ön kiválaszt.",
+    "effective_date": "Hatálybalépés dátuma: 2027. január 1.",
     "intro": "Az ALU Studio („mi”) fejlesztette a DingPOS-t („az alkalmazás”). A DingPOS egy olyan kassza-alkalmazás, amelynek középpontjában az adatvédelem áll – az üzleti adatai az Öné. Az Adatvédelmi irányelvek bemutatják, hogyan kezeljük az adatait, amikor az alkalmazást használja.",
     "local_storage": {
       "title": "Hogyan tároljuk az adatait",
-      "desc": "A DingPOS az összes üzleti adatot helyben, az Ön eszközén tárolja. Hacsak nem kapcsolja be a felhőalapú biztonsági mentést, vagy nem küld nekünk támogatási bejelentést, ezek az adatok soha nem hagyják el az eszközt. Az alkalmazásban létrehozott adatok közé tartoznak:",
+      "desc": "A DingPOS az összes üzleti adatot helyben, az Ön eszközén tárolja. Hacsak nem kapcsolja be a felhőalapú biztonsági mentést, nem küld nekünk támogatási bejelentést, vagy nem használja az AI-asszisztenst, ezek az adatok soha nem hagyják el az eszközt. Az alkalmazásban létrehozott adatok közé tartoznak:",
       "items": [
         "Üzletbeállítások (üzlet neve, pénznem, adókulcs, logó)",
         "Termékadatok (név, ár, költség, vonalkód, fotó, kategória, változatok, készlet)",
@@ -436,17 +436,30 @@
     },
     "no_collection": {
       "title": "Mit nem gyűjtünk",
-      "desc": "Az Ön üzleti tartalmai az eszközén maradnak. Az Ön döntése alapján elküldött támogatási bejelentést leszámítva (lásd alább):",
+      "desc": "Az Ön üzleti tartalmai az eszközén maradnak. Az Ön döntése alapján elküldött támogatási bejelentést és az Ön által indított AI-asszisztens-feladatokat leszámítva (lásd alább):",
       "items": [
         "nem gyűjtjük a termék-, rendelés-, vevő- vagy törzsvásárlói adatait",
         "nem érintünk semmilyen fizetési folyamatot vagy bankkártyaadatot (az alkalmazás nem dolgoz fel tényleges kártyás fizetéseket)",
         "nem követjük nyomon a tartózkodási helyét, és nem követjük Önt más vállalatok alkalmazásain és webhelyein keresztül",
-        "nem adjuk el az adatait, és az üzleti adatait nem osztjuk meg egyetlen harmadik féllel sem"
+        "nem adjuk el az adatait, és az üzleti adatait nem osztjuk meg harmadik féllel, kivéve azt az AI-szolgáltatót, amely az AI-asszisztensen keresztül elküldött dokumentumokat olvassa"
       ]
     },
     "camera": {
       "title": "Kamera és fotók",
-      "desc": "A DingPOS csak akkor kér hozzáférést a kamerához, ha Ön aktívan használja a „vonalkód beolvasása” vagy a „termékfotó készítése” funkciót. A vonalkód felismerése és a fotók feldolgozása helyben, az Ön eszközén történik, és semmit sem töltünk fel a szervereinkre. A termékfotók csak akkor kerülnek az Ön saját felhőfiókjába, a biztonsági mentés részeként, ha Ön bekapcsolja a felhőalapú mentést."
+      "desc": "A DingPOS csak akkor kér hozzáférést a kamerához, ha Ön aktívan használja a „vonalkód beolvasása”, a „termékfotó készítése” funkciót vagy az AI-asszisztens dokumentumszkennelését. A vonalkód felismerése és a termékfotók feldolgozása helyben, az Ön eszközén történik, és semmit sem töltünk fel a szervereinkre; a termékfotók csak akkor kerülnek az Ön saját felhőfiókjába, a biztonsági mentés részeként, ha Ön bekapcsolja a felhőalapú mentést. Az AI-asszisztensnek elküldött dokumentumfotókat az „AI-asszisztens (opcionális)” szakaszban leírtak szerint kezeljük."
+    },
+    "ai_assistant": {
+      "title": "AI-asszisztens (opcionális)",
+      "desc": "Az AI-asszisztens a beszállítói szállítólevelekről vagy számlákról készült fotókból beszerzésirendelés-tervezetet készít, amelyet Önnek kell ellenőriznie. Minden iPaden kikapcsolva marad, amíg Ön ott a Beállítások › AI-asszisztens menüben nem járul hozzá; a hozzájárulás előtt, elutasítása esetén, illetve a visszavonása után semmi sem kerül elküldésre.",
+      "sends": "Amikor feladatot indít, az alkalmazás a következőket küldi el a szerverünkön keresztül az Anthropicnak, az AI-szolgáltatónak, amely a dokumentumokat olvassa:",
+      "items": [
+        "az Ön által kiválasztott dokumentumfotók (feladatonként legfeljebb öt), a helyadatok és minden más fotó-metaadat eltávolításával",
+        "a feladathoz Ön által beírt szöveg",
+        "az üzlet azon adatai, amelyeket az AI a dokumentum egyeztetéséhez lekérdez: a beszállítók nevei és adószámai, a termékek nevei, vonalkódjai, változatjellemzői és költségei, valamint az, amit legutóbb ettől a beszállítótól vásárolt"
+      ],
+      "not_sent": "A vevők, a rendelések, a tagi adatok és a fizetési adatok soha nem kerülnek elküldésre. Az AI csak olvasni tud; semmi sem kerül mentésre az üzletében, amíg Ön át nem nézi a tervezetet, és saját maga el nem menti.",
+      "server": "A szerverünk továbbítja a fotókat és a szöveget, de nem őrzi meg őket. Kizárólag használati adatokat rögzít – hogy melyik telepítés vagy előfizetés futtatott feladatot, a lépések számát, a felhasznált AI-feldolgozás mennyiségét, annak költségét, az időzítést és a hibakódokat –, hogy az AI-kreditek elszámolhatók legyenek, és a szolgáltatás a költségkereten belül maradjon. Annak biztosítására, hogy az AI-krediteket csak a valódi DingPOS alkalmazás használja, az alkalmazás az Apple App Attest szolgáltatását használja; a szerverünk az ebből származó kulcsazonosítót a telepítési rekorddal együtt tárolja.",
+      "deletion": "Az alkalmazás kéri az Anthropictól egy feladat fotóinak törlését, amikor Ön elmenti a tervezetet, elveti vagy törli a feladatot, vagy visszavonja a hozzájárulását; azok a fotók, amelyekre a kérés nem vonatkozott, 7 nap után már nem használhatók fel. Az Anthropic a kapott adatokat a kereskedelmi feltételei szerint kezeli, amelyek nem engedik meg, hogy modelljeit ezeken tanítsa; lásd: https://www.anthropic.com/legal/commercial-terms. A befejezetlen feladatokat csak az iPad tárolja, nem részei a felhőalapú biztonsági mentéseknek, és 7 nap után vagy egy mentés visszaállításakor törlődnek."
     },
     "subscription": {
       "title": "Előfizetés és vásárlások",
@@ -477,7 +490,7 @@
     },
     "retention": {
       "title": "Meddig őrizzük az adatokat",
-      "desc": "A támogatási jelentésben szereplő adatbázis-másolatot, fotókat és videót 30 nap után töröljük; a jelentés szövegét addig őrizzük, amíg a törlését nem kéri. A szerverünkön tárolt alkalmazáseseményeket 180 napig őrizzük, utána már csak napi összesítések formájában; a vásárlási adatokat addig tároljuk, amíg a számlázáshoz és a könyveléshez szükségesek. A telepítési rekordot és a hirdetés-attribúciós azonosítókat addig őrizzük, amíg a törlésüket nem kéri. Az összeomlási jelentéseket 90 nap után töröljük. A Firebase Analytics 14 hónap után törli az eseményeket, a telepítési azonosítóhoz kapcsolódó adatokat pedig az utolsó aktivitás után 14 hónappal."
+      "desc": "A támogatási jelentésben szereplő adatbázis-másolatot, fotókat és videót 30 nap után töröljük; a jelentés szövegét addig őrizzük, amíg a törlését nem kéri. A szerverünkön tárolt alkalmazáseseményeket 180 napig őrizzük, utána már csak napi összesítések formájában; a vásárlási adatokat addig tároljuk, amíg a számlázáshoz és a könyveléshez szükségesek. A telepítési rekordot és a hirdetés-attribúciós azonosítókat addig őrizzük, amíg a törlésüket nem kéri. Az összeomlási jelentéseket 90 nap után töröljük. A Firebase Analytics 14 hónap után törli az eseményeket, a telepítési azonosítóhoz kapcsolódó adatokat pedig az utolsó aktivitás után 14 hónappal. Az AI-asszisztens használati rekordjait addig őrizzük, amíg a kreditek elszámolásához, a számlázáshoz és a könyveléshez szükségesek; nem tartalmaznak sem fotókat, sem szöveget."
     },
     "website": {
       "title": "Ez a weboldal",
@@ -492,8 +505,8 @@
       "title": "Az EU, az EGT, az Egyesült Királyság és Svájc felhasználóinak",
       "desc": "Az ezen irányelv által leírt adatkezelés adatkezelője Shih Shiang Jih, aki Tajvanon ALU Studio néven működik. Kapcsolat: alustudio14@gmail.com. Kivételt jelentenek a támogatási jelentésben szereplő vevőadatok: ezekért az üzlet marad felelős, mi pedig kizárólag az üzlet megbízásából, a bejelentett probléma megoldása érdekében használjuk fel őket.",
       "items": [
-        "Jogalap: az előfizetése ellenőrzését és a támogatási jelentéseire adott válaszainkat az Önnel kötött szerződés teljesítése indokolja (GDPR 6. cikk (1) bekezdés b) pont). Minden más jogos érdekünkön alapul (GDPR 6. cikk (1) bekezdés f) pont): a weboldal kiszolgálása és védelme, a látogatások számlálása, az összeomlások felderítése, az alkalmazás használatának megértése, annak megismerése, hogy mely hirdetéseink hoznak előfizetőket, valamint a többi üzenet megválaszolása. Az Egyesült Királyságban ugyanezek a rendelkezések az UK GDPR-ból, Svájcban pedig a szövetségi adatvédelmi törvényből (Federal Act on Data Protection) következnek.",
-        "Adattovábbítás: az adatait közvetlenül nekünk küldi Tajvanra, amelyre sem az EU, sem az Egyesült Királyság, sem Svájc nem hozott megfelelőségi határozatot; az üzeneteket és a támogatási jelentéseket ott olvassuk. A szolgáltatóink, a Cloudflare (a weboldal, a szerverünk és annak tárhelye), a Google (Firebase, Gmail) és a Slack (rövid értesítés a támogatási jelentés beérkezéséről) az Egyesült Államokban és más, működésük szerinti országokban kezelik az adatokat. Tanúsítottak az EU–USA adatvédelmi keretrendszer (EU–U.S. Data Privacy Framework), annak brit kiterjesztése és a svájci–amerikai adatvédelmi keretrendszer (Swiss–U.S. Data Privacy Framework) szerint.",
+        "Jogalap: az előfizetése ellenőrzését és a támogatási jelentéseire adott válaszainkat az Önnel kötött szerződés teljesítése indokolja (GDPR 6. cikk (1) bekezdés b) pont). Az AI-asszisztensen keresztül elküldött adatokat az Ön hozzájárulása alapján kezeljük (GDPR 6. cikk (1) bekezdés a) pont), amelyet bármikor visszavonhat a Beállítások › AI-asszisztens menüben; a visszavonás nem érinti a már lefuttatott feladatokat. Minden más jogos érdekünkön alapul (GDPR 6. cikk (1) bekezdés f) pont): a weboldal kiszolgálása és védelme, a látogatások számlálása, az összeomlások felderítése, az alkalmazás használatának megértése, annak megismerése, hogy mely hirdetéseink hoznak előfizetőket, valamint a többi üzenet megválaszolása. Az Egyesült Királyságban ugyanezek a rendelkezések az UK GDPR-ból, Svájcban pedig a szövetségi adatvédelmi törvényből (Federal Act on Data Protection) következnek.",
+        "Adattovábbítás: az adatait közvetlenül nekünk küldi Tajvanra, amelyre sem az EU, sem az Egyesült Királyság, sem Svájc nem hozott megfelelőségi határozatot; az üzeneteket és a támogatási jelentéseket ott olvassuk. A szolgáltatóink, a Cloudflare (a weboldal, a szerverünk és annak tárhelye), a Google (Firebase, Gmail) és a Slack (rövid értesítés a támogatási jelentés beérkezéséről) az Egyesült Államokban és más, működésük szerinti országokban kezelik az adatokat. Tanúsítottak az EU–USA adatvédelmi keretrendszer (EU–U.S. Data Privacy Framework), annak brit kiterjesztése és a svájci–amerikai adatvédelmi keretrendszer (Swiss–U.S. Data Privacy Framework) szerint. Amikor Ön az AI-asszisztenst használja, az Anthropic az Egyesült Államokban kezeli az adatokat adatfeldolgozónkként. Az Anthropic nem rendelkezik tanúsítvánnyal ezen keretrendszerek szerint, ezért a vele kötött szerződésünk az uniós általános szerződési feltételeket (standard contractual clauses) alkalmazza, a brit és a svájci kiegészítésekkel.",
         "Az Ön jogai: kérheti a személyes adataihoz való hozzáférést, azok helyesbítését vagy törlését, az adatkezelés korlátozását, illetve az adatok hordozható formátumú másolatát. Írjon nekünk; a jogszabályban megengedett határidőn belül válaszolunk, és jelezzük, ha több időre van szükségünk.",
         "Tiltakozáshoz való jog: bármikor tiltakozhat a jogos érdekünkön alapuló adatkezelés ellen. Írjon nekünk, és leállítjuk, kivéve ha az adatkezelés folytatására kényszerítő erejű okaink vannak.",
         "Egyetlen jogszabály sem kötelezi arra, hogy adatokat adjon nekünk, de ezek nélkül nem tudjuk ellenőrizni az előfizetést, és nem tudunk válaszolni a kérésre.",

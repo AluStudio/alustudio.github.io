@@ -416,12 +416,12 @@
   },
   "privacy": {
     "title": "Tietosuojakäytäntö",
-    "meta_description": "Näin DingPOS, verkkoyhteydestä riippumaton iPad-kassajärjestelmä, käsittelee tietojasi: liiketoimintatietosi pysyvät laitteellasi, ja valinnaiset varmuuskopiot tallentuvat vain omalle pilvitilillesi.",
-    "effective_date": "Voimassa alkaen: 4. joulukuuta 2026",
+    "meta_description": "Näin DingPOS, verkkoyhteydestä riippumaton iPad-kassajärjestelmä, käsittelee tietojasi: liiketoimintatietosi pysyvät laitteellasi, valinnaiset varmuuskopiot tallentuvat vain omalle pilvitilillesi, ja valinnainen tekoälyavustaja lähettää tekoälypalveluntarjoajalleen vain sen, minkä itse valitset.",
+    "effective_date": "Voimassa alkaen: 1. tammikuuta 2027",
     "intro": "ALU Studio (”me”) on kehittänyt DingPOS-sovelluksen (”sovellus”). DingPOS on kassajärjestelmä, jonka lähtökohta on tietosuoja – liiketoimintatietosi kuuluvat sinulle. Tässä tietosuojakäytännössä kerromme, miten käsittelemme tietojasi, kun käytät sovellusta.",
     "local_storage": {
       "title": "Miten tietosi tallennetaan",
-      "desc": "DingPOS tallentaa kaikki liiketoimintatietosi paikallisesti laitteellesi. Ellet ota pilvivarmuuskopiointia käyttöön tai lähetä meille ongelmailmoitusta, nämä tiedot eivät koskaan poistu laitteeltasi. Sovelluksessa luomiasi tietoja ovat:",
+      "desc": "DingPOS tallentaa kaikki liiketoimintatietosi paikallisesti laitteellesi. Ellet ota pilvivarmuuskopiointia käyttöön, lähetä meille tukiraporttia tai käytä tekoälyavustajaa, nämä tiedot eivät koskaan poistu laitteeltasi. Sovelluksessa luomiasi tietoja ovat:",
       "items": [
         "Myymälän asetukset (myymälän nimi, valuutta, veroprosentti, logo)",
         "Tuotetiedot (nimi, hinta, omakustannushinta, viivakoodi, kuva, luokka, variantit, varasto)",
@@ -436,17 +436,30 @@
     },
     "no_collection": {
       "title": "Mitä emme kerää",
-      "desc": "Liiketoimintasisältösi pysyy laitteellasi. Lukuun ottamatta ongelmailmoitusta, jonka itse päätät lähettää (katso alla), emme:",
+      "desc": "Liiketoimintasisältösi pysyy laitteellasi. Lukuun ottamatta tukiraporttia, jonka itse päätät lähettää, ja tekoälyavustajan tehtäviä, jotka itse päätät suorittaa (katso alla), emme:",
       "items": [
         "Kerää tuote-, tilaus-, asiakas- tai kanta-asiakastietojasi",
         "Käsittele maksuliikennettä tai luottokorttitietoja (sovellus ei käsittele varsinaisia korttimaksuja)",
         "Seuraa sijaintiasi tai seuraa sinua muiden yritysten sovelluksissa ja verkkosivustoilla",
-        "Myy tietojasi tai jaa liiketoimintatietojasi kolmansille osapuolille"
+        "Myy tietojasi tai jaa liiketoimintatietojasi kolmansille osapuolille, lukuun ottamatta tekoälypalveluntarjoajaa, joka lukee tekoälyavustajan kautta lähettämäsi asiakirjat"
       ]
     },
     "camera": {
       "title": "Kamera ja kuvat",
-      "desc": "DingPOS pyytää kameran käyttöoikeutta vain, kun käytät toimintoa ”skannaa viivakoodi” tai ”ota tuotekuva”. Viivakoodien tunnistus ja kuvat käsitellään paikallisesti laitteellasi, eikä niitä koskaan lähetetä palvelimillemme. Tuotekuvat tallentuvat omalle pilvitilillesi vain osana varmuuskopiota, jos otat pilvivarmuuskopioinnin käyttöön."
+      "desc": "DingPOS pyytää kameran käyttöoikeutta vain, kun käytät toimintoa ”skannaa viivakoodi”, ”ota tuotekuva” tai tekoälyavustajan asiakirjaskannausta. Viivakoodien tunnistus ja tuotekuvat käsitellään paikallisesti laitteellasi, eikä niitä koskaan lähetetä palvelimillemme. Tuotekuvat tallentuvat omalle pilvitilillesi vain osana varmuuskopiota, jos otat pilvivarmuuskopioinnin käyttöön. Tekoälyavustajalle lähettämiäsi asiakirjakuvia käsitellään kohdassa ”Tekoälyavustaja (valinnainen)” kuvatulla tavalla."
+    },
+    "ai_assistant": {
+      "title": "Tekoälyavustaja (valinnainen)",
+      "desc": "Tekoälyavustaja muuttaa toimittajan lähetteen tai laskun valokuvat ostotilausluonnokseksi, jonka tarkistat. Se pysyy pois päältä jokaisella iPadilla, kunnes annat suostumuksesi siellä kohdassa Asetukset › Tekoälyavustaja. Mitään ei lähetetä ennen suostumustasi, jos kieltäydyt tai kun peruutat suostumuksen.",
+      "sends": "Kun ajat tehtävän, sovellus lähettää palvelimemme kautta Anthropicille, asiakirjat lukevalle tekoälypalveluntarjoajalle, seuraavat tiedot:",
+      "items": [
+        "Valitsemasi asiakirjakuvat (enintään viisi tehtävää kohden), joista on poistettu sijainti ja kaikki muut valokuvan metatiedot",
+        "Tehtävää varten kirjoittamasi teksti",
+        "Liikkeesi tiedot, jotka tekoäly hakee asiakirjan täsmäyttämiseksi: toimittajien nimet ja verotunnukset, tuotteiden nimet, viivakoodit, vaihtoehdot ja omakustannukset sekä se, mitä olet viime aikoina ostanut kyseiseltä toimittajalta"
+      ],
+      "not_sent": "Asiakkaita, tilauksia, jäsentietoja ja maksutietoja ei koskaan lähetetä. Tekoäly voi vain lukea; mitään ei tallenneta liikkeeseesi, ennen kuin olet tarkistanut luonnoksen ja tallentanut sen itse.",
+      "server": "Palvelimemme välittää kuvat ja tekstin eteenpäin eikä säilytä niitä. Se tallentaa vain käyttötietoja – minkä asennuksen tai tilauksen alla tehtävä ajettiin, vaiheiden määrän, käytetyn tekoälyn laskentamäärän, sen kustannuksen, ajoituksen ja virhekoodit – tekoälykrediittien laskemiseksi ja palvelun pitämiseksi budjetin puitteissa. Jotta tekoälykrediittejä käyttää vain aito DingPOS-sovellus, sovellus käyttää Applen App Attestia; palvelimemme säilyttää tuloksena syntyvän avaintunnisteen asennustietueen yhteydessä.",
+      "deletion": "Sovellus pyytää Anthropicia poistamaan tehtävän kuvat, kun tallennat luonnoksen, hylkäät tai poistat tehtävän tai peruutat suostumuksesi; kuvia, joihin tämä pyyntö ei tehoa, ei voi enää käyttää 7 päivän kuluttua. Anthropic käsittelee vastaanottamiaan tietoja kaupallisten ehtojensa mukaisesti, eivätkä ehdot salli tietojen käyttämistä sen mallien kouluttamiseen; katso https://www.anthropic.com/legal/commercial-terms. Keskeneräiset tehtävät säilytetään vain iPadilla, ne eivät kuulu pilvivarmuuskopioihin, ja ne poistetaan 7 päivän kuluttua tai varmuuskopion palauttamisen yhteydessä."
     },
     "subscription": {
       "title": "Tilaus ja ostot",
@@ -477,7 +490,7 @@
     },
     "retention": {
       "title": "Kuinka kauan säilytämme tietoja",
-      "desc": "Tukiraportin mukana lähetetty tietokantakopio, valokuvat ja video poistetaan 30 päivän kuluttua; raportin teksti säilytetään, kunnes pyydät meitä poistamaan sen. Palvelimellamme olevat sovellustapahtumat säilytetään 180 päivää ja sen jälkeen vain päiväkohtaisina yhteissummina; ostotiedot säilytetään niin kauan kuin tarvitsemme niitä laskutukseen ja kirjanpitoon. Asennustietue ja mainosten attribuutiotunnisteet säilytetään, kunnes pyydät meitä poistamaan ne. Kaatumisraportit poistetaan 90 päivän kuluttua. Firebase Analytics poistaa tapahtumat 14 kuukauden kuluttua ja asennustunnisteeseen liitetyt tiedot 14 kuukauden kuluttua viimeisestä toiminnasta."
+      "desc": "Tukiraportin mukana lähetetty tietokantakopio, valokuvat ja video poistetaan 30 päivän kuluttua; raportin teksti säilytetään, kunnes pyydät meitä poistamaan sen. Palvelimellamme olevat sovellustapahtumat säilytetään 180 päivää ja sen jälkeen vain päiväkohtaisina yhteissummina; ostotiedot säilytetään niin kauan kuin tarvitsemme niitä laskutukseen ja kirjanpitoon. Asennustietue ja mainosten attribuutiotunnisteet säilytetään, kunnes pyydät meitä poistamaan ne. Kaatumisraportit poistetaan 90 päivän kuluttua. Firebase Analytics poistaa tapahtumat 14 kuukauden kuluttua ja asennustunnisteeseen liitetyt tiedot 14 kuukauden kuluttua viimeisestä toiminnasta. Tekoälyavustajan käyttötietueet säilytetään niin kauan kuin tarvitsemme niitä krediitteihin, laskutukseen ja kirjanpitoon; ne eivät sisällä kuvia tai tekstiä."
     },
     "website": {
       "title": "Tämä verkkosivusto",
@@ -492,8 +505,8 @@
       "title": "EU:n, ETA:n, Yhdistyneen kuningaskunnan ja Sveitsin käyttäjille",
       "desc": "Shih Shiang Jih, joka toimii Taiwanissa nimellä ALU Studio, on tässä selosteessa kuvatun käsittelyn rekisterinpitäjä. Yhteystiedot: alustudio14@gmail.com. Poikkeuksen muodostavat tukiraportin sisältämät asiakastiedot: niistä vastaa edelleen kauppa, ja käytämme niitä vain kaupan lukuun ilmoitetun ongelman ratkaisemiseksi.",
       "items": [
-        "Käsittelyn oikeusperuste: tarkistamme tilauksesi ja vastaamme tukiraportteihisi täyttääksemme kanssasi tekemämme sopimuksen (GDPR 6 artiklan 1 kohdan b alakohta). Kaikki muu perustuu oikeutettuihin etuihimme (GDPR 6 artiklan 1 kohdan f alakohta): verkkosivuston toimittaminen ja suojaaminen, käyntien laskeminen, kaatumisten löytäminen, sovelluksen käytön ymmärtäminen, sen selvittäminen, mitkä mainoksemme tuovat tilaajia, sekä muihin viesteihin vastaaminen. Yhdistyneessä kuningaskunnassa sovelletaan samoja UK GDPR:n säännöksiä ja Sveitsissä Sveitsin tietosuojalakia.",
-        "Siirrot: lähetät tietosi suoraan meille Taiwaniin, jolle EU, Yhdistynyt kuningaskunta tai Sveitsi ei ole antanut riittävyyspäätöstä; luemme viestit ja tukiraportit siellä. Palveluntarjoajamme Cloudflare (verkkosivusto, palvelimemme ja sen tallennustila), Google (Firebase, Gmail) ja Slack (lyhyt ilmoitus, kun tukiraportti saapuu) käsittelevät tietoja Yhdysvalloissa ja muissa maissa, joissa ne toimivat. Ne ovat sertifioituja EU:n ja Yhdysvaltojen välisessä tietosuojakehyksessä (EU–U.S. Data Privacy Framework), sen Yhdistyneen kuningaskunnan laajennuksessa ja Sveitsin ja Yhdysvaltojen välisessä tietosuojakehyksessä (Swiss–U.S. Data Privacy Framework).",
+        "Käsittelyn oikeusperuste: tarkistamme tilauksesi ja vastaamme tukiraportteihisi täyttääksemme kanssasi tekemämme sopimuksen (GDPR 6 artiklan 1 kohdan b alakohta). Tekoälyavustajan kautta lähettämiesi tietojen käsittely perustuu suostumukseesi (GDPR 6 artiklan 1 kohdan a alakohta), jonka voit peruuttaa milloin tahansa kohdassa Asetukset › Tekoälyavustaja; peruuttaminen ei vaikuta jo ajettuihin tehtäviin. Kaikki muu perustuu oikeutettuihin etuihimme (GDPR 6 artiklan 1 kohdan f alakohta): verkkosivuston toimittaminen ja suojaaminen, käyntien laskeminen, kaatumisten löytäminen, sovelluksen käytön ymmärtäminen, sen selvittäminen, mitkä mainoksemme tuovat tilaajia, sekä muihin viesteihin vastaaminen. Yhdistyneessä kuningaskunnassa sovelletaan samoja UK GDPR:n säännöksiä ja Sveitsissä Sveitsin tietosuojalakia.",
+        "Siirrot: lähetät tietosi suoraan meille Taiwaniin, jolle EU, Yhdistynyt kuningaskunta tai Sveitsi ei ole antanut riittävyyspäätöstä; luemme viestit ja tukiraportit siellä. Palveluntarjoajamme Cloudflare (verkkosivusto, palvelimemme ja sen tallennustila), Google (Firebase, Gmail) ja Slack (lyhyt ilmoitus, kun tukiraportti saapuu) käsittelevät tietoja Yhdysvalloissa ja muissa maissa, joissa ne toimivat. Ne ovat sertifioituja EU:n ja Yhdysvaltojen välisessä tietosuojakehyksessä (EU–U.S. Data Privacy Framework), sen Yhdistyneen kuningaskunnan laajennuksessa ja Sveitsin ja Yhdysvaltojen välisessä tietosuojakehyksessä (Swiss–U.S. Data Privacy Framework). Kun käytät tekoälyavustajaa, Anthropic käsittelee tietoja Yhdysvalloissa meidän henkilötietojen käsittelijänämme. Anthropic ei ole sertifioitu näissä kehyksissä, joten sopimuksemme sen kanssa perustuu EU:n vakiosopimuslausekkeisiin sekä Yhdistyneen kuningaskunnan ja Sveitsin lisäyksiin.",
         "Oikeutesi: voit pyytää pääsyä henkilötietoihisi, niiden oikaisemista tai poistamista, käsittelyn rajoittamista tai kopiota siirrettävässä muodossa. Kirjoita meille; vastaamme lain sallimassa ajassa ja kerromme, jos tarvitsemme enemmän aikaa.",
         "Vastustamisoikeus: voit milloin tahansa vastustaa käsittelyä, joka perustuu oikeutettuihin etuihimme. Kirjoita meille, niin lopetamme käsittelyn, ellei meillä ole sen jatkamiseen pakottavia syitä.",
         "Mikään laki ei velvoita sinua antamaan meille tietoja, mutta ilman niitä emme voi tarkistaa tilausta emmekä vastata pyyntöön.",

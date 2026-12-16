@@ -416,12 +416,12 @@
   },
   "privacy": {
     "title": "Politika e privatësisë",
-    "meta_description": "Si i trajton DingPOS, aplikacioni POS për iPad që punon pa internet, të dhënat e tua: regjistrat e biznesit mbeten në pajisjen tënde, ndërsa kopjet rezervë opsionale shkojnë vetëm në llogarinë tënde cloud.",
-    "effective_date": "Data e hyrjes në fuqi: 4 dhjetor 2026",
+    "meta_description": "Si i trajton DingPOS, aplikacioni POS për iPad që punon pa internet, të dhënat e tua: regjistrat e biznesit mbeten në pajisjen tënde, kopjet rezervë opsionale shkojnë vetëm në llogarinë tënde cloud, ndërsa Asistenti AI opsional i dërgon ofruesit të vet të AI-së vetëm atë që zgjedh ti.",
+    "effective_date": "Data e hyrjes në fuqi: 1 janar 2027",
     "intro": "ALU Studio („ne“) ka zhvilluar DingPOS („aplikacioni“). DingPOS është një arkë shitjeje e ndërtuar me privatësinë në qendër — të dhënat e biznesit tënd janë të tuat. Kjo Politikë e privatësisë shpjegon si i trajtojmë informacionet e tua kur përdor aplikacionin.",
     "local_storage": {
       "title": "Si ruhen të dhënat e tua",
-      "desc": "DingPOS i ruan të gjitha të dhënat e biznesit tënd lokalisht në pajisjen tënde. Përveç nëse e aktivizon kopjen rezervë në cloud ose na dërgon një raport mbështetjeje, këto të dhëna nuk e lënë kurrë pajisjen tënde. Të dhënat që krijon në aplikacion përfshijnë:",
+      "desc": "DingPOS i ruan të gjitha të dhënat e biznesit tënd lokalisht në pajisjen tënde. Përveç nëse e aktivizon kopjen rezervë në cloud, na dërgon një raport mbështetjeje ose përdor Asistentin AI, këto të dhëna nuk e lënë kurrë pajisjen tënde. Të dhënat që krijon në aplikacion përfshijnë:",
       "items": [
         "Cilësimet e dyqanit (emri i dyqanit, monedha, norma e taksës, logoja)",
         "Të dhënat e produkteve (emri, çmimi, kostoja, barkodi, fotoja, kategoria, variantet, stoku)",
@@ -436,17 +436,30 @@
     },
     "no_collection": {
       "title": "Çfarë nuk mbledhim",
-      "desc": "Përmbajtja e biznesit tënd qëndron në pajisjen tënde. Me përjashtim të një raporti mbështetjeje që zgjedh ta dërgosh (shih më poshtë), ne nuk:",
+      "desc": "Përmbajtja e biznesit tënd qëndron në pajisjen tënde. Përveç raportit të mbështetjes që zgjedh ta dërgosh dhe detyrave të Asistentit AI që zgjedh t'i nisësh (shih më poshtë), ne nuk:",
       "items": [
         "Mbledhim të dhënat e produkteve, porosive, klientëve ose anëtarësimit tënd",
         "Prekim asnjë proces pagese ose informacion të kartës së kreditit (aplikacioni nuk përpunon pagesa reale me kartë)",
         "Gjurmojmë vendndodhjen tënde, ose të gjurmojmë ty nëpër aplikacionet dhe faqet e internetit të kompanive të tjera",
-        "Shesim të dhënat e tua, ose ndajmë të dhënat e biznesit tënd me asnjë palë të tretë"
+        "Shesim të dhënat e tua, ose ndajmë të dhënat e biznesit tënd me asnjë palë të tretë, përveç ofruesit të AI-së që lexon dokumentet që dërgon përmes Asistentit AI"
       ]
     },
     "camera": {
       "title": "Kamera dhe fotot",
-      "desc": "DingPOS kërkon qasje në kamerë vetëm kur përdor vetë „skano barkodin“ ose „bëj foto produkti“. Njohja e barkodit dhe fotot përpunohen lokalisht në pajisjen tënde dhe nuk ngarkohen kurrë në serverët tanë. Fotot e produkteve ruhen në llogarinë tënde cloud vetëm si pjesë e një kopjeje rezervë, nëse e aktivizon kopjen rezervë në cloud."
+      "desc": "DingPOS kërkon qasje në kamerë vetëm kur përdor vetë „skano barkodin“, „bëj foto produkti“ ose skanimin e dokumenteve të Asistentit AI. Njohja e barkodit dhe fotot e produkteve përpunohen lokalisht në pajisjen tënde dhe nuk ngarkohen kurrë në serverët tanë; fotot e produkteve ruhen në llogarinë tënde cloud vetëm si pjesë e një kopjeje rezervë, nëse e aktivizon. Fotot e dokumenteve që i dërgon Asistentit AI trajtohen siç përshkruhet te „Asistenti AI (opsional)“."
+    },
+    "ai_assistant": {
+      "title": "Asistenti AI (opsional)",
+      "desc": "Asistenti AI i kthen fotot e fletëdorëzimit ose të faturës së një furnitori në një skicë porosie blerjeje që ta kontrollosh ti. Në çdo iPad mbetet i çaktivizuar derisa të pranosh aty te Cilësimet › Asistenti AI, dhe asgjë nuk dërgohet para se të pranosh, nëse e refuzon ose pasi ta tërheqësh pëlqimin.",
+      "sends": "Kur nis një detyrë, aplikacioni dërgon këto përmes serverit tonë te Anthropic, ofruesi i AI-së që lexon dokumentet:",
+      "items": [
+        "Fotot e dokumenteve që zgjedh (deri në pesë për detyrë), me vendndodhjen dhe të gjitha metadatat e tjera të fotos të hequra",
+        "Teksti që shkruan për detyrën",
+        "Të dhënat e dyqanit që AI-ja kërkon për t'i përputhur me dokumentin: emrat e furnitorëve dhe numrat tatimorë, emrat e produkteve, barkodet, opsionet dhe kostot, si dhe çfarë ke blerë së fundmi nga ai furnitor"
+      ],
+      "not_sent": "Klientët, porositë, regjistrat e anëtarëve dhe të dhënat e pagesës nuk dërgohen kurrë. AI-ja mund vetëm të lexojë; asgjë nuk ruhet në dyqanin tënd derisa ta shqyrtosh skicën dhe ta ruash vetë.",
+      "server": "Serveri ynë i kalon fotot dhe tekstin përmes vetes dhe nuk i ruan. Ai regjistron vetëm të dhëna përdorimi — cili instalim ose abonim e ka nisur një detyrë, numrin e hapave, sasinë e përpunimit AI të përdorur, koston, kohën dhe kodet e gabimeve — për të numëruar kreditet AI dhe për ta mbajtur shërbimin brenda buxhetit. Për t'u siguruar që kreditet AI i përdor vetëm aplikacioni i vërtetë DingPOS, aplikacioni përdor App Attest të Apple; serveri ynë e ruan identifikuesin e çelësit që rezulton së bashku me regjistrimin e instalimit.",
+      "deletion": "Aplikacioni i kërkon Anthropic të fshijë fotot e një detyre kur ruan skicën, braktis ose fshin detyrën, ose tërheq pëlqimin; fotot që i ikin kësaj kërkese nuk mund të përdoren më pas 7 ditësh. Anthropic i trajton të dhënat që merr sipas kushteve të veta tregtare, të cilat nuk lejojnë trajnimin e modeleve të tij me to; shih https://www.anthropic.com/legal/commercial-terms. Detyrat e papërfunduara ruhen vetëm në iPad, nuk përfshihen në kopjet rezervë në cloud dhe fshihen pas 7 ditësh ose kur rivendoset një kopje rezervë."
     },
     "subscription": {
       "title": "Abonimi dhe blerjet",
@@ -477,7 +490,7 @@
     },
     "retention": {
       "title": "Sa kohë i ruajmë të dhënat",
-      "desc": "Kopja e bazës së të dhënave, fotot dhe videoja në një raport mbështetjeje fshihen pas 30 ditësh; teksti i raportit ruhet derisa të kërkosh ta fshijmë. Ngjarjet e aplikacionit në serverin tonë ruhen për 180 ditë dhe pas kësaj vetëm si totale ditore; të dhënat e blerjeve ruhen për sa kohë na duhen për faturim dhe kontabilitet. Regjistrimi i instalimit dhe identifikuesit e atribuimit të reklamave ruhen derisa të kërkosh t'i fshijmë. Raportet e dështimeve (crash) fshihen pas 90 ditësh. Firebase Analytics i fshin ngjarjet pas 14 muajsh, ndërsa të dhënat e lidhura me identifikuesin e instalimit i fshin 14 muaj pas aktivitetit të fundit."
+      "desc": "Kopja e bazës së të dhënave, fotot dhe videoja në një raport mbështetjeje fshihen pas 30 ditësh; teksti i raportit ruhet derisa të kërkosh ta fshijmë. Ngjarjet e aplikacionit në serverin tonë ruhen për 180 ditë dhe pas kësaj vetëm si totale ditore; të dhënat e blerjeve ruhen për sa kohë na duhen për faturim dhe kontabilitet. Regjistrimi i instalimit dhe identifikuesit e atribuimit të reklamave ruhen derisa të kërkosh t'i fshijmë. Raportet e dështimeve (crash) fshihen pas 90 ditësh. Firebase Analytics i fshin ngjarjet pas 14 muajsh, ndërsa të dhënat e lidhura me identifikuesin e instalimit i fshin 14 muaj pas aktivitetit të fundit. Regjistrimet e përdorimit të Asistentit AI ruhen për sa kohë na duhen për kreditet, faturimin dhe kontabilitetin; ato nuk përmbajnë foto ose tekst."
     },
     "website": {
       "title": "Ky sajt",
@@ -492,8 +505,8 @@
       "title": "Për përdoruesit në BE, ZEE, Mbretërinë e Bashkuar dhe Zvicër",
       "desc": "Shih Shiang Jih, që vepron si ALU Studio në Tajvan, është kontrolluesi i përpunimit që përshkruan kjo politikë. Kontakti: alustudio14@gmail.com. Përjashtim bëjnë të dhënat e klientëve brenda një raporti mbështetjeje: për to përgjegjës mbetet dyqani, dhe ne i përdorim vetëm në emër të dyqanit për të zgjidhur problemin e raportuar.",
       "items": [
-        "Baza ligjore: e verifikojmë abonimin tënd dhe u përgjigjemi raporteve të tua të mbështetjes për të përmbushur kontratën tonë me ty (neni 6(1)(b) i GDPR). Çdo gjë tjetër mbështetet te interesat tona legjitime (neni 6(1)(f) i GDPR): shërbimi dhe siguria e sajtit, numërimi i vizitave, gjetja e dështimeve, të kuptuarit se si përdoret aplikacioni, mësimi se cilat nga reklamat tona sjellin abonentë dhe përgjigjja ndaj mesazheve të tjera. Në Mbretërinë e Bashkuar zbatohen të njëjtat dispozita të UK GDPR, ndërsa në Zvicër Ligji Federal për Mbrojtjen e të Dhënave.",
-        "Transferimet: të dhënat e tua na i dërgon drejtpërdrejt ne në Tajvan, i cili nuk ka vendim përshtatshmërie nga BE-ja, Mbretëria e Bashkuar apo Zvicra; mesazhet dhe raportet e mbështetjes i lexojmë atje. Ofruesit tanë Cloudflare (sajti, serveri ynë dhe ruajtja e tij), Google (Firebase, Gmail) dhe Slack (një njoftim i shkurtër kur mbërrin një raport mbështetjeje) i përpunojnë të dhënat në Shtetet e Bashkuara dhe në vende të tjera ku operojnë. Ata janë të certifikuar sipas Kuadrit të Privatësisë së të Dhënave BE–SHBA, Shtesës së tij për Mbretërinë e Bashkuar dhe Kuadrit të Privatësisë së të Dhënave Zvicër–SHBA.",
+        "Baza ligjore: e verifikojmë abonimin tënd dhe u përgjigjemi raporteve të tua të mbështetjes për të përmbushur kontratën tonë me ty (neni 6(1)(b) i GDPR). Ajo që dërgon përmes Asistentit AI përpunohet në bazë të pëlqimit tënd (neni 6(1)(a) i GDPR), të cilin mund ta tërheqësh në çdo kohë te Cilësimet › Asistenti AI; tërheqja nuk prek detyrat e ekzekutuara tashmë. Çdo gjë tjetër mbështetet te interesat tona legjitime (neni 6(1)(f) i GDPR): shërbimi dhe siguria e sajtit, numërimi i vizitave, gjetja e dështimeve, të kuptuarit se si përdoret aplikacioni, mësimi se cilat nga reklamat tona sjellin abonentë dhe përgjigjja ndaj mesazheve të tjera. Në Mbretërinë e Bashkuar zbatohen të njëjtat dispozita të UK GDPR, ndërsa në Zvicër Ligji Federal për Mbrojtjen e të Dhënave.",
+        "Transferimet: të dhënat e tua na i dërgon drejtpërdrejt ne në Tajvan, i cili nuk ka vendim përshtatshmërie nga BE-ja, Mbretëria e Bashkuar apo Zvicra; mesazhet dhe raportet e mbështetjes i lexojmë atje. Ofruesit tanë Cloudflare (sajti, serveri ynë dhe ruajtja e tij), Google (Firebase, Gmail) dhe Slack (një njoftim i shkurtër kur mbërrin një raport mbështetjeje) i përpunojnë të dhënat në Shtetet e Bashkuara dhe në vende të tjera ku operojnë. Ata janë të certifikuar sipas Kuadrit të Privatësisë së të Dhënave BE–SHBA, Shtesës së tij për Mbretërinë e Bashkuar dhe Kuadrit të Privatësisë së të Dhënave Zvicër–SHBA. Kur përdor Asistentin AI, Anthropic i përpunon të dhënat në Shtetet e Bashkuara si përpunuesi ynë. Anthropic nuk është i certifikuar sipas këtyre kuadrove, ndaj kontrata jonë me të përdor klauzolat standarde kontraktuale të BE-së, me shtesat për Mbretërinë e Bashkuar dhe Zvicrën.",
         "Të drejtat e tua: mund të kërkosh qasje në të dhënat e tua personale, korrigjimin ose fshirjen e tyre, kufizimin e përpunimit, ose një kopje në format të transferueshëm. Na shkruaj; do të përgjigjemi brenda afatit që lejon ligji dhe të njoftojmë nëse na duhet më shumë kohë.",
         "E drejta e kundërshtimit: mund të kundërshtosh në çdo kohë përpunimin që mbështetet te interesat tona legjitime. Na shkruaj dhe do ta ndalojmë, përveç nëse kemi arsye bindëse për ta vazhduar.",
         "Asnjë ligj nuk të detyron të na japësh të dhëna, por pa to nuk mund ta verifikojmë një abonim dhe nuk mund t'i përgjigjemi një kërkese.",

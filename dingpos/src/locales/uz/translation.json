@@ -416,12 +416,12 @@
   },
   "privacy": {
     "title": "Maxfiylik siyosati",
-    "meta_description": "Oflayn ishlaydigan iPad kassa dasturi DingPOS ma’lumotlaringiz bilan qanday ishlaydi: biznes yozuvlari qurilmangizda qoladi, ixtiyoriy zaxira nusxalar esa faqat o‘zingizning bulut hisobingizga yuboriladi.",
-    "effective_date": "Kuchga kirgan sana: 2026-yil 4-dekabr",
+    "meta_description": "Internetsiz ham ishlaydigan iPad kassa ilovasi DingPOS ma’lumotlaringiz bilan qanday ishlaydi: biznes yozuvlari qurilmangizda qoladi, ixtiyoriy zaxira nusxalar faqat o‘zingizning bulut hisobingizga yuboriladi, ixtiyoriy AI yordamchi esa o‘z AI provayderiga faqat siz tanlaganingizni yuboradi.",
+    "effective_date": "Kuchga kirgan sana: 2027-yil 1-yanvar",
     "intro": "ALU Studio («biz») DingPOS («ilova») dasturini ishlab chiqdi. DingPOS maxfiylik asosiga qurilgan kassa dasturi — biznes ma’lumotlaringiz sizga tegishli. Ushbu Maxfiylik siyosati ilovadan foydalanganingizda ma’lumotlaringiz bilan qanday ishlashimizni tushuntiradi.",
     "local_storage": {
       "title": "Ma’lumotlaringiz qanday saqlanadi",
-      "desc": "DingPOS barcha biznes ma’lumotlaringizni qurilmangizning o‘zida saqlaydi. Bulutdagi zaxira nusxani o‘zingiz yoqmasangiz yoki bizga yordam hisobotini yubormasangiz, bu ma’lumotlar qurilmangizdan tashqariga chiqmaydi. Ilovada yaratadigan ma’lumotlar quyidagilarni o‘z ichiga oladi:",
+      "desc": "DingPOS barcha biznes ma’lumotlaringizni qurilmangizning o‘zida saqlaydi. Bulutdagi zaxira nusxani yoqmasangiz, bizga yordam hisobotini yubormasangiz yoki AI yordamchidan foydalanmasangiz, bu ma’lumotlar qurilmangizdan tashqariga chiqmaydi. Ilovada yaratadigan ma’lumotlar quyidagilarni o‘z ichiga oladi:",
       "items": [
         "Do‘kon sozlamalari (do‘kon nomi, valyuta, soliq stavkasi, logotip)",
         "Mahsulot ma’lumotlari (nomi, narxi, tannarxi, shtrix-kod, rasm, toifa, variantlar, zaxira)",
@@ -436,17 +436,30 @@
     },
     "no_collection": {
       "title": "Biz nimalarni to‘plamaymiz",
-      "desc": "Biznes mazmuningiz qurilmangizda qoladi. O‘zingiz tanlab yuboradigan yordam hisobotidan tashqari (pastga qarang), biz:",
+      "desc": "Biznes mazmuningiz qurilmangizda qoladi. O‘zingiz tanlab yuboradigan yordam hisoboti va o‘zingiz ishga tushiradigan AI yordamchi vazifalaridan tashqari (pastga qarang), biz:",
       "items": [
         "Mahsulot, buyurtma, mijoz yoki a’zolik ma’lumotlaringizni to‘plamaymiz",
         "To‘lov jarayonlariga va kredit karta ma’lumotlariga tegmaymiz (ilova haqiqiy karta to‘lovlarini qayta ishlamaydi)",
         "Joylashuvingizni kuzatmaymiz va sizni boshqa kompaniyalarning ilova va veb-saytlari bo‘ylab kuzatmaymiz",
-        "Ma’lumotlaringizni sotmaymiz va biznes ma’lumotlaringizni hech qanday uchinchi tomon bilan ulashmaymiz"
+        "Ma’lumotlaringizni sotmaymiz va biznes ma’lumotlaringizni AI yordamchi orqali yuborgan hujjatlaringizni o‘qiydigan AI provayderidan boshqa hech qanday uchinchi tomon bilan ulashmaymiz"
       ]
     },
     "camera": {
       "title": "Kamera va rasmlar",
-      "desc": "DingPOS kameraga faqat siz «shtrix-kodni skanerlash» yoki «mahsulot rasmini olish» funksiyasidan foydalanganingizda ruxsat so‘raydi. Shtrix-kodni aniqlash va rasmlar qurilmangizning o‘zida qayta ishlanadi va hech qachon serverlarimizga yuklanmaydi. Mahsulot rasmlari faqat bulutdagi zaxira nusxani yoqqan bo‘lsangiz, zaxira nusxa tarkibida o‘zingizning bulut hisobingizga yoziladi."
+      "desc": "DingPOS kameraga faqat siz «shtrix-kodni skanerlash», «mahsulot rasmini olish» yoki AI yordamchining hujjat skanerlash funksiyasidan foydalanganingizda ruxsat so‘raydi. Shtrix-kodni aniqlash va mahsulot rasmlari qurilmangizning o‘zida qayta ishlanadi va hech qachon serverlarimizga yuklanmaydi; mahsulot rasmlari faqat zaxira nusxani yoqqan bo‘lsangiz, zaxira nusxa tarkibida o‘zingizning bulut hisobingizga yoziladi. AI yordamchiga yuborgan hujjat rasmlari «AI yordamchi (ixtiyoriy)» bo‘limida tasvirlanganidek qayta ishlanadi."
+    },
+    "ai_assistant": {
+      "title": "AI yordamchi (ixtiyoriy)",
+      "desc": "AI yordamchi yetkazib beruvchining yuk xati yoki fakturasi rasmlarini siz tekshirishingiz uchun xarid buyurtmasi qoralamasiga aylantiradi. U har bir iPadda siz Sozlamalar › AI yordamchi bo‘limida rozilik bermaguningizcha o‘chiq turadi; rozilik berishdan oldin, rad etsangiz yoki rozilikni qaytarib olganingizdan keyin hech narsa yuborilmaydi.",
+      "sends": "Vazifani ishga tushirganingizda, ilova quyidagilarni serverimiz orqali hujjatlarni o‘qiydigan AI provayderi Anthropic’ga yuboradi:",
+      "items": [
+        "Siz tanlagan hujjat rasmlari (har bir vazifaga beshtagacha), joylashuv va rasmning barcha boshqa metama’lumotlari olib tashlangan holda",
+        "Vazifa uchun siz yozgan matn",
+        "AI hujjatni moslashtirish uchun qidiradigan do‘kon ma’lumotlari: yetkazib beruvchilarning nomlari va soliq identifikatorlari, mahsulot nomlari, shtrix-kodlar, xususiyatlar va tannarxlar hamda shu yetkazib beruvchidan yaqinda nimalar xarid qilganingiz"
+      ],
+      "not_sent": "Mijozlar, buyurtmalar, a’zolik yozuvlari va to‘lov ma’lumotlari hech qachon yuborilmaydi. AI faqat o‘qiy oladi; qoralamani o‘zingiz ko‘rib chiqib saqlamaguningizcha do‘koningizga hech narsa saqlanmaydi.",
+      "server": "Serverimiz rasmlar va matnni shunchaki uzatadi va saqlab qolmaydi. U faqat foydalanish ma’lumotlarini yozib boradi — vazifani qaysi o‘rnatish yoki obuna ishga tushirgani, qadamlar soni, sarflangan AI qayta ishlash hajmi, uning narxi, vaqti va xato kodlari — bu AI kreditlarni hisoblash va xizmatni byudjet doirasida ushlab turish uchun. AI kreditlardan faqat haqiqiy DingPOS ilovasi foydalanishini ta’minlash uchun ilova Apple’ning App Attest xizmatidan foydalanadi; serverimiz natijada hosil bo‘lgan kalit identifikatorini o‘rnatish yozuvi bilan birga saqlaydi.",
+      "deletion": "Qoralamani saqlaganingizda, vazifani tashlab ketganingizda yoki o‘chirganingizda yoxud rozilikni qaytarib olganingizda ilova Anthropic’dan vazifa rasmlarini o‘chirishni so‘raydi; bu so‘rovdan chetda qolgan rasmlardan 7 kundan keyin foydalanib bo‘lmaydi. Anthropic o‘ziga kelgan ma’lumotlarni tijorat shartlari asosida qayta ishlaydi, bu shartlar ularni modellarni o‘qitish uchun ishlatishga ruxsat bermaydi; qarang: https://www.anthropic.com/legal/commercial-terms. Tugallanmagan vazifalar faqat iPadda saqlanadi, bulutdagi zaxira nusxalarga kirmaydi va 7 kundan keyin yoki zaxira nusxa tiklanganda o‘chiriladi."
     },
     "subscription": {
       "title": "Obuna va xaridlar",
@@ -477,7 +490,7 @@
     },
     "retention": {
       "title": "Ma’lumotlarni qancha vaqt saqlaymiz",
-      "desc": "Yordam so‘rovidagi ma’lumotlar bazasi nusxasi, fotosuratlar va videolar 30 kundan keyin o‘chiriladi; so‘rovning matni siz o‘chirishni so‘raguningizcha saqlanadi. Serverimizdagi ilova voqealari 180 kun saqlanadi, undan keyin faqat kunlik jami ko‘rsatkichlar sifatida qoladi; xarid yozuvlari hisob-kitob va buxgalteriya uchun kerak bo‘lgan muddat davomida saqlanadi. O‘rnatish yozuvi va reklama manbasini aniqlash identifikatorlari siz o‘chirishni so‘raguningizcha saqlanadi. Ishdan chiqish hisobotlari 90 kundan keyin o‘chiriladi. Firebase Analytics voqealarni 14 oydan keyin, o‘rnatish identifikatoriga bog‘langan ma’lumotlarni esa oxirgi faollikdan 14 oy o‘tgach o‘chiradi."
+      "desc": "Yordam hisobotidagi ma’lumotlar bazasi nusxasi, fotosuratlar va videolar 30 kundan keyin o‘chiriladi; hisobotning matni siz o‘chirishni so‘raguningizcha saqlanadi. Serverimizdagi ilova voqealari 180 kun saqlanadi, undan keyin faqat kunlik jami ko‘rsatkichlar sifatida qoladi; xarid yozuvlari hisob-kitob va buxgalteriya uchun kerak bo‘lgan muddat davomida saqlanadi. O‘rnatish yozuvi va reklama manbasini aniqlash identifikatorlari siz o‘chirishni so‘raguningizcha saqlanadi. Ishdan chiqish hisobotlari 90 kundan keyin o‘chiriladi. Firebase Analytics voqealarni 14 oydan keyin, o‘rnatish identifikatoriga bog‘langan ma’lumotlarni esa oxirgi faollikdan 14 oy o‘tgach o‘chiradi. AI yordamchidan foydalanish yozuvlari kreditlar, hisob-kitob va buxgalteriya uchun kerak bo‘lgan muddat davomida saqlanadi; ularda rasmlar yoki matn bo‘lmaydi."
     },
     "website": {
       "title": "Ushbu veb-sayt",
@@ -492,8 +505,8 @@
       "title": "Yevropa Ittifoqi, YIH, Buyuk Britaniya va Shveytsariya foydalanuvchilari uchun",
       "desc": "Tayvanda ALU Studio nomi bilan faoliyat yuritadigan Shih Shiang Jih ushbu siyosatda tavsiflangan ma’lumotlarni qayta ishlash bo‘yicha nazoratchi hisoblanadi. Aloqa: alustudio14@gmail.com. Yordam so‘rovi ichidagi mijoz yozuvlari bundan mustasno: ular uchun do‘kon javobgar bo‘lib qoladi, biz esa ulardan faqat do‘kon nomidan, xabar qilingan muammoni hal qilish uchun foydalanamiz.",
       "items": [
-        "Huquqiy asos: obunangizni tekshirish va yordam so‘rovlaringizga javob berish siz bilan tuzilgan shartnomamizni bajarish uchun amalga oshiriladi (GDPRning 6(1)(b)-moddasi). Qolgan hamma narsa qonuniy manfaatlarimizga asoslanadi (GDPRning 6(1)(f)-moddasi): saytni yetkazib berish va himoya qilish, tashriflarni hisoblash, ishdan chiqishlarni topish, ilovadan qanday foydalanilishini tushunish, qaysi reklamalarimiz obunachilar keltirishini bilish va boshqa xabarlarga javob berish. Buyuk Britaniyada UK GDPRning xuddi shu qoidalari, Shveytsariyada esa Ma’lumotlarni himoya qilish to‘g‘risidagi federal qonun qo‘llanadi.",
-        "Uzatish: ma’lumotlaringizni bevosita Tayvandagi bizga yuborasiz; Tayvan uchun Yevropa Ittifoqi, Buyuk Britaniya yoki Shveytsariyaning tegishlilik to‘g‘risidagi qarori yo‘q; xabarlar va yordam so‘rovlarini biz o‘sha yerda o‘qiymiz. Provayderlarimiz Cloudflare (sayt, serverimiz va uning xotirasi), Google (Firebase, Gmail) va Slack (yordam so‘rovi kelganda qisqa xabar) ma’lumotlarni Qo‘shma Shtatlarda va ular faoliyat yuritadigan boshqa mamlakatlarda qayta ishlaydi. Ular Yevropa Ittifoqi–AQSH Ma’lumotlar maxfiyligi doirasi (EU–U.S. Data Privacy Framework), uning Buyuk Britaniya kengaytmasi va Shveytsariya–AQSH Ma’lumotlar maxfiyligi doirasi (Swiss–U.S. Data Privacy Framework) bo‘yicha sertifikatlangan.",
+        "Huquqiy asos: obunangizni tekshirish va yordam hisobotlaringizga javob berish siz bilan tuzilgan shartnomamizni bajarish uchun amalga oshiriladi (GDPRning 6(1)(b)-moddasi). AI yordamchi orqali yuborganingiz sizning roziligingiz asosida qayta ishlanadi (GDPRning 6(1)(a)-moddasi); rozilikni istalgan vaqtda Sozlamalar › AI yordamchi bo‘limida qaytarib olishingiz mumkin, bu allaqachon bajarilgan vazifalarga ta’sir qilmaydi. Qolgan hamma narsa qonuniy manfaatlarimizga asoslanadi (GDPRning 6(1)(f)-moddasi): saytni taqdim etish va himoya qilish, tashriflarni hisoblash, ishdan chiqishlarni topish, ilovadan qanday foydalanilishini tushunish, qaysi reklamalarimiz obunachilar keltirishini bilish va boshqa xabarlarga javob berish. Buyuk Britaniyada UK GDPRning xuddi shu qoidalari, Shveytsariyada esa Ma’lumotlarni himoya qilish to‘g‘risidagi federal qonun qo‘llanadi.",
+        "Ma’lumotlarni uzatish: ma’lumotlaringizni bevosita Tayvanda joylashgan kompaniyamizga yuborasiz; Tayvan uchun Yevropa Ittifoqi, Buyuk Britaniya yoki Shveytsariyaning tegishlilik to‘g‘risidagi qarori yo‘q; xabarlar va yordam hisobotlarini biz o‘sha yerda o‘qiymiz. Provayderlarimiz Cloudflare (sayt, serverimiz va uning xotirasi), Google (Firebase, Gmail) va Slack (yordam hisoboti kelganda qisqa xabar) ma’lumotlarni Qo‘shma Shtatlarda va ular faoliyat yuritadigan boshqa mamlakatlarda qayta ishlaydi. Ular Yevropa Ittifoqi–AQSH Ma’lumotlar maxfiyligi doirasi (EU–U.S. Data Privacy Framework), uning Buyuk Britaniya kengaytmasi va Shveytsariya–AQSH Ma’lumotlar maxfiyligi doirasi (Swiss–U.S. Data Privacy Framework) bo‘yicha sertifikatlangan. AI yordamchidan foydalansangiz, Anthropic ma’lumotlarni Qo‘shma Shtatlarda bizning ma’lumotlarni qayta ishlovchimiz sifatida qayta ishlaydi. Anthropic bu doiralar bo‘yicha sertifikatlanmagan, shuning uchun u bilan shartnomamizda Yevropa Ittifoqining standart shartnoma bandlari, Buyuk Britaniya va Shveytsariya qo‘shimchalari bilan birga qo‘llanadi.",
         "Huquqlaringiz: shaxsiy ma’lumotlaringiz bilan tanishishni, ularni tuzatish yoki o‘chirishni, qayta ishlashni cheklashni yoxud ko‘chirib o‘tkazish mumkin bo‘lgan formatda nusxasini olishni so‘rashingiz mumkin. Bizga yozing; biz qonun ruxsat etgan muddatda javob beramiz, ko‘proq vaqt kerak bo‘lsa, sizga xabar beramiz.",
         "E’tiroz bildirish huquqi: qonuniy manfaatlarimizga asoslangan qayta ishlashga istalgan vaqt e’tiroz bildirishingiz mumkin. Bizga yozing, davom ettirish uchun jiddiy sabablarimiz bo‘lmasa, to‘xtatamiz.",
         "Hech bir qonun sizni bizga ma’lumot berishga majburlamaydi, ammo ularsiz biz obunani tekshira olmaymiz yoki so‘rovga javob bera olmaymiz.",

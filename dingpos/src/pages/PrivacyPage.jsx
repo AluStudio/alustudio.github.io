@@ -55,6 +55,20 @@ function PrivacyPage() {
             </section>
 
             <section className="prose legal__section">
+              <h2>{t("privacy.ai_assistant.title")}</h2>
+              <p>{t("privacy.ai_assistant.desc")}</p>
+              <p>{t("privacy.ai_assistant.sends")}</p>
+              <ul>
+                {t("privacy.ai_assistant.items", { returnObjects: true }).map((item, i) => (
+                  <li key={i}>{item}</li>
+                ))}
+              </ul>
+              <p>{t("privacy.ai_assistant.not_sent")}</p>
+              <p>{t("privacy.ai_assistant.server")}</p>
+              <p>{t("privacy.ai_assistant.deletion")}</p>
+            </section>
+
+            <section className="prose legal__section">
               <h2>{t("privacy.subscription.title")}</h2>
               <p>{t("privacy.subscription.desc")}</p>
             </section>

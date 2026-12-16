@@ -416,12 +416,12 @@
   },
   "privacy": {
     "title": "Dasar Privasi",
-    "meta_description": "Cara DingPOS, aplikasi sistem point of sale (POS) untuk iPad yang berfungsi tanpa internet, mengendalikan data anda: rekod perniagaan kekal pada peranti anda, dan sandaran pilihan hanya dihantar ke akaun awan anda sendiri.",
-    "effective_date": "Tarikh berkuat kuasa: 4 Disember 2026",
+    "meta_description": "Cara DingPOS, aplikasi sistem point of sale (POS) untuk iPad yang berfungsi tanpa internet, mengendalikan data anda: rekod perniagaan kekal pada peranti anda, sandaran pilihan hanya dihantar ke akaun awan anda sendiri, dan Pembantu AI pilihan hanya menghantar apa yang anda pilih kepada penyedia AI-nya.",
+    "effective_date": "Tarikh berkuat kuasa: 1 Januari 2027",
     "intro": "ALU Studio (\"kami\") membangunkan DingPOS (\"aplikasi\"). DingPOS ialah aplikasi sistem point of sale (POS) yang dibina dengan privasi sebagai teras — data perniagaan anda milik anda. Dasar Privasi ini menerangkan cara kami mengendalikan maklumat anda apabila anda menggunakan aplikasi.",
     "local_storage": {
       "title": "Cara data anda disimpan",
-      "desc": "DingPOS menyimpan semua data perniagaan anda secara setempat pada peranti anda. Melainkan anda mengaktifkan sandaran awan atau menghantar laporan sokongan kepada kami, data ini tidak pernah meninggalkan peranti anda. Data yang anda cipta dalam aplikasi termasuk:",
+      "desc": "DingPOS menyimpan semua data perniagaan anda secara setempat pada peranti anda. Melainkan anda mengaktifkan sandaran awan, menghantar laporan sokongan kepada kami atau menggunakan Pembantu AI, data ini tidak pernah meninggalkan peranti anda. Data yang anda cipta dalam aplikasi termasuk:",
       "items": [
         "Tetapan kedai (nama kedai, mata wang, kadar cukai, logo)",
         "Data produk (nama, harga, kos, kod bar, foto, kategori, varian, stok)",
@@ -436,17 +436,30 @@
     },
     "no_collection": {
       "title": "Apa yang tidak kami kumpul",
-      "desc": "Kandungan perniagaan anda kekal pada peranti anda. Selain laporan sokongan yang anda pilih untuk hantar (lihat di bawah), kami tidak:",
+      "desc": "Kandungan perniagaan anda kekal pada peranti anda. Selain laporan sokongan yang anda pilih untuk hantar dan tugas Pembantu AI yang anda pilih untuk jalankan (lihat di bawah), kami tidak:",
       "items": [
         "Mengumpul data produk, pesanan, pelanggan atau keahlian anda",
         "Terlibat dalam sebarang proses pembayaran atau mengendalikan maklumat kad kredit (aplikasi tidak memproses pembayaran kad sebenar)",
         "Menjejak lokasi anda, atau menjejak anda merentas aplikasi dan laman web syarikat lain",
-        "Menjual data anda, atau berkongsi data perniagaan anda dengan mana-mana pihak ketiga"
+        "Menjual data anda, atau berkongsi data perniagaan anda dengan mana-mana pihak ketiga selain penyedia AI yang membaca dokumen yang anda hantar melalui Pembantu AI"
       ]
     },
     "camera": {
       "title": "Kamera & foto",
-      "desc": "DingPOS meminta akses kamera hanya apabila anda sendiri menggunakan \"imbas kod bar\" atau \"ambil foto produk\". Pengecaman kod bar dan foto diproses secara setempat pada peranti anda dan tidak pernah dimuat naik ke pelayan kami. Foto produk hanya ditulis ke akaun awan anda sendiri sebagai sebahagian daripada sandaran, jika anda mengaktifkan sandaran awan."
+      "desc": "DingPOS meminta akses kamera hanya apabila anda sendiri menggunakan \"imbas kod bar\", \"ambil foto produk\" atau imbasan dokumen Pembantu AI. Pengecaman kod bar dan foto produk diproses secara setempat pada peranti anda dan tidak pernah dimuat naik ke pelayan kami; foto produk hanya ditulis ke akaun awan anda sendiri sebagai sebahagian daripada sandaran, jika anda mengaktifkannya. Foto dokumen yang anda hantar kepada Pembantu AI dikendalikan seperti yang diterangkan dalam \"Pembantu AI (pilihan)\"."
+    },
+    "ai_assistant": {
+      "title": "Pembantu AI (pilihan)",
+      "desc": "Pembantu AI menukar foto nota hantar atau invois pembekal kepada draf pesanan belian untuk anda semak. Ia kekal dimatikan pada setiap iPad sehingga anda bersetuju di sana dalam Tetapan › Pembantu AI, dan tiada apa-apa dihantar sebelum anda bersetuju, jika anda menolak, atau selepas anda menarik balik persetujuan.",
+      "sends": "Apabila anda menjalankan tugas, aplikasi menghantar perkara berikut melalui pelayan kami kepada Anthropic, penyedia AI yang membaca dokumen tersebut:",
+      "items": [
+        "Foto dokumen yang anda pilih (sehingga lima setiap tugas), dengan lokasi dan semua metadata foto lain dibuang",
+        "Teks yang anda taip untuk tugas itu",
+        "Data kedai yang dicari AI untuk dipadankan dengan dokumen: nama pembekal dan ID cukai, nama produk, kod bar, pilihan dan kos, serta apa yang baru-baru ini anda beli daripada pembekal itu"
+      ],
+      "not_sent": "Pelanggan, pesanan, rekod ahli dan butiran pembayaran tidak pernah dihantar. AI hanya boleh membaca; tiada apa-apa disimpan ke kedai anda sehingga anda menyemak draf itu dan menyimpannya sendiri.",
+      "server": "Pelayan kami hanya menyalurkan foto dan teks itu dan tidak menyimpannya. Ia hanya merekod data penggunaan — pemasangan atau langganan mana yang menjalankan tugas, bilangan langkah, jumlah pemprosesan AI yang digunakan, kosnya, masa dan kod ralat — untuk mengira kredit AI dan memastikan perkhidmatan kekal dalam bajet. Untuk memastikan kredit AI hanya digunakan oleh aplikasi DingPOS yang tulen, aplikasi menggunakan App Attest daripada Apple; pelayan kami menyimpan pengecam kunci yang terhasil bersama rekod pemasangan.",
+      "deletion": "Aplikasi meminta Anthropic memadam foto sesuatu tugas apabila anda menyimpan draf, meninggalkan atau memadam tugas itu, atau menarik balik persetujuan anda; foto yang terlepas daripada permintaan itu tidak lagi boleh digunakan selepas 7 hari. Anthropic mengendalikan data yang diterimanya di bawah terma komersialnya, yang tidak membenarkan data itu digunakan untuk melatih modelnya; lihat https://www.anthropic.com/legal/commercial-terms. Tugas yang belum selesai disimpan pada iPad sahaja, bukan sebahagian daripada sandaran awan, dan dipadam selepas 7 hari atau apabila sandaran dipulihkan."
     },
     "subscription": {
       "title": "Langganan & pembelian",
@@ -477,7 +490,7 @@
     },
     "retention": {
       "title": "Berapa lama kami menyimpan data",
-      "desc": "Salinan pangkalan data, foto dan video dalam laporan sokongan dipadam selepas 30 hari; teks laporan disimpan sehingga anda meminta kami memadamnya. Peristiwa aplikasi pada pelayan kami disimpan selama 180 hari dan selepas itu hanya sebagai jumlah harian; rekod pembelian disimpan selama kami memerlukannya untuk pengebilan dan perakaunan. Rekod pemasangan dan pengecam atribusi iklan disimpan sehingga anda meminta kami memadamnya. Laporan ranap dipadam selepas 90 hari. Firebase Analytics memadam peristiwa selepas 14 bulan, dan data yang dipautkan kepada pengecam pemasangan dipadam 14 bulan selepas aktiviti terakhirnya."
+      "desc": "Salinan pangkalan data, foto dan video dalam laporan sokongan dipadam selepas 30 hari; teks laporan disimpan sehingga anda meminta kami memadamnya. Peristiwa aplikasi pada pelayan kami disimpan selama 180 hari dan selepas itu hanya sebagai jumlah harian; rekod pembelian disimpan selama kami memerlukannya untuk pengebilan dan perakaunan. Rekod pemasangan dan pengecam atribusi iklan disimpan sehingga anda meminta kami memadamnya. Laporan ranap dipadam selepas 90 hari. Firebase Analytics memadam peristiwa selepas 14 bulan, dan data yang dipautkan kepada pengecam pemasangan dipadam 14 bulan selepas aktiviti terakhirnya. Rekod penggunaan Pembantu AI disimpan selama kami memerlukannya untuk kredit, pengebilan dan perakaunan; ia tidak mengandungi foto atau teks."
     },
     "website": {
       "title": "Laman web ini",
@@ -492,8 +505,8 @@
       "title": "Untuk pengguna di EU, EEA, UK dan Switzerland",
       "desc": "Shih Shiang Jih, yang berniaga sebagai ALU Studio di Taiwan, ialah pengawal bagi pemprosesan yang diterangkan dalam dasar ini. Hubungi: alustudio14@gmail.com. Rekod pelanggan dalam laporan sokongan ialah pengecualian: kedai kekal bertanggungjawab ke atasnya, dan kami menggunakannya hanya bagi pihak kedai untuk menyelesaikan masalah yang dilaporkan.",
       "items": [
-        "Asas undang-undang: kami mengesahkan langganan anda dan menjawab laporan sokongan anda untuk melaksanakan kontrak kami dengan anda (Perkara 6(1)(b) GDPR). Segala yang lain berasaskan kepentingan sah kami (Perkara 6(1)(f) GDPR): menyampaikan dan melindungi laman web, mengira lawatan, mencari ranap, memahami cara aplikasi digunakan, mengetahui iklan kami yang membawa pelanggan, dan menjawab mesej lain. Di UK, peruntukan yang sama dalam UK GDPR terpakai, dan di Switzerland, Akta Persekutuan mengenai Perlindungan Data.",
-        "Pemindahan: anda menghantar data anda terus kepada kami di Taiwan, yang tidak mempunyai keputusan kecukupan daripada EU, UK atau Switzerland; kami membaca mesej dan laporan sokongan di sana. Penyedia kami, iaitu Cloudflare (laman web, pelayan kami dan storannya), Google (Firebase, Gmail) dan Slack (notis ringkas apabila laporan sokongan tiba), memproses data di Amerika Syarikat dan negara lain tempat mereka beroperasi. Mereka diperakui di bawah EU–U.S. Data Privacy Framework, Sambungan UK kepada EU–U.S. Data Privacy Framework dan Swiss–U.S. Data Privacy Framework.",
+        "Asas undang-undang: kami mengesahkan langganan anda dan menjawab laporan sokongan anda untuk melaksanakan kontrak kami dengan anda (Perkara 6(1)(b) GDPR). Apa yang anda hantar melalui Pembantu AI diproses atas persetujuan anda (Perkara 6(1)(a) GDPR), yang boleh anda tarik balik pada bila-bila masa dalam Tetapan › Pembantu AI; penarikan balik tidak menjejaskan tugas yang telah dijalankan. Segala yang lain berasaskan kepentingan sah kami (Perkara 6(1)(f) GDPR): menyampaikan dan melindungi laman web, mengira lawatan, mencari ranap, memahami cara aplikasi digunakan, mengetahui iklan kami yang membawa pelanggan, dan menjawab mesej lain. Di UK, peruntukan yang sama dalam UK GDPR terpakai, dan di Switzerland, Akta Persekutuan mengenai Perlindungan Data.",
+        "Pemindahan: anda menghantar data anda terus kepada kami di Taiwan, yang tidak mempunyai keputusan kecukupan daripada EU, UK atau Switzerland; kami membaca mesej dan laporan sokongan di sana. Penyedia kami, iaitu Cloudflare (laman web, pelayan kami dan storannya), Google (Firebase, Gmail) dan Slack (notis ringkas apabila laporan sokongan tiba), memproses data di Amerika Syarikat dan negara lain tempat mereka beroperasi. Mereka diperakui di bawah EU–U.S. Data Privacy Framework, Sambungan UK kepada EU–U.S. Data Privacy Framework dan Swiss–U.S. Data Privacy Framework. Apabila anda menggunakan Pembantu AI, Anthropic memproses data di Amerika Syarikat sebagai pemproses kami. Anthropic tidak diperakui di bawah rangka kerja ini, jadi kontrak kami dengannya menggunakan klausa kontrak standard EU, dengan adendum UK dan Switzerland.",
         "Hak anda: anda boleh meminta akses kepada data peribadi anda, pembetulan atau pemadamannya, sekatan pemprosesannya, atau salinan dalam format mudah alih. Tulis kepada kami; kami akan menjawab dalam tempoh yang dibenarkan undang-undang dan memberitahu anda jika kami memerlukan masa lebih lama.",
         "Hak membantah: anda boleh membantah pada bila-bila masa terhadap pemprosesan yang berasaskan kepentingan sah kami. Tulis kepada kami dan kami akan berhenti melainkan kami mempunyai sebab yang kukuh untuk meneruskannya.",
         "Tiada undang-undang yang mewajibkan anda memberikan data kepada kami, tetapi tanpanya kami tidak dapat mengesahkan langganan atau menjawab permintaan.",

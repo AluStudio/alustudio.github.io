@@ -416,12 +416,12 @@
   },
   "privacy": {
     "title": "Chính sách quyền riêng tư",
-    "meta_description": "Cách DingPOS, ứng dụng bán hàng (POS) trên iPad hoạt động ngoại tuyến, xử lý dữ liệu của bạn: dữ liệu kinh doanh nằm trên thiết bị của bạn, và bản sao lưu tùy chọn chỉ được gửi đến tài khoản đám mây của chính bạn.",
-    "effective_date": "Ngày có hiệu lực: 4 tháng 12 năm 2026",
+    "meta_description": "Cách DingPOS, ứng dụng bán hàng (POS) trên iPad hoạt động ngoại tuyến, xử lý dữ liệu của bạn: dữ liệu kinh doanh nằm trên thiết bị của bạn, bản sao lưu tùy chọn chỉ được gửi đến tài khoản đám mây của chính bạn, và Trợ lý AI tùy chọn chỉ gửi những gì bạn chọn đến nhà cung cấp AI của mình.",
+    "effective_date": "Ngày có hiệu lực: 1 tháng 1 năm 2027",
     "intro": "ALU Studio (\"chúng tôi\") đã phát triển DingPOS (\"ứng dụng\"). DingPOS là ứng dụng bán hàng được xây dựng với quyền riêng tư làm cốt lõi — dữ liệu kinh doanh thuộc về bạn. Chính sách quyền riêng tư này giải thích cách chúng tôi xử lý thông tin của bạn khi bạn sử dụng ứng dụng.",
     "local_storage": {
       "title": "Dữ liệu của bạn được lưu trữ như thế nào",
-      "desc": "DingPOS lưu toàn bộ dữ liệu kinh doanh của bạn ngay trên thiết bị. Trừ khi bạn bật sao lưu lên đám mây hoặc gửi báo cáo hỗ trợ cho chúng tôi, dữ liệu này không bao giờ rời khỏi thiết bị của bạn. Dữ liệu bạn tạo trong ứng dụng gồm:",
+      "desc": "DingPOS lưu toàn bộ dữ liệu kinh doanh của bạn ngay trên thiết bị. Trừ khi bạn bật sao lưu lên đám mây, gửi báo cáo hỗ trợ cho chúng tôi hoặc dùng Trợ lý AI, dữ liệu này không bao giờ rời khỏi thiết bị của bạn. Dữ liệu bạn tạo trong ứng dụng gồm:",
       "items": [
         "Cài đặt cửa hàng (tên cửa hàng, tiền tệ, thuế suất, logo)",
         "Dữ liệu sản phẩm (tên, giá, giá vốn, mã vạch, ảnh, danh mục, biến thể, tồn kho)",
@@ -436,17 +436,30 @@
     },
     "no_collection": {
       "title": "Những gì chúng tôi không thu thập",
-      "desc": "Nội dung kinh doanh của bạn luôn nằm trên thiết bị. Ngoài báo cáo hỗ trợ mà bạn chọn gửi (xem bên dưới), chúng tôi không:",
+      "desc": "Nội dung kinh doanh của bạn luôn nằm trên thiết bị. Ngoài báo cáo hỗ trợ mà bạn chọn gửi và các tác vụ Trợ lý AI mà bạn chọn chạy (xem bên dưới), chúng tôi không:",
       "items": [
         "Thu thập dữ liệu sản phẩm, đơn hàng, khách hàng hay thành viên của bạn",
         "Can thiệp vào bất kỳ luồng thanh toán hay thông tin thẻ tín dụng nào (ứng dụng không xử lý thanh toán thẻ thực tế)",
         "Theo dõi vị trí của bạn, hoặc theo dõi bạn trên ứng dụng và trang web của các công ty khác",
-        "Bán dữ liệu của bạn, hoặc chia sẻ dữ liệu kinh doanh của bạn với bất kỳ bên thứ ba nào"
+        "Bán dữ liệu của bạn, hoặc chia sẻ dữ liệu kinh doanh của bạn với bất kỳ bên thứ ba nào ngoài nhà cung cấp AI đọc các tài liệu bạn gửi qua Trợ lý AI"
       ]
     },
     "camera": {
       "title": "Camera và ảnh",
-      "desc": "DingPOS chỉ yêu cầu quyền truy cập camera khi bạn chủ động dùng \"quét mã vạch\" hoặc \"chụp ảnh sản phẩm\". Việc nhận dạng mã vạch và xử lý ảnh diễn ra ngay trên thiết bị của bạn và không bao giờ được tải lên máy chủ của chúng tôi. Ảnh sản phẩm chỉ được ghi vào tài khoản đám mây của chính bạn như một phần của bản sao lưu, nếu bạn bật sao lưu lên đám mây."
+      "desc": "DingPOS chỉ yêu cầu quyền truy cập camera khi bạn chủ động dùng \"quét mã vạch\", \"chụp ảnh sản phẩm\" hoặc tính năng quét tài liệu của Trợ lý AI. Việc nhận dạng mã vạch và xử lý ảnh sản phẩm diễn ra ngay trên thiết bị của bạn và không bao giờ được tải lên máy chủ của chúng tôi; ảnh sản phẩm chỉ được ghi vào tài khoản đám mây của chính bạn như một phần của bản sao lưu, nếu bạn bật sao lưu. Ảnh tài liệu bạn gửi cho Trợ lý AI được xử lý như mô tả trong mục \"Trợ lý AI (tùy chọn)\"."
+    },
+    "ai_assistant": {
+      "title": "Trợ lý AI (tùy chọn)",
+      "desc": "Trợ lý AI biến ảnh phiếu giao hàng hoặc hóa đơn của nhà cung cấp thành bản nháp đơn nhập hàng để bạn kiểm tra. Tính năng này luôn tắt trên mỗi iPad cho đến khi bạn đồng ý ngay tại đó trong Cài đặt › Trợ lý AI; sẽ không có gì được gửi đi trước khi bạn đồng ý, nếu bạn từ chối, hoặc sau khi bạn rút lại sự đồng ý.",
+      "sends": "Khi bạn chạy một tác vụ, ứng dụng sẽ gửi những nội dung sau qua máy chủ của chúng tôi đến Anthropic, nhà cung cấp AI đọc các tài liệu:",
+      "items": [
+        "Các ảnh tài liệu bạn chọn (tối đa năm ảnh mỗi tác vụ), đã được xóa vị trí và mọi siêu dữ liệu khác của ảnh",
+        "Văn bản bạn nhập cho tác vụ",
+        "Dữ liệu cửa hàng mà AI tra cứu để đối chiếu với tài liệu: tên và mã số thuế của nhà cung cấp, tên sản phẩm, mã vạch, tùy chọn và giá vốn, cùng những gì bạn đã mua gần đây từ nhà cung cấp đó"
+      ],
+      "not_sent": "Khách hàng, đơn hàng, hồ sơ thành viên và thông tin thanh toán không bao giờ được gửi đi. AI chỉ có thể đọc; sẽ không có gì được lưu vào cửa hàng của bạn cho đến khi bạn tự xem lại bản nháp và lưu.",
+      "server": "Máy chủ của chúng tôi chỉ chuyển tiếp ảnh và văn bản và không lưu giữ chúng. Máy chủ chỉ ghi lại dữ liệu sử dụng — bản cài đặt hoặc gói đăng ký nào đã chạy tác vụ, số bước, lượng xử lý AI đã dùng, chi phí, thời gian và mã lỗi — để tính Credit AI và giữ dịch vụ trong ngân sách. Để bảo đảm Credit AI chỉ được dùng bởi ứng dụng DingPOS chính hãng, ứng dụng sử dụng App Attest của Apple; máy chủ của chúng tôi lưu mã định danh khóa tạo ra cùng với bản ghi cài đặt.",
+      "deletion": "Ứng dụng yêu cầu Anthropic xóa ảnh của một tác vụ khi bạn lưu bản nháp, bỏ dở hoặc xóa tác vụ, hoặc rút lại sự đồng ý; những ảnh không nằm trong yêu cầu đó sẽ không thể dùng được nữa sau 7 ngày. Anthropic xử lý dữ liệu nhận được theo điều khoản thương mại của họ, vốn không cho phép dùng dữ liệu đó để huấn luyện mô hình; xem https://www.anthropic.com/legal/commercial-terms. Các tác vụ chưa hoàn tất chỉ được giữ trên iPad, không nằm trong bản sao lưu lên đám mây, và bị xóa sau 7 ngày hoặc khi khôi phục một bản sao lưu."
     },
     "subscription": {
       "title": "Đăng ký và giao dịch mua",
@@ -477,7 +490,7 @@
     },
     "retention": {
       "title": "Thời gian chúng tôi lưu giữ dữ liệu",
-      "desc": "Bản sao cơ sở dữ liệu, ảnh và video trong báo cáo hỗ trợ sẽ bị xóa sau 30 ngày; nội dung văn bản của báo cáo được giữ cho đến khi bạn yêu cầu chúng tôi xóa. Các sự kiện ứng dụng trên máy chủ của chúng tôi được giữ trong 180 ngày, sau đó chỉ còn lại dưới dạng tổng số theo ngày; hồ sơ mua hàng được giữ chừng nào chúng tôi còn cần cho việc thanh toán và kế toán. Bản ghi cài đặt và các mã định danh ghi nhận nguồn quảng cáo được giữ cho đến khi bạn yêu cầu chúng tôi xóa. Báo cáo sự cố bị xóa sau 90 ngày. Firebase Analytics xóa sự kiện sau 14 tháng và xóa dữ liệu gắn với mã định danh cài đặt sau 14 tháng kể từ lần hoạt động cuối cùng."
+      "desc": "Bản sao cơ sở dữ liệu, ảnh và video trong báo cáo hỗ trợ sẽ bị xóa sau 30 ngày; nội dung văn bản của báo cáo được giữ cho đến khi bạn yêu cầu chúng tôi xóa. Các sự kiện ứng dụng trên máy chủ của chúng tôi được giữ trong 180 ngày, sau đó chỉ còn lại dưới dạng tổng số theo ngày; hồ sơ mua hàng được giữ chừng nào chúng tôi còn cần cho việc thanh toán và kế toán. Bản ghi cài đặt và các mã định danh ghi nhận nguồn quảng cáo được giữ cho đến khi bạn yêu cầu chúng tôi xóa. Báo cáo sự cố bị xóa sau 90 ngày. Firebase Analytics xóa sự kiện sau 14 tháng và xóa dữ liệu gắn với mã định danh cài đặt sau 14 tháng kể từ lần hoạt động cuối cùng. Bản ghi sử dụng Trợ lý AI được giữ chừng nào chúng tôi còn cần cho Credit AI, thanh toán và kế toán; các bản ghi này không chứa ảnh hay văn bản."
     },
     "website": {
       "title": "Trang web này",
@@ -492,8 +505,8 @@
       "title": "Dành cho người dùng tại EU, EEA, Vương quốc Anh và Thụy Sĩ",
       "desc": "Shih Shiang Jih, kinh doanh dưới tên ALU Studio tại Đài Loan, là bên kiểm soát dữ liệu đối với việc xử lý được mô tả trong chính sách này. Liên hệ: alustudio14@gmail.com. Hồ sơ khách hàng nằm trong báo cáo hỗ trợ là trường hợp ngoại lệ: cửa hàng vẫn chịu trách nhiệm về những hồ sơ đó, và chúng tôi chỉ dùng chúng thay mặt cửa hàng để giải quyết sự cố được báo cáo.",
       "items": [
-        "Cơ sở pháp lý: chúng tôi xác minh gói đăng ký của bạn và trả lời các báo cáo hỗ trợ của bạn để thực hiện hợp đồng với bạn (Điều 6(1)(b) GDPR). Mọi việc còn lại dựa trên lợi ích chính đáng của chúng tôi (Điều 6(1)(f) GDPR): vận hành và bảo mật trang web, đếm lượt truy cập, phát hiện sự cố, tìm hiểu cách ứng dụng được sử dụng, biết quảng cáo nào của chúng tôi mang lại người đăng ký, và trả lời các tin nhắn khác. Tại Vương quốc Anh, các quy định tương ứng của UK GDPR được áp dụng, còn tại Thụy Sĩ là Đạo luật Liên bang về Bảo vệ Dữ liệu.",
-        "Chuyển dữ liệu: bạn gửi dữ liệu trực tiếp cho chúng tôi tại Đài Loan, nơi chưa có quyết định về mức độ bảo vệ tương xứng (adequacy decision) từ EU, Vương quốc Anh hay Thụy Sĩ; chúng tôi đọc tin nhắn và báo cáo hỗ trợ tại đó. Các nhà cung cấp của chúng tôi gồm Cloudflare (trang web, máy chủ và bộ lưu trữ của chúng tôi), Google (Firebase, Gmail) và Slack (một thông báo ngắn khi có báo cáo hỗ trợ gửi đến) xử lý dữ liệu tại Hoa Kỳ và các quốc gia khác nơi họ hoạt động. Họ được chứng nhận theo Khung Bảo mật Dữ liệu EU–Hoa Kỳ, Phần mở rộng dành cho Vương quốc Anh và Khung Bảo mật Dữ liệu Thụy Sĩ–Hoa Kỳ.",
+        "Cơ sở pháp lý: chúng tôi xác minh gói đăng ký của bạn và trả lời các báo cáo hỗ trợ của bạn để thực hiện hợp đồng với bạn (Điều 6(1)(b) GDPR). Những gì bạn gửi qua Trợ lý AI được xử lý dựa trên sự đồng ý của bạn (Điều 6(1)(a) GDPR), và bạn có thể rút lại bất cứ lúc nào trong Cài đặt › Trợ lý AI; việc rút lại không ảnh hưởng đến các tác vụ đã chạy. Mọi việc còn lại dựa trên lợi ích chính đáng của chúng tôi (Điều 6(1)(f) GDPR): vận hành và bảo mật trang web, đếm lượt truy cập, phát hiện sự cố, tìm hiểu cách ứng dụng được sử dụng, biết quảng cáo nào của chúng tôi mang lại người đăng ký, và trả lời các tin nhắn khác. Tại Vương quốc Anh, các quy định tương ứng của UK GDPR được áp dụng, còn tại Thụy Sĩ là Đạo luật Liên bang về Bảo vệ Dữ liệu.",
+        "Chuyển dữ liệu: bạn gửi dữ liệu trực tiếp cho chúng tôi tại Đài Loan, nơi chưa có quyết định về mức độ bảo vệ tương xứng (adequacy decision) từ EU, Vương quốc Anh hay Thụy Sĩ; chúng tôi đọc tin nhắn và báo cáo hỗ trợ tại đó. Các nhà cung cấp của chúng tôi gồm Cloudflare (trang web, máy chủ và bộ lưu trữ của chúng tôi), Google (Firebase, Gmail) và Slack (một thông báo ngắn khi có báo cáo hỗ trợ gửi đến) xử lý dữ liệu tại Hoa Kỳ và các quốc gia khác nơi họ hoạt động. Họ được chứng nhận theo Khung Bảo mật Dữ liệu EU–Hoa Kỳ, Phần mở rộng dành cho Vương quốc Anh và Khung Bảo mật Dữ liệu Thụy Sĩ–Hoa Kỳ. Khi bạn dùng Trợ lý AI, Anthropic xử lý dữ liệu tại Hoa Kỳ với vai trò bên xử lý dữ liệu của chúng tôi. Anthropic không được chứng nhận theo các khung này, nên hợp đồng của chúng tôi với họ sử dụng các điều khoản hợp đồng tiêu chuẩn của EU, kèm các phụ lục dành cho Vương quốc Anh và Thụy Sĩ.",
         "Quyền của bạn: bạn có thể yêu cầu truy cập dữ liệu cá nhân của mình, chỉnh sửa hoặc xóa dữ liệu, hạn chế việc xử lý, hoặc nhận một bản sao ở định dạng có thể chuyển sang dịch vụ khác. Hãy viết thư cho chúng tôi; chúng tôi sẽ trả lời trong thời hạn pháp luật cho phép và báo cho bạn nếu cần thêm thời gian.",
         "Quyền phản đối: bạn có thể phản đối bất cứ lúc nào việc xử lý dựa trên lợi ích chính đáng của chúng tôi. Hãy viết thư cho chúng tôi và chúng tôi sẽ dừng lại, trừ khi có lý do xác đáng để tiếp tục.",
         "Không có luật nào buộc bạn phải cung cấp dữ liệu cho chúng tôi, nhưng nếu thiếu dữ liệu, chúng tôi không thể xác minh gói đăng ký hay trả lời yêu cầu của bạn.",
