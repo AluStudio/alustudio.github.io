@@ -8,16 +8,13 @@
     {
       "source": "~/Developer/emilkowalski/skills",
       "skills": [
-        "skills/animate",
         "skills/animation-vocabulary",
         "skills/apple-design",
         "skills/break-ui",
         "skills/emil-design-eng",
-        "skills/find-animation-opportunities",
         "skills/improve-animations",
         "skills/pick-ui-library",
-        "skills/prototype",
-        "skills/review-animations"
+        "skills/prototype"
       ]
     },
     {
